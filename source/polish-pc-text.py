@@ -898,9 +898,13 @@ def edit(english, localized, name, vr_english, vr_chinese):
             label = localized.find(f"{ability}/friendlyname")
             replace(label, label.text, title, "Ability labels")
     elif mode == "characters":
+        original_fields = tree_leaves(english)
         for key, elem in tree_leaves(localized).items():
             if key[-1:] == ("domain",) and elem.text:
                 replace(elem, elem.text, elem.text.replace("普利扎科", "幽灵秘警"), "Character domains")
+            elif key[-1:] == ("charges",) and elem.text and key in original_fields:
+                if "Grand Theft Auto" in (original_fields[key].text or "").splitlines():
+                    replace(elem, elem.text, elem.text.replace("侠盗猎车手", "盗窃汽车"), "Passport charges")
     elif mode in ("BaseItemCollection", "EnvDataStringsCollection"):
         eng, chn = keyed_attributes(english), keyed_attributes(localized)
         reviewed = POI_REVIEW.get(name, {})
