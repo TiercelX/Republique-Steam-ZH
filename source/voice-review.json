@@ -1,0 +1,391 @@
+{
+  "cmn_Broker_CH4_Maze": [
+    ["VO_CH3_EndCIN_Cooper_02", 0, "0", "最后一个了！快带她去隧道，让她逃出去。"]
+  ],
+  "cmn_CH1_BRIG_POI": [
+    ["VO_POI_CH1_Mireille_Surveillance_Full", 7, "7", "但你必须接受我的帮助，否则我们都得承担后果。"],
+    ["VO_POI_Newspaper01", 3, "0", "听说高层暗地里盼着发生一起袭击……"],
+    ["VO_POI_Newspaper05", 3, "1", "趁上面还没改变主意，马上付印。"],
+    ["VO_POI_CH1_OverseerAdmiral_EarlyEncounter", 30, "31", "好，这算是威胁了。"]
+  ],
+  "cmn_CH1_COOPER_POI": [
+    ["VO_COOPER_CH1POI_PosterTreadSoftly", 1, "1", "她放轻脚步，就不容易引人注意。"],
+    ["VO_COOPER_CH1POI_PosterVents", 0, "0", "如果她想绕过\\n满屋的幽灵秘警……"],
+    ["VO_COOPER_CH1POI_PassportLibrarian", 2, "2", "但愿她能赶在德令加之前\\n找到他。"],
+    ["VO_COOPER_CH1POI_MireilleVideo", 0, "0", "接下来，她必须\\n格外小心。"],
+    ["VO_COOPER_CH1POI_FakePassports", 1, "1", "即使我们其他人无路可逃，\\n监督者也有自己的撤离计划。"],
+    ["VO_COOPER_CH1POI_HopeRoomPanel", 0, "0", "这是那个女孩的房间。她的编号是 390-H。"],
+    ["VO_COOPER_CH1POI_ManifestoStack", 0, "0", "萨格那几本有毒的《宣言》。\\n这无疑是火上浇油。"],
+    ["VO_COOPER_CH1POI_ZagerBoomBox", 0, "0", "她找到的磁带，都可以用这台老式手提音响播放。"],
+    ["VO_COOPER_CH1POI_EmailPrizrak2Prizrak", 0, "0", "这里的安检措施一直在变。"],
+    ["VO_COOPER_CH1POI_Tut_ChargeSt", 1, "1", "使用欧姆尼之眼的某些功能\\n会消耗她手机的电量。"],
+    ["VO_COOPER_CH1POI_Tut_ChargeSt", 4, "4", "带她去任意一个充电站，\\n就能给手机充电。"],
+    ["VO_COOPER_CH1POI_SeasonPassUpsell03", 1, "1", "看来你很喜欢我们这个美好的《共和国》。"],
+    ["VO_COOPER_POI_AmazonPhone", 1, "1", "不过，这能怪她吗？"],
+    ["VO_COOPER_POI_AmazonPhoneAlt", 0, "0", "这部 Fire Phone 原本属于米雷耶，后来被那个女孩偷走了。"]
+  ],
+  "cmn_CH1_DORMS_POI": [
+    ["VO_POI_CH1_Derringer_Voicemail3_Full", 3, "3", "他可能又回你那边去了，\\n去找他一直暗恋的那个女孩。"]
+  ],
+  "cmn_CH2_COOPER_POI": [
+    ["VO_COOPER_CH2POI_CardboardHeadmaster", 2, "2", "不知道萨格从哪里找来这块\\n让人难堪的等身人像立牌……"],
+    ["VO_COOPER_CH2POI_CardboardHeadmaster", 3, "3", "不过，看样子他用它练过打靶。"],
+    ["VO_COOPER_CH2POI_PhoneChargerTutPoster", 0, "0", "如果她的手机电量不足……"],
+    ["VO_COOPER_CH2POI_PlantsBushesTutPoster", 1, "1", "倒是给了她一个好建议。"],
+    ["VO_COOPER_CH2POI_WhiskyGlassFingerprint", 4, "4", "他摘下了那双一尘不染的白手套，\\n那天也当了回我们这样的普通人。"],
+    ["VO_COOPER_CH2POI_Email03Archives", 0, "0", "德令加可不像我这么精通技术。"]
+  ],
+  "cmn_CH2_LIBRARY_POI": [
+    ["VO_POI_CH2_Weep_Phonograph", 13, "13", "恐怕我连那条界线都看不清。"],
+    ["VO_POI_CH2_Hope_Statue02", 1, "1", "390-H，我看你正在欣赏\\n我们最新的展品。"],
+    ["VO_POI_CH2_OverseerAdmiral_MeetinginDC", 46, "46", "我们就这么一路演下去，"],
+    ["VO_POI_Newspaper11", 6, "6", "毕竟，我们国家好得让人宁可冒死也要溜进来。"],
+    ["VO_POI_Newspaper11", 8, "9", "要不我们抢个先，\\n头条就从这个角度写。"]
+  ],
+  "cmn_CH2_LibrarianFT": [
+    ["VO_CIN_CH2_LibrarianFT_Derringer05", 1, "1", "他为什么要骗马克西米兰，\\n说他心爱的女孩已经死了？"]
+  ],
+  "cmn_CH2_MidpointCIN": [
+    ["VO_CIN_CH2_MidpointCIN_Overseer_17a", 0, "0", "走吧，年轻人。我们去地表。"]
+  ],
+  "cmn_CH3_CIN_MattieOffice": [
+    ["VO_CIN_CH3_MattieOffice_Mattie_43", 0, "0", "那就看看今晚我们要对付的\\n是哪几个可怜人。"]
+  ],
+  "cmn_CH3_CIN_OpeningFT": [
+    ["VO_CH3_OpeningFT_Hope_07", 1, "1", "我们想办法上去吧。"]
+  ],
+  "cmn_CH3_COOPER_POI": [
+    ["VO_COOPER_CH3POI_ArmorTutPoster", 2, "2", "所以胡椒喷雾对他们很有效。"],
+    ["VO_COOPER_CH3POI_ScannersTutPoster", 0, "0", "让她通过人体扫描仪之前，\\n记得先关闭警报。"],
+    ["VO_COOPER_CH3POI_SleepyheadTutPoster", 2, "2", "她得把这招埋在心里……\\n我是说，记在心里。"]
+  ],
+  "cmn_CH3_Hope_Mayday": [
+    ["VO_Hope_Mayday_CH3_Call0405", 1, "0", "继续走吧，\\n我看我们走对了。"],
+    ["VO_Hope_Mayday_CH3_Call06", 1, "0", "我们现在就得去那儿！"],
+    ["VO_Hope_Mayday_CH3_Call1002", 0, "0", "我们就得跟上次一样，\\n搜集证据给他定罪。"],
+    ["VO_Hope_Mayday_CH3_Call1004", 1, "1", "我们去找找吧。"],
+    ["VO_Hope_Mayday_CH3_Call1103", 0, "0", "运气好的话，等我们回去，\\n最后那个幽灵秘警就已经走了。"]
+  ],
+  "cmn_CH3_Hope_Wild": [
+    ["VO_EP3_Mattie_Wild06", 7, "7", "等你们到了，我们再联系。"],
+    ["VO_EP3_Mattie_Wild14", 2, "2", "我们的第一篇报道，\\n我正做最后的润色。"],
+    ["VO_EP3_Mattie_Wild19", 3, "3", "对付这个新来的幽灵秘警，\\n我们可以用同样的办法。"],
+    ["VO_EP3_Mattie_Wild19", 6, "6", "我们来看看他住的地方。"],
+    ["VO_EP3_Hope_Wild21", 3, "3", "不过，这个守卫确实挡了我们的路。"]
+  ],
+  "cmn_CH3_POI": [
+    ["VO_POI_CH3_David_Antibiotics", 11, "11", "我今天才知道，\\n我们的保险还不给报销。"],
+    ["VO_POI_CH3_OverseerAdmiral_MeetinginDC", 47, "47", "我们就这么一路演下去，演到大权在握为止。"],
+    ["VO_POI_CH3_Station25_Houston04CoffeeMug", 18, "17", "我们都得熬。继续查，盯紧了。"],
+    ["VO_POI_CH3_Station25_Houston05DataBackups", 2, "1", "这么多数据，我们都存哪儿了？"],
+    ["VO_POI_CH3_Mattie_LetterEditor", 1, "1", "“亲爱的萨德女士，我们就别装糊涂了。"],
+    ["VO_POI_Newspaper14", 7, "7", "为了找到它，他们会把整栋房子翻个底朝天。"],
+    ["VO_POI_Newspaper14", 8, "8", "我们的职责不是刊登真相。"],
+    ["VO_POI_Newspaper14", 9, "9", "我们的职责是遏制一场\\n可能席卷全国的恐慌。"],
+    ["VO_POI_CH3_Mireille_CaseHope01_Voicemail", 11, "11", "立刻把那个女孩的案子结了，\\n否则我就亲自上去办！"]
+  ],
+  "cmn_CH3_PUZ_GuardCaseCooper_Mattie": [
+    ["VO_PUZ_GuardCase_Mattie_After5thScan", 0, "0", "漂亮！我们动手吧。"],
+    ["VO_PUZ_GuardCase_Mattie_Cooper01Quote", 1, "1", "挺诱人的，可这回我们要找的不是这个。"],
+    ["VO_PUZ_GuardCase_Mattie_Cooper03Quote", 1, "1", "可我们要找的是跟米雷耶有关的东西。"],
+    ["VO_PUZ_GuardCase_Mattie_FailRestart02", 0, "0", "这可达不到我们想要的效果。"]
+  ],
+  "cmn_CH3_PUZ_GuardCaseOK_Mattie": [
+    ["VO_PUZ_GuardCase_Mattie_OKIntro01", 5, "5", "找点证据来，\\n我们要拿它对付这个幽灵秘警。"],
+    ["VO_PUZ_GuardCase_Mattie_TemplateImage02", 2, "1", "我们找张合适的照片，\\n给这篇报道添点光彩。"],
+    ["VO_PUZ_GuardCase_Mattie_OK3IMG", 1, "1", "不过，我们可没义务让他摔得轻一点。"],
+    ["VO_PUZ_GuardCase_Mattie_OKFinish01", 1, "1", "趁这工夫，我们去扳倒\\n爱德温·张先生。"]
+  ],
+  "cmn_CH3_PUZ_GuardCaseSZ_Mattie": [
+    ["VO_PUZ_GuardCase_Mattie_SZIntro01", 5, "6", "找点证据来，\\n我们要拿它对付这个幽灵秘警。"],
+    ["VO_PUZ_GuardCase_Mattie_SZTemplateLogin", 0, "0", "要说泼脏水也是门艺术，\\n这儿就是我们的画布。"],
+    ["VO_PUZ_GuardCase_Mattie_SZ01Quote", 2, "2", "对我们来说，一点也不重要。"],
+    ["VO_PUZ_GuardCase_Mattie_SZ04Quote", 2, "1", "我们就当他有这打算，\\n看能不能借此给他定罪。"],
+    ["VO_PUZ_GuardCase_Mattie_ConfirmPublish04", 2, "2", "我们发吗？"]
+  ],
+  "cmn_CH4_CIN_Opening": [
+    ["VO_CH4_OpeningCIN_Hope01", 1, "1", "我们就拿走。"]
+  ],
+  "cmn_CH4_POI": [
+    ["VO_POI_CH4_AmashPeretz_Trellis", 6, "11", "我们说的是玫瑰，还是镜像人？"],
+    ["VO_POI_CH4_JarOfHoney", 4, "23", "再说了，你也知道，我们不会出事的。"],
+    ["VO_POI_CH4_Map", 20, "19", "博士，我们喝的可都是同一条河里的水。"],
+    ["VO_POI_CH4_Pistachios", 16, "16", "一开始，我还以为是我们的镜像人。"],
+    ["VO_POI_CH4_TowelWithDesertRosePedals", 14, "28", "我只是想到了我们在替谁做事。"],
+    ["VO_POI_CH4_VialOfPoison", 23, "22", "我们面前没有一条正道。"],
+    ["VO_POI_CH4_VialOfPoison", 25, "24", "那我们就挖条隧道。"]
+  ],
+  "cmn_CH4_PetriDish": [
+    ["VO_POI_CH4_PetriDish_FromTerminus", 14, "14", "中将，我们是生意伙伴。"],
+    ["VO_POI_CH4_PetriDish_WatchingTV", 24, "24", "理查德，我们要的就是这么一次出丑的机会。"],
+    ["VO_POI_CH4_PetriDish_WatchingTV", 25, "25", "按我们商量好的，把善后工作搞砸……"]
+  ],
+  "cmn_CH4_Wild": [
+    ["VO_EP4_DataBroker_Wild02_02", 0, "0", "那个女孩的手机自带相机，"],
+    ["VO_EP4_DataBroker_Wild02b_02", 0, "0", "她得找机会取回断线钳，"],
+    ["VO_EP4_DataBroker_Wild02b_02", 1, "1", "再逃到墓地，我们才能继续往前走。"],
+    ["VO_EP4_DataBroker_Wild03_03", 1, "1", "我们得找找控水的装置，把水关小。"],
+    ["VO_EP4_DataBroker_Wild04_03", 0, "0", "不如使个计，让他放我们进去，"],
+    ["VO_EP4_DataBroker_Wild04_05", 0, "0", "让她扫描你找到的所有数据，"],
+    ["VO_EP4_DataBroker_Wild04b_01", 1, "1", "要是巨人肯帮忙，我们就有希望。"],
+    ["VO_EP4_DataBroker_Wild04b_03", 0, "0", "让她扫描你找到的所有数据，"],
+    ["VO_EP4_DataBroker_Wild04_07", 1, "1", "等我把录音拼好，就能瞒过他。"],
+    ["VO_EP4_DataBroker_Wild05_02", 0, "0", "那个女孩还得靠你引路，"],
+    ["VO_EP4_DataBroker_Wild06_03", 0, "0", "最后一个阀门也拧了，我们大功告成，"],
+    ["VO_EP4_DataBroker_Wild06_04", 0, "0", "快回隧道，好让她逃出去，"],
+    ["VO_EP4_DataBroker_Wild07_02", 0, "0", "找到合适的东西，就让她拿走，"],
+    ["VO_EP4_DataBroker_Wild09_01", 0, "0", "姑娘吓得直叫，我们当然得管，"],
+    ["VO_EP4_DataBroker_Wild09_01", 1, "1", "可我们要的东西也叫巨人拿走了。"],
+    ["VO_EP4_DataBroker_Wild08_02", 0, "0", "只要他在附近，她就得放慢脚步，"],
+    ["VO_EP4_DataBroker_HelpDesk4", 1, "1", "我们急需的断线钳。"],
+    ["VO_EP4_DataBroker_HelpDesk8", 2, "2", "上面的数据我们全都要。"],
+    ["VO_EP4_Dope_BrokenKey01", 1, "1", "我们得另找条出路。"],
+    ["VO_EP4_Dope_Wild_DNAEncoder02_01", 1, "1", "我们就缺个叫“培养皿”的东西。"],
+    ["VO_EP4_Dope_Wild_DNAEncoder02_03", 0, "0", "我们好像没什么东西能放进这台机器里。"],
+    ["VO_EP4_DataBroker_Wild04", 1, "1", "等你回来，我们再照计划把事办妥。"],
+    ["VO_EP4_DataBroker_Wild10_02", 0, "0", "她得找机会取回断线钳，"],
+    ["VO_EP4_DataBroker_Wild10_02", 1, "1", "再逃到墓地，我们才能继续往前走。"],
+    ["VO_EP4_DataBroker_Wild11_02", 0, "0", "只要他在附近，她就得放慢脚步，"],
+    ["VO_EP4_DataBroker_Wild11_04", 0, "0", "她得找机会取回断线钳，"],
+    ["VO_EP4_DataBroker_Wild11_04", 1, "1", "再逃到墓地，我们才能继续往前走。"],
+    ["VO_EP4_DataBroker_Wild12_01", 1, "1", "看来有人先我们一步，在这儿待够了。"],
+    ["VO_EP4_DataBroker_Wild12_03", 1, "1", "我们得找找控水的装置，把水关小。"],
+    ["VO_EP4_DataBroker_Wild13_01", 1, "1", "得扫描眼睛才能进，我们的眼睛可不行。"],
+    ["VO_EP4_DataBroker_Wild13_03", 0, "0", "不如使个计，让他放我们过去，"],
+    ["VO_EP4_DataBroker_Wild13_04", 0, "0", "让她扫描你找到的所有数据，"],
+    ["VO_EP4_DataBroker_Wild14_01", 1, "1", "把录音拼好，就能瞒过他。"],
+    ["VO_EP4_DataBroker_Wild14_03", 0, "0", "我们来和占上风的那一半谈谈，"],
+    ["VO_EP4_DataBroker_Wild14_03", 1, "1", "让他配合做个视网膜扫描。"],
+    ["VO_EP4_DataBroker_Wild14b_01", 1, "1", "那个女孩却无辜遭了殃。"],
+    ["VO_EP4_DataBroker_Wild14b_02", 1, "1", "同时要保护好她，别让巨人伤了她。"],
+    ["VO_EP4_DataBroker_Wild15_04", 1, "1", "好像就是我们先前漏掉的识别码。"],
+    ["VO_EP4_DataBroker_Wild15_05", 1, "1", "当心那大块头，别让他耽误了我们的工夫。"],
+    ["VO_EP4_DataBroker_Wild16_01", 1, "1", "她需要转动四个阀门。"],
+    ["VO_EP4_DataBroker_Wild17_01", 0, "0", "水泵已经复位，我们大功告成，"],
+    ["VO_EP4_DataBroker_Wild17_02", 0, "0", "快回隧道，好让她逃出去，"],
+    ["VO_EP4_DataBroker_Wild18_01", 0, "0", "干得好，老朋友，我们就此别过，"],
+    ["VO_CH4_Wild_FinalEncounter_Mammoth", 4, "4", "要不是我们是一家人，我再也不跟你说话了！"]
+  ],
+  "cmn_CH5_CIN_DeepBlue": [
+    ["VO_CH5_DeepBlueFT_Hope05", 1, "1", "趁它还没炸，我们快离开这儿。"],
+    ["VO_CH5_DeepBlue_Admiral72", 0, "0", "小姐，如果有人强行把你扣在这里……"],
+    ["VO_CH5_DeepBlueChoice_Hope01", 0, "0", "等等，我们再想想。"]
+  ],
+  "cmn_CH5_CIN_Rendezvous": [
+    ["VO_CH5_RendezvousCIN_Mireille02", 1, "1", "我能让我们接管这里！"],
+    ["VO_CH5_RendezvousMireilleCIN_Mireille01", 0, "0", "我们来改写历史吧。"],
+    ["VO_CH5_RendezvousMireilleCIN_Mireille14", 0, "0", "那名未矫正者和她的朋友需要最高安全权限才能办到。"]
+  ],
+  "cmn_CH5_POI": [
+    ["VO_POI_CH5_Benedito_PokerGame", 53, "52", "嘿，费希尔，兄弟，有什么好消息？"],
+    ["VO_POI_CH5_Derringer_GoransBody", 7, "8", "应该就我们俩，长官。"],
+    ["VO_POI_CH5_Derringer_PleskoFootlocker", 19, "19", "也许你不信，我们抓到萨格那天，这儿可不是人人都在庆祝。"],
+    ["VO_POI_CH5_Derringer_PleskoFootlocker", 20, "20", "我也不愿承认，可就因为我们那么对付萨格，有些幽灵秘警可能已经……"],
+    ["VO_POI_CH5_Mireille_MireilleSuitcase", 25, "25", "那女孩就有这股不服输的劲。"]
+  ],
+  "cmn_CH5_ZagerPath": [
+    ["VO_EP5_ZagerPath_Wild01", 12, "12", "我们到那儿再聊。"],
+    ["VO_EP5_ZagerPath_Wild11", 0, "0", "我们的人马上就要向终点站进发了。"],
+    ["VO_EP5_ZagerPath_Wild12B", 3, "4", "天哪，丹尼尔，别这么明目张胆地带她从这里经过！"],
+    ["VO_EP5_ZagerPath_ConfinementALT01", 1, "1", "已经说服两个了，爱德温·张也站在我们这边。"],
+    ["VO_EP5_ZagerPath_ConfinementALT03", 1, "1", "已经说服两个了，大卫·鲍文也站在我们这边。"]
+  ],
+  "cmn_Cooper_CH1_Call": [
+    ["VO_Cooper_CH1_Atrium01_05", 0, "0", "然后就能带她去图书馆了。"],
+    ["VO_Cooper_CH1_BodyScan01_04", 0, "0", "我有办法让她\\n通过图书馆的安检。"],
+    ["VO_Cooper_CH1_Brig01_05", 0, "0", "是我把手机还给了\\n那个可怜的女孩，"],
+    ["VO_Cooper_CH1_Brig01_08", 0, "0", "我们就省了那些行话，\\n直奔主题吧。"],
+    ["VO_Cooper_CH1_Brig01_09", 0, "0", "她看不见拐角另一侧的情况，"],
+    ["VO_Cooper_CH1_BrigPC_05", 0, "0", "刚才在那个女孩房间里找到手机的人就是我！"],
+    ["VO_Cooper_CH1_BrigPC_09", 0, "0", "我们就省了那些行话，直奔主题吧。"],
+    ["VO_Cooper_CH1_BrigPC_14", 0, "0", "剩下的，我们边走边说。"],
+    ["VO_Cooper_CH1_Tut_Scouting01", 0, "0", "她看不见拐角另一侧的情况，"],
+    ["VO_Cooper_CH1_Tut_Beast06", 0, "0", "还能让你控制\\n她周围的设备。"],
+    ["VO_Cooper_CH1_Tut_MapView03", 0, "0", "要带她去图书馆……"],
+    ["VO_Cooper_CH1_Tut_PowSta_Plan04", 0, "0", "我们看看怎么回事。"],
+    ["VO_Cooper_CH1_Tut_PowSta_Plan07", 0, "0", "让她切断电网的电源。"],
+    ["VO_Cooper_CH1_Tut_PowSta_Plan10", 0, "0", "这样她就能趁黑\\n安全通过了。"],
+    ["VO_Cooper_CH1_Tut_PowSta_React06", 0, "0", "趁德令加的人还没到，\\n快带她离开那里！"],
+    ["VO_Cooper_CH1_Tut_GameCartridgePC04", 0, "0", "你能帮她找回\\n我丢失的软盘吗？"],
+    ["VO_Cooper_CH1_Tut_BannedBook01", 0, "0", "她找到了一本禁书。"],
+    ["VO_Cooper_CH1_Tut_Battery02", 0, "0", "你刚为她的手机\\n找到了一块新电池。"],
+    ["VO_Cooper_CH1_Tut_Confiscate01", 0, "0", "看来幽灵秘警已经没收了\\n她身上所有的违禁品。"],
+    ["VO_Cooper_CH1_Tut_Confiscate04", 0, "0", "就得让她从没收物品的\\n幽灵秘警身上偷回来……"],
+    ["VO_Cooper_CH1_PowerStation01_03", 0, "0", "我们给他们添点乱子。"],
+    ["VO_Cooper_CH1_PowerStation01_04", 0, "0", "萨格要是知道了，准会为我们骄傲！"],
+    ["VO_Cooper_CH1_PowerStation02_02", 0, "0", "让她切断电网的电源。"],
+    ["VO_Cooper_CH1_PowerStation03_03", 0, "0", "这样她就能安全通过了。"],
+    ["VO_Cooper_CH1_PowerStation06_04", 0, "0", "现在你必须带她\\n离开那里，"],
+    ["VO_Cooper_CH1_PowerStation07_03", 0, "0", "不过，好消息是，\\n我们已经把"],
+    ["VO_Cooper_CH1_BrigVR_03", 0, "0", "是我把手机还给那个女孩的。"],
+    ["VO_Cooper_CH1_AtriumVR_02", 0, "0", "这样她就能进入图书馆了。"]
+  ],
+  "cmn_Cooper_CH1_Inventory": [
+    ["VO_Cooper_CH1_Contraband_PINCode", 1, "1", "里面也许藏着什么东西，\\n能帮她逃出去。"],
+    ["VO_COOPER_EP3_PortableCassettePlayer", 1, "1", "现在你和她走到哪里，\\n都能听萨格的节目了！"],
+    ["VO_COOPER_GC_AxiomVerge", 5, "5", "要做出我们想玩的游戏，才不需要那些该死的公司。"]
+  ],
+  "cmn_Cooper_CH1_Item": [
+    ["VO_Cooper_CH1_Tut_BannedBookFull", 0, "0", "她找到的这本书\\n是禁书。"],
+    ["VO_Cooper_CH1_Tut_BatteryFull", 0, "0", "你刚为她的手机\\n找到了一块新电池。"],
+    ["VO_Cooper_CH1_Tut_GameCartridgePC", 3, "3", "你能帮她找回\\n我丢失的软盘吗？"]
+  ],
+  "cmn_Cooper_CH2_Call": [
+    ["VO_CH2_Cooper01_01", 0, "0", "看来你已经帮她\\n暂时脱离了危险。"],
+    ["VO_CH2_Cooper04_03", 0, "0", "我们得弄清楚到底出了什么事。"],
+    ["VO_CH2_Cooper08_02", 0, "0", "干得好，她暂时脱险了。"],
+    ["VO_CH2_Cooper08_07", 0, "0", "祝你今晚好运。没有你的帮助，她恐怕在劫难逃。"],
+    ["VO_CH2_Cooper10_01", 0, "0", "原来她想找图书馆员。"],
+    ["VO_CH2_Cooper11_01", 0, "0", "她一定很想尽快见到图书馆员。"],
+    ["VO_CH2_Cooper20_03", 0, "0", "我觉得我们得看清楚凶手是谁。"],
+    ["VO_CH2_Cooper36_03", 0, "0", "角落里有台手提音响。你和她可以用它听收集到的录音带。"],
+    ["VO_CH2_Cooper37_01", 0, "0", "她在这一带必须格外小心。"],
+    ["VO_CH2_Cooper37_04", 0, "0", "这些人动辄开枪，\\n一有机会就会对她下手。"],
+    ["VO_CH2_Cooper42_02", 0, "0", "你和她可以进入监督者办公室了。"]
+  ],
+  "cmn_Cooper_CH3_Call": [
+    ["VO_CH3_Cooper01_02", 0, "0", "看来德令加已经\\n盯上她了。"],
+    ["VO_CH3_Cooper03_01", 0, "0", "你和她现在所在的区域，\\n连我也没去过。"]
+  ],
+  "cmn_Cooper_CH5_Inventory": [
+    ["VO_COOPER_GC_InvisibleInc", 3, "3", "我们玩潜行游戏，不都是冲着剧情去的吗？"],
+    ["VO_COOPER_GC_NeverAlone", 1, "1", "主角是一位年轻女子和她的北极狐。"]
+  ],
+  "cmn_Data_Broker_Tutorial": [
+    ["VO_Databroker_Inventory_EncodedPetriDish", 3, "3", "数据丢失了……至少今天拿不到了。"]
+  ],
+  "cmn_Derringer_CH1_Cin": [
+    ["VO_CIN_Derringer_HopeRoom040", 0, "0", "这女孩已经被感染了。"]
+  ],
+  "cmn_Dope_Wild": [
+    ["useBoomBox02", 0, "0", "我们听听这盒磁带吧。"],
+    ["useBoomBox04", 0, "0", "我们放盒磁带吧。"],
+    ["cantOpenDoorHack06", 0, "0", "锁住了……我们想办法打开吧。"],
+    ["idleNoInput04", 0, "0", "我们是在玩游戏吗？"],
+    ["goSteal03", 0, "0", "我们去顺点东西吧。"],
+    ["exitGreenhouseWOBoltcutters", 0, "0", "要不，我们把断线钳拿过来？"],
+    ["goToMausoleum01", 0, "0", "我们回那扇缠着链条的门那儿去吧。"],
+    ["keycardReminder01", 0, "0", "不知道我们捡到的塑料钥匙能打开什么。"],
+    ["lastValve", 0, "0", "听这动静，我们做对了！"],
+    ["OasisGate", 1, "1", "这下我们过不去了。"],
+    ["desequencerEnroute03", 0, "0", "我们放个培养皿听听吧。"],
+    ["DNAEncoder02_01", 1, "1", "我们就缺个叫“培养皿”的东西。"],
+    ["DNAEncoder02_03", 0, "0", "我们好像没带能让这机器动起来的东西。"],
+    ["failedPumpActivation04", 1, "1", "我们该怎么办？"],
+    ["Drained_Water", 0, "0", "水退了，是我们干的吗？"]
+  ],
+  "cmn_GuardB_Wild": [
+    ["VO_Wild_GuardB_HopeCaptured03", 0, "0", "抓到那个女孩了。"],
+    ["VO_Wild_GuardB_HopeCaptured04", 0, "0", "已抓获目标。"],
+    ["VO_Wild_GuardB_HopeLost03", 0, "0", "我跟丢了那个女孩。"],
+    ["VO_Wild_GuardB_HopeLost05", 0, "0", "那女孩去哪了？"],
+    ["VO_Wild_GuardB_HopeLost08", 0, "0", "我们跟丢了那个女孩。"],
+    ["VO_Wild_GuardB_HopeLost09", 0, "0", "目标脱离视线。"],
+    ["VO_Wild_GuardB_RadioChatter13", 0, "0", "没发现那个女孩。"]
+  ],
+  "cmn_GuardC_Wild": [
+    ["VO_Wild_GuardC_HopeCaptured03", 0, "0", "抓到那个女孩了。"],
+    ["VO_Wild_GuardC_HopeCaptured04", 0, "0", "已抓获目标。"],
+    ["VO_Wild_GuardC_HopeLost03", 0, "0", "跟丢了那个女孩。"],
+    ["VO_Wild_GuardC_HopeLost05", 0, "0", "那女孩去哪了？"],
+    ["VO_Wild_GuardC_HopeLost08", 0, "0", "我们跟丢了那个女孩。"],
+    ["VO_Wild_GuardC_HopeLost09", 0, "0", "目标脱离视线。"],
+    ["VO_Wild_GuardC_RadioChatter13", 0, "0", "没发现那个女孩。"],
+    ["VO_Wild_GuardC_EP5HopeCaptured04", 0, "0", "已抓获德令加要找的那个女孩。"]
+  ],
+  "cmn_GuardD_Wild": [
+    ["VO_Wild_GuardD_EP5HopeCaptured04", 0, "0", "已抓获德令加要找的那个女孩。"]
+  ],
+  "cmn_GuardE_Wild": [
+    ["VO_Wild_GuardE_EP5HopeCaptured04", 0, "0", "已抓获德令加要找的那个女孩。"]
+  ],
+  "cmn_GuardF_Wild": [
+    ["VO_Wild_GuardF_HopeCaptured03", 0, "0", "抓到那个女孩了。"],
+    ["VO_Wild_GuardF_HopeCaptured04", 0, "0", "已抓获目标。"],
+    ["VO_Wild_GuardF_HopeLost03", 0, "0", "我跟丢了那个女孩。"],
+    ["VO_Wild_GuardF_HopeLost05", 0, "0", "那女孩去哪了？"],
+    ["VO_Wild_GuardF_HopeLost08", 0, "0", "我们跟丢了那个女孩。"],
+    ["VO_Wild_GuardF_HopeLost09", 0, "0", "目标脱离视线。"],
+    ["VO_Wild_GuardF_RadioChatter13", 0, "0", "没发现那个女孩。"],
+    ["VO_Wild_GuardF_EP5_HopeCaptured04", 0, "0", "已抓获德令加要找的那个女孩。"]
+  ],
+  "cmn_GuardG_Wild": [
+    ["VO_Wild_GuardG_HopeCaptured03", 0, "0", "抓到那个女孩了。"],
+    ["VO_Wild_GuardG_HopeCaptured04", 0, "0", "已抓获目标。"],
+    ["VO_Wild_GuardG_HopeLost03", 0, "0", "我跟丢了那个女孩。"],
+    ["VO_Wild_GuardG_HopeLost05", 0, "0", "那女孩去哪了？"],
+    ["VO_Wild_GuardG_HopeLost08", 0, "0", "我们跟丢了那个女孩。"],
+    ["VO_Wild_GuardG_HopeLost09", 0, "0", "目标脱离视线。"],
+    ["VO_Wild_GuardG_RadioChatter13", 0, "0", "没发现那个女孩。"],
+    ["VO_Wild_GuardG_EP5HopeCaptured04", 0, "0", "已抓获德令加要找的那个女孩。"]
+  ],
+  "cmn_Guard_Wild": [
+    ["VO_Wild_Guard_AboutHope239", 0, "0", "不得不承认，她很有毅力。"],
+    ["VO_Wild_Guard_HopeCaptured114", 0, "0", "抓到那个女孩了。"],
+    ["VO_Wild_Guard_HopeCaptured115", 0, "0", "已抓获目标。"],
+    ["VO_Wild_Guard_HopeLost094", 0, "0", "我跟丢了那个女孩。"],
+    ["VO_Wild_Guard_HopeLost096", 0, "0", "那女孩去哪了？"],
+    ["VO_Wild_Guard_HopeLost099", 0, "0", "我们跟丢了那个女孩。"],
+    ["VO_Wild_Guard_HopeLost100", 0, "0", "目标脱离视线。"],
+    ["VO_Wild_Guard_HopePursuing089", 0, "0", "我正在追那个女孩。"],
+    ["VO_Wild_Guard_HopePursueFailOutsideArea108", 0, "0", "那个女孩已逃出我的巡逻区。"],
+    ["VO_Wild_Guard_RadioChatter226", 0, "0", "没发现那个女孩。"]
+  ],
+  "cmn_Haystack": [
+    ["VO_Haystack_390E", 23, "23", "我亲自给你打电话，我们约个时间做检查。"],
+    ["VO_Haystack_DC", 48, "47", "重点是，我们不用等陆地浮出水面，"],
+    ["VO_EP5_DC_Phase01", 1, "1", "我们不用等陆地浮出水面，"]
+  ],
+  "cmn_Hope_CH1_Mayday": [
+    ["VO_Hope_Mayday_CH1_Call0302", 1, "1", "有一次，走廊那头的几个女孩"],
+    ["VO_Hope_Mayday_CH1_Call0702", 1, "1", "我不知道该怎么办。也许你有办法？"]
+  ],
+  "cmn_Hope_CH1_Vin": [
+    ["VO_VIN_Hope_AtriumDoor138", 0, "0", "看来你有主意了。我们怎么做？"],
+    ["VO_VIN_Hope_AtriumReturn252", 0, "0", "我们把门打开吧。"],
+    ["VO_VIN_Hope_AtriumReturn255", 0, "0", "好了，我们走吧……"],
+    ["VO_VIN_Hope_BodyScan01_259", 0, "0", "得先引开幽灵秘警，\\n不然我们过不去。"],
+    ["VO_VIN_Hope_BodyScan01_265", 0, "0", "我们去哪儿？"],
+    ["VO_VIN_Hope_PanicRoom221", 0, "0", "又一扇门打不开。我们被困住了吗？"],
+    ["VO_VIN_Hope_PanicRoom223b", 0, "0", "我们回中庭吧。"],
+    ["VO_VIN_Hope_PostPanicRoom231", 0, "0", "把他们引开，我们再走。"],
+    ["VO_VIN_Hope_PostPanicRoom234", 0, "0", "趁米雷耶还没发现，\\n我们快走……"],
+    ["VO_VIN_Hope_PostPanicRoom235", 0, "0", "我们回中庭吧。"],
+    ["VO_VIN_Hope_PowerStation01_270", 0, "0", "好了，我们现在\\n回发电站吧。"],
+    ["VO_VIN_Hope_DiningRoom199", 0, "0", "好，趁她还没来，\\n我们快走。"],
+    ["VO_VIN_Hope_DiningRoom199", 0, "1", "好，趁她还没来，\\n我们快走。"]
+  ],
+  "cmn_Hope_Wild": [
+    ["VO_Hope_Wild_Annoyed_212b", 0, "0", "我们没空做这个。"],
+    ["VO_Hope_Wild_Annoyed_212e", 0, "0", "我们没空做这个。"],
+    ["VO_Hope_Wild_Annoyed_212g", 0, "0", "我们没空看那个。"],
+    ["VO_Hope_Wild_EscapeSuccess_0058", 0, "0", "谢谢你救我出来。\\n我们继续吧。"],
+    ["VO_Hope_Wild_HelpPassPanel_0225", 0, "0", "找到正确的密码，\\n我们就能开门了。"],
+    ["VO_Hope_Wild_ItemBoxUnlock_0035", 0, "0", "我们能弄开箱子上的锁吗？"],
+    ["VO_Hope_Wild_OutOfRange_0066", 0, "0", "我们别离得太远。"],
+    ["VO_Hope_Wild_PickPock_0241", 0, "0", "我们去顺点东西吧。"],
+    ["VO_Hope_Wild_POIBoombox_0313", 0, "0", "我们听听萨格说了什么。"],
+    ["VO_Hope_Wild_POIBoombox_0315", 0, "0", "我们听听萨格的磁带吧。"],
+    ["VO_Hope_Wild_POIProjector_0318", 0, "0", "我们放来看看吧。"],
+    ["VO_Hope_Wild_RecoverItem_0071", 0, "0", "他偷了我的东西。要不要偷回来？"],
+    ["VO_Hope_Wild_RecoverItem_0071b", 0, "0", "他偷了我的东西。我们偷回来怎么样？"],
+    ["VO_Hope_Wild_Scared_245b", 0, "0", "我们还是赶紧走吧。"],
+    ["VO_Hope_Wild_SeeFoeLoyal_0340", 0, "0", "忠诚者……我讨厌这些人。"],
+    ["VO_Hope_Wild_Denied05", 0, "0", "锁了。我们想想办法吧。"],
+    ["VO_Hope_Wild_DeniedScrewdriver03", 0, "0", "要打开这个通风口，我们得有把螺丝刀。"],
+    ["VO_Hope_Wild_Idle2_17", 0, "0", "我们还是接着走吧。"],
+    ["VO_Hope_Wild_InConfinement01", 0, "0", "我们能想办法出去吗？"],
+    ["VO_Costume_HopeGravityRush04", 0, "0", "都说金发女孩更懂得享受生活。"],
+    ["VO_Costume_HopeRunner03", 0, "0", "他们谁都跑不过我们。"],
+    ["VO_EP5_Hope_Wild_BustedDoor02", 0, "0", "我们过不去了。"]
+  ],
+  "cmn_Mireille_CH1_Cin": [
+    ["VO_CIN_Mireille_HopeRoom30", 0, "0", "这个未矫正者，我自己能处理。"]
+  ],
+  "cmn_Zager_CH1_Tapes": [
+    ["VO_Zager_01Drifter", 25, "25", "可要藏起一整个房间……\\n那几乎不可能。"]
+  ],
+  "cmn_Zager_CH4_Tapes": [
+    ["VO_Zager_20TheConfessor", 5, "5", "我们还是开个好头吧。"]
+  ]
+}

@@ -3,7 +3,7 @@ using UnityEngine;
 
 namespace RepubliqueSDR
 {
-    // The controller lives on the game's final image-correction camera.
+    // The persistent controller hosts input only. Scene cameras can change mid-level.
     public sealed class Calibration : MonoBehaviour
     {
         const string Key = "RepubliqueSDR.v1.";
@@ -19,6 +19,9 @@ namespace RepubliqueSDR
         float repeatAt;
         bool open, compare;
         Correction correction;
+        Camera[] cameras = new Camera[16];
+        Camera target;
+        bool adjusting;
         Material material;
         Texture2D ramp;
         RenderTexture preview;
@@ -38,8 +41,6 @@ namespace RepubliqueSDR
                 var panel = controller.gameObject.AddComponent<Calibration>();
                 panel.material = new Material(shader);
                 panel.material.hideFlags = HideFlags.HideAndDontSave;
-                panel.correction = controller.gameObject.AddComponent<Correction>();
-                panel.correction.effect = panel.material;
                 panel.Load();
                 panel.Apply();
                 Debug.Log("[RepubliqueSDR] Calibration ready (F8)");
@@ -56,10 +57,49 @@ namespace RepubliqueSDR
         void Apply()
         {
             // Same packing as CC_BrightnessContrastGamma. Zero is an exact bypass.
-            correction.enabled = !compare && (values[0] != 0 || values[1] != 0 || values[2] != 0);
+            adjusting = !compare && (values[0] != 0 || values[1] != 0 || values[2] != 0);
+            if (correction) correction.enabled = adjusting;
             material.SetVector("_BCG", new Vector4(1 + .01f * values[1],
                 1 + .01f * values[2], 1f / (1 + .01f * values[0]), 0));
             material.SetVector("_Coeffs", new Vector4(.5f, .5f, .5f, 1));
+        }
+
+        void Detach()
+        {
+            if (correction)
+            {
+                correction.enabled = false;
+                Destroy(correction);
+            }
+            correction = null;
+            target = null;
+        }
+
+        void LateUpdate()
+        {
+            if (!material || current != this || !adjusting) return;
+            int count = Camera.allCamerasCount;
+            if (count > cameras.Length) cameras = new Camera[count + 4];
+            count = Camera.GetAllCameras(cameras);
+            Camera best = null;
+            for (int i = 0; i < count; ++i)
+            {
+                Camera c = cameras[i];
+                cameras[i] = null;
+                // Exclude empty compositors, UI-only layers and inset views.
+                if (!c || c.orthographic || (c.cullingMask & ~(32 | 4096)) == 0 ||
+                    c.rect.width < .8f || c.rect.height < .8f) continue;
+                if (best && !best.targetTexture && c.targetTexture) continue;
+                if (!best || (best.targetTexture && !c.targetTexture) ||
+                    c.depth > best.depth) best = c;
+            }
+            if (best && best == target && correction) return;
+            Detach();
+            if (!best) return;
+            target = best;
+            correction = target.gameObject.AddComponent<Correction>();
+            correction.effect = material;
+            Debug.Log("[RepubliqueSDR] Scene camera: " + target.name + " depth=" + target.depth);
         }
 
         void Close(bool save)
@@ -78,7 +118,7 @@ namespace RepubliqueSDR
 
         void Update()
         {
-            if (!correction || !material) return;
+            if (!material) return;
             if (current && current != this && current.isActiveAndEnabled) return;
             current = this;
             if (Input.GetKeyDown(KeyCode.F8))
@@ -152,7 +192,7 @@ namespace RepubliqueSDR
             try
             {
                 PrepareUI();
-                if (correction.enabled) Graphics.Blit(ramp, preview, material);
+                if (adjusting) Graphics.Blit(ramp, preview, material);
                 RenderTexture.active = active;
                 float scale = Mathf.Min(Screen.width / 1600f, Screen.height / 900f);
                 GUI.depth = -2000;
@@ -161,10 +201,12 @@ namespace RepubliqueSDR
                 Box(0, 0, 492, 432, new Color(.025f, .044f, .06f, .96f));
                 Box(0, 0, 492, 3, accent);
                 Text(24, 16, "亮度校准", 23, Color.white);
-                Text(428, 16, "SDR", 15, accent);
+                bool live = correction && correction.lastFrame >= Time.frameCount - 1;
+                Text(340, 16, !adjusting ? "SDR · 原画面" :
+                    live ? "SDR · 实时预览" : "SDR · 等待画面", 15, accent);
                 Text(24, 54, hints[selected], 16, muted);
                 GUI.color = Color.white;
-                GUI.DrawTexture(new Rect(24, 98, 444, 64), correction.enabled ? (Texture)preview : ramp, ScaleMode.StretchToFill, false);
+                GUI.DrawTexture(new Rect(24, 98, 444, 64), adjusting ? (Texture)preview : ramp, ScaleMode.StretchToFill, false);
                 Text(24, 165, "两排色块从左到右应逐渐变亮，尽量分清相邻色阶。", 15, muted);
                 for (int i = 0; i < 3; i++)
                 {
@@ -193,12 +235,13 @@ namespace RepubliqueSDR
         void OnDisable()
         {
             if (current == this) current = null;
-            if (open && correction) Close(false);
+            if (open && material) Close(false);
+            Detach();
         }
 
         void OnDestroy()
         {
-            if (correction) Destroy(correction);
+            Detach();
             if (material) Destroy(material);
             if (ramp) Destroy(ramp);
             if (preview) Destroy(preview);
@@ -209,9 +252,15 @@ namespace RepubliqueSDR
     public sealed class Correction : MonoBehaviour
     {
         public Material effect;
+        public int lastFrame = -2;
         void OnRenderImage(RenderTexture source, RenderTexture destination)
         {
-            if (effect) Graphics.Blit(source, destination, effect);
+            if (effect)
+            {
+                Graphics.Blit(source, destination, effect);
+                if (lastFrame < 0) Debug.Log("[RepubliqueSDR] First scene blit " + source.width + "x" + source.height);
+                lastFrame = Time.frameCount;
+            }
             else Graphics.Blit(source, destination);
         }
     }
