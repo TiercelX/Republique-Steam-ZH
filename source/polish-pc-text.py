@@ -791,6 +791,23 @@ REVIEWED_CUES = {
         ('VO_Zager_21TheTruth', 28, '28'): '朋友，你胆子可真够大的！',
     },
 }
+
+
+# Each row stores audio cue, subtitle index, original subtitle ID and Chinese text.
+# The later pass supersedes individual readings from the first pass.
+def load_dialogue_review():
+    path = Path(__file__).with_name("dialogue-review.json")
+    for asset, entries in json.loads(path.read_text(encoding="utf-8")).items():
+        cues = {}
+        for cue, index, subtitle_id, text in entries:
+            key = (cue, index, subtitle_id)
+            if key in cues or not text.strip():
+                raise ValueError(f"Duplicate or empty subtitle: {asset} {key}")
+            cues[key] = text
+        REVIEWED_CUES.setdefault(asset, {}).update(cues)
+
+
+load_dialogue_review()
 for asset, cues in REVIEWED_CUES.items():
     DIALOGUE.update({(asset, key): text for key, text in cues.items()})
 
