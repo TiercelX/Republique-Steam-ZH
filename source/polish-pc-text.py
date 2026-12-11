@@ -811,6 +811,7 @@ load_dialogue_review("dialogue-review.json")
 for chapter in range(1, 6):
     load_dialogue_review(f"chapter-{chapter}.json")
 load_dialogue_review("cross-dialogue.json")
+load_dialogue_review("context-dialogue.json")
 UI.update(json.loads(Path(__file__).with_name("cross-ui.json").read_text(encoding="utf-8")))
 for asset, cues in REVIEWED_CUES.items():
     DIALOGUE.update({(asset, key): text for key, text in cues.items()})
@@ -831,6 +832,14 @@ POI_REVIEW = {}
 load_poi_review("poi-1-2.json", POI_REVIEW)
 load_poi_review("poi-3-5.json", POI_REVIEW)
 load_poi_review("cross-poi.json", POI_REVIEW)
+load_poi_review("context-poi.json", POI_REVIEW)
+
+CAMERA_LABELS = json.loads(Path(__file__).with_name("camera-labels.json").read_text(encoding="utf-8"))
+MAP_LABELS = {"Archives": "档案室", "Investigation": "调查室", "Cafeteria": "食堂",
+              "Staff Dining": "员工餐厅", "Printing": "文印室", "Morning Bell": "《晨钟》报社",
+              "Atlantic Server": "大西洋机房", "Pacific Server": "太平洋机房"}
+ABILITY_LABELS = {"BatterySiphon": "抽取电力", "Uncensor": "解除审查", "Silence": "静音",
+                  "Overload": "分散注意力", "Read": "扫描邮件", "ExtraTime": "延长时间"}
 
 
 def glossary(english, chinese):
@@ -872,6 +881,21 @@ def edit(english, localized, name, vr_english, vr_chinese):
                 text = chn[key].text or ""
                 if "..." in text and re.search(r"[一-鿿]", text):
                     replace(chn[key], text, re.sub(r"\.{3,}", "……", text), "Dialogue ellipses")
+    elif mode == "BioCams":
+        labels = {cam.get("GUID"): cam.text for cam in english.findall("BioCam")}
+        for cam in localized.findall("BioCam"):
+            source = labels.get(cam.get("GUID"))
+            if source in CAMERA_LABELS:
+                replace(cam, cam.text, CAMERA_LABELS[source], "Camera labels")
+    elif mode == "MapLabels":
+        labels = keyed_rows(english)
+        for key, label in keyed_rows(localized).items():
+            if key in labels and labels[key].text in MAP_LABELS:
+                replace(label, label.text, MAP_LABELS[labels[key].text], "Map labels")
+    elif mode == "abilities":
+        for ability, title in ABILITY_LABELS.items():
+            label = localized.find(f"{ability}/friendlyname")
+            replace(label, label.text, title, "Ability labels")
     elif mode == "characters":
         for key, elem in tree_leaves(localized).items():
             if key[-1:] == ("domain",) and elem.text:
@@ -891,6 +915,17 @@ def edit(english, localized, name, vr_english, vr_chinese):
                         attr, check_markup=False)
             else:
                 replace(target, old, glossary(source, old), "Character and setting terminology", attr)
+        # Commentary detail headers have their own field, separate from list titles.
+        for (item_id, attr), (item, _) in chn.items():
+            if attr != "textHead" or not item_id.startswith(("DEV_POI_", "CH1_dev_com_")):
+                continue
+            title = item.get("displayName", "")
+            old = item.get(attr)
+            if not re.search("[一-鿿]", title):
+                raise ValueError(f"Untranslated commentary title: {item_id}")
+            if r"\n" in old:
+                title = title.replace(" - ", r" -\n", 1)
+            replace(item, old, title, "Commentary headers", attr)
     elif mode in ("TriviaPuzzleManager", "JournalismPuzzle"):
         eng, chn = tree_leaves(english), tree_leaves(localized)
         ve = tree_leaves(vr_english) if vr_english is not None else {}
@@ -976,6 +1011,14 @@ def main():
         for key, text in fields.items():
             element, attribute = rendered[key]
             assert element.get(attribute) == text, (name, key)
+    cameras = {cam.get("GUID"): cam.text for cam in read_output("cmn_BioCamNames")[1]}
+    assert set(CAMERA_LABELS) <= {cam.text for cam in read("BioCamNames")[1]}
+    for cam in read("BioCamNames")[1]:
+        if cam.text in CAMERA_LABELS:
+            assert cameras[cam.get("GUID")] == CAMERA_LABELS[cam.text], cam.text
+    for item in read_output("cmn_EnvDataStrings")[1]:
+        if item.get("id", "").startswith(("DEV_POI_", "CH1_dev_com_")):
+            assert item.get("textHead").replace(r"\n", " ") == item.get("displayName"), item.get("id")
     # All non-display values in the four puzzle XML files must remain identical.
     for name in expected:
         before = read(name)[1]

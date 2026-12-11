@@ -1,0 +1,75 @@
+{
+  "cmn_Intercom_Wild": [
+    ["VO_Wild_Guard_EvilCameraSpotted_03", 0, "0", "目标在情报区逃脱。立即抓捕。"]
+  ],
+  "cmn_Hope_CH1_Cin": [
+    ["VO_Hope_CH1_HopeRoomFT05", 0, "0", "他们要把我抹掉。"],
+    ["VO_Hope_CH1_HopeRoomFT06", 0, "0", "把真正的我彻底抹掉。"],
+    ["VO_CIN_Hope_HopeCell092", 0, "0", "你也不过是又一双盯着我的眼睛。"],
+    ["VO_CIN_Hope_HopeCell094", 0, "0", "看着他们监视我。"],
+    ["VO_CIN_Hope_HopeCell095", 0, "0", "很快，你还会看着他们把我抹掉。"],
+    ["VO_CIN_Hope_HopeCellIdle098", 0, "0", "我病了。"],
+    ["VO_CIN_Hope_HopeCellIdle099", 0, "0", "可我明明没觉得自己有病。"]
+  ],
+  "cmn_Mireille_CH1_Cin": [
+    ["VO_Mireille_CH1_Interrogation032", 0, "0", "这儿有个迷了路的未矫正者。"],
+    ["VO_CIN_Mireille_HopeRoom11b", 0, "0", "这东西有毒。"],
+    ["VO_CIN_Mireille_HopeRoom12", 0, "0", "谁给你灌的这种毒？"],
+    ["VO_CIN_Mireille_HopeRoom19", 0, "0", "在哪儿？"],
+    ["VO_CIN_Mireille_HopeRoom20", 0, "0", "我没问那本被涂改的《宣言》。"],
+    ["VO_CIN_Mireille_HopeRoom21", 0, "0", "那东西到底在哪儿？"],
+    ["VO_CIN_Mireille_HopeRoom22", 0, "0", "说出来。不然，我就向他们告发你。"],
+    ["VO_CIN_Mireille_HopeRoom25", 0, "0", "孩子，告诉我，东西在哪儿？"],
+    ["VO_CIN_Mireille_HopeRoom30", 0, "0", "这孩子我自己管得了。"],
+    ["VO_CIN_Mireille_HopeRoom32", 1, "1", "这是毒害心智的东西。"],
+    ["VO_CIN_Mireille_HopeRoom34", 0, "0", "不止如此。"],
+    ["VO_CIN_Mireille_HopeRoom34b", 0, "0", "这本《宣言》被污染了。写上去的那些话，出自萨格。"],
+    ["VO_CIN_Mireille_HopeRoom46", 0, "0", "没有我的许可，谁也不准对她施行矫正。"],
+    ["VO_CIN_Mireille_HopeRoom53", 0, "0", "你也得谨慎行事。"],
+    ["VO_VIN_Mireille_Escort319", 0, "0", "你打了那通电话，把这个外人引进了我们的共和国。"]
+  ],
+  "cmn_CH3_POI": [
+    ["VO_POI_CH3_Mattie_MattieVoiceMachine", 18, "19", "你打小在弗吉尼亚州的布莱克斯堡长大，\\n倒是说说，怎么学来"],
+    ["VO_POI_CH3_Mattie_MattieVoiceMachine", 19, "20", "这么一口别有风情的\\n法国腔？"],
+    ["VO_POI_CH3_Mattie_MattieVoiceMachine", 20, "21", "嗯？普里多小姐？"],
+    ["VO_POI_CH3_Mattie_MattieVoiceMachine", 22, "23", "萨德小姐……"],
+    ["VO_POI_CH3_Mireille_CaseHope_BrokenMirror", 15, "13", "她再这样下去要把镜子砸碎了。"],
+    ["VO_POI_CH3_Mireille_CaseHope_BrokenMirror", 16, "14", "那就算她倒霉。"],
+    ["VO_POI_CH3_Mireille_CaseHope_BrokenMirror", 17, "15", "快进去，别让碎片划伤她。"],
+    ["VO_POI_CH3_Mireille_CaseHope_BrokenMirror", 18, "16", "再叫库珀来换面镜子。"],
+    ["VO_POI_CH3_Mireille_CaseHope01_Voicemail", 1, "1", "把未矫正者 390-H 的案子结了。"],
+    ["VO_POI_CH3_Mireille_CaseHope01_Voicemail", 2, "2", "我决定暂时不给她做矫正。"]
+  ],
+  "cmn_CH4_CIN_EndCredits": [
+    ["CIN_CH4_EndCredits", 2, "2", "是啊，今天早上确实不错，同志。"],
+    ["CIN_CH4_EndCredits", 4, "4", "东边走廊有个镜像人碎了。"],
+    ["CIN_CH4_EndCredits", 5, "5", "叫人去把碎片扫干净。"]
+  ],
+  "cmn_CH4_POI": [
+    ["VO_POI_CH4_ZagerReleasesMirrors", 6, "5", "他们会失望的。"],
+    ["VO_POI_CH4_ZagerReleasesMirrors", 11, "10", "我们不能出去淋雨。"],
+    ["VO_POI_CH4_ZagerReleasesMirrors", 13, "12", "镜子起了雾，什么也照不出来。"],
+    ["VO_POI_CH4_ZagerReleasesMirrors", 14, "13", "行吧……你们这儿有谁脑子没坏吗？"],
+    ["VO_POI_CH4_ZagerReleasesMirrors", 15, "14", "我的没坏。"],
+    ["VO_POI_CH4_ZagerReleasesMirrors", 16, "15", "手放下！"]
+  ],
+  "cmn_CH4_PetriDish": [
+    ["VO_POI_CH4_PetriDish_TheTie", 15, "16", "正好，让大家也听听我们的说法。"],
+    ["VO_POI_CH4_PetriDish_TheTie", 18, "19", "照实说。这样，你就跟他们说……"],
+    ["VO_POI_CH4_PetriDish_TheTie", 19, "20", "就职典礼那晚你怎么跟我说的，就怎么跟他们说。"],
+    ["VO_POI_CH4_PetriDish_TheTie", 21, "22", "我坚信，本局肩负的使命是正当的。"],
+    ["VO_POI_CH4_PetriDish_TheTie", 22, "23", "这份信念早已融入我的灵魂。"],
+    ["VO_POI_CH4_PetriDish_TheTie", 24, "25", "“灵魂”用得好。"],
+    ["VO_POI_CH4_PetriDish_TheTie", 26, "27", "我们要保护国家、"],
+    ["VO_POI_CH4_PetriDish_TheTie", 28, "29", "驻外特工，不让他们受到外来威胁。"],
+    ["VO_POI_CH4_PetriDish_TheTie", 29, "30", "把“呃”去掉。其他都很好。还有，别忘了……"]
+  ],
+  "cmn_CH5_MireillePath": [
+    ["VO_EP5_Mireille_Wild_Terminus02_01", 1, "1", "孩子，这回我可真是让你当心脚下。"],
+    ["VO_EP5_Mireille_Wild_Terminus02_01", 2, "2", "这要是摔下去，可够呛。"]
+  ],
+  "cmn_Dope_Wild": [
+    ["rainAndFog03", 0, "0", "船长说，镜子一淋雨就会起雾。"],
+    ["mausoleumWaterA02", 0, "0", "佩雷茨博士说，镜子到了水底下就不灵了。"]
+  ]
+}
