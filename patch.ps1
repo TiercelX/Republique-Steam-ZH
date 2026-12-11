@@ -71,7 +71,7 @@ try {
         $before = @{}
         foreach ($e in $entries) {
             $live = Join-Path $managed $e.Name
-            Assert-Hash $live @($e.Original,$e.Adaptive,$e.Patched)
+            Assert-Hash $live @($e.Original,$e.Adaptive,$e.Patched,$e.PreviousAdaptive,$e.PreviousStandard)
             Save-Original $live (Join-Path $backup $e.Name) $e.Original
             $before[$e.Name] = (Get-FileHash -LiteralPath $live).Hash
         }

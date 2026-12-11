@@ -51,6 +51,31 @@ InsertBefore(scale, start,
     Instruction.Create(OpCodes.Ldc_R4, 0.7f),
     Instruction.Create(OpCodes.Ret));
 
+// The keyboard diagram uses negative leading tuned for its original bitmap font.
+// At 13 px, -13 and -30 leave no positive line advance for dynamic CJK glyphs.
+{
+    var controls = game.GetType("UIMainMenuPCControlsLocalization");
+    var startControls = FindMethod(controls, "Start");
+    var first = startControls.Body.Instructions[0];
+    var language = game.ImportReference(FindMethod(localization, "GetCurrentLanguage"));
+    var setSpacing = FindMethod(game.GetType("UILabel"), "set_spacingY");
+    var setup = new List<Instruction>
+    {
+        Instruction.Create(OpCodes.Call, language),
+        Instruction.Create(OpCodes.Ldc_I4_S, (sbyte)Mandarin),
+        Instruction.Create(OpCodes.Bne_Un, first)
+    };
+    foreach (var key in new[] { "1", "2", "3", "4", "Q", "Shift", "WASD", "F" })
+    {
+        var field = controls.Fields.Single(f => f.Name == "_labelButton" + key);
+        setup.Add(Instruction.Create(OpCodes.Ldarg_0));
+        setup.Add(Instruction.Create(OpCodes.Ldfld, field));
+        setup.Add(Instruction.Create(OpCodes.Ldc_I4_2));
+        setup.Add(Instruction.Create(OpCodes.Callvirt, setSpacing));
+    }
+    InsertBefore(startControls, first, setup.ToArray());
+}
+
 if (args.Length == 3)
 {
     // Give the CJK label enough logical height before requesting larger glyphs
