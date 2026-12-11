@@ -59,8 +59,9 @@ namespace RepubliqueSDR
             // Same packing as CC_BrightnessContrastGamma. Zero is an exact bypass.
             adjusting = !compare && (values[0] != 0 || values[1] != 0 || values[2] != 0);
             if (correction) correction.enabled = adjusting;
-            material.SetVector("_BCG", new Vector4(1 + .01f * values[1],
-                1 + .01f * values[2], 1f / (1 + .01f * values[0]), 0));
+            // 20 brightness steps double the gain. Keep contrast fine near black.
+            material.SetVector("_BCG", new Vector4((float)Math.Pow(2, values[1] / 20.0),
+                1 + .0015f * values[2], 1f / (1 + .01f * values[0]), 0));
             material.SetVector("_Coeffs", new Vector4(.5f, .5f, .5f, 1));
         }
 
@@ -152,16 +153,16 @@ namespace RepubliqueSDR
             if (style == null) style = new GUIStyle { font = font, alignment = TextAnchor.MiddleLeft };
             if (!ramp)
             {
-                // Two rows of sRGB samples. The preview passes through the same shader as the scene.
+                // Keep the swatches in raw shader units throughout the IMGUI preview.
                 byte[] data = { 176, 196, 212, 224, 234, 242, 248, 255, 0, 8, 16, 24, 32, 44, 56, 72 };
                 var pixels = new Color32[data.Length];
                 for (int i = 0; i < data.Length; i++)
                     pixels[i] = new Color32(data[i], data[i], data[i], 255);
-                ramp = new Texture2D(8, 2, TextureFormat.RGBA32, false);
+                ramp = new Texture2D(8, 2, TextureFormat.RGBA32, false, true);
                 ramp.filterMode = FilterMode.Point;
                 ramp.SetPixels32(pixels);
                 ramp.Apply(false, true);
-                preview = new RenderTexture(8, 2, 0, RenderTextureFormat.ARGB32);
+                preview = new RenderTexture(8, 2, 0, RenderTextureFormat.ARGB32, RenderTextureReadWrite.Linear);
                 preview.filterMode = FilterMode.Point;
             }
         }
@@ -192,8 +193,18 @@ namespace RepubliqueSDR
             try
             {
                 PrepareUI();
-                if (adjusting) Graphics.Blit(ramp, preview, material);
-                RenderTexture.active = active;
+                // Even at zero, use the same blit and texture as adjacent steps.
+                bool previousWrite = GL.sRGBWrite;
+                try
+                {
+                    GL.sRGBWrite = false;
+                    Graphics.Blit(ramp, preview, material);
+                }
+                finally
+                {
+                    RenderTexture.active = active;
+                    GL.sRGBWrite = previousWrite;
+                }
                 float scale = Mathf.Min(Screen.width / 1600f, Screen.height / 900f);
                 GUI.depth = -2000;
                 GUI.matrix = Matrix4x4.TRS(new Vector3(36 * scale, (Screen.height - 432 * scale) / 2, 0),
@@ -206,7 +217,7 @@ namespace RepubliqueSDR
                     live ? "SDR · 实时预览" : "SDR · 等待画面", 15, accent);
                 Text(24, 54, hints[selected], 16, muted);
                 GUI.color = Color.white;
-                GUI.DrawTexture(new Rect(24, 98, 444, 64), adjusting ? (Texture)preview : ramp, ScaleMode.StretchToFill, false);
+                GUI.DrawTexture(new Rect(24, 98, 444, 64), preview, ScaleMode.StretchToFill, false);
                 Text(24, 165, "两排色块从左到右应逐渐变亮，尽量分清相邻色阶。", 15, muted);
                 for (int i = 0; i < 3; i++)
                 {
