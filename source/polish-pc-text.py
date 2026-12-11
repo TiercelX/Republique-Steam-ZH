@@ -809,8 +809,26 @@ def load_dialogue_review(filename):
 
 load_dialogue_review("dialogue-review.json")
 load_dialogue_review("chapter-1.json")
+load_dialogue_review("chapter-2.json")
 for asset, cues in REVIEWED_CUES.items():
     DIALOGUE.update({(asset, key): text for key, text in cues.items()})
+
+
+def load_poi_review():
+    path = Path(__file__).with_name("poi-1-2.json")
+    reviews = {}
+    for asset, entries in json.loads(path.read_text(encoding="utf-8")).items():
+        fields = {}
+        for item_id, attribute, text in entries:
+            key = (item_id, attribute)
+            if key in fields or not text.strip():
+                raise ValueError(f"Duplicate or empty POI field: {asset} {key}")
+            fields[key] = text
+        reviews[asset] = fields
+    return reviews
+
+
+POI_REVIEW = load_poi_review()
 
 
 def glossary(english, chinese):
@@ -858,12 +876,15 @@ def edit(english, localized, name, vr_english, vr_chinese):
                 replace(elem, elem.text, elem.text.replace("普利扎科", "幽灵秘警"), "Character domains")
     elif mode in ("BaseItemCollection", "EnvDataStringsCollection"):
         eng, chn = keyed_attributes(english), keyed_attributes(localized)
+        reviewed = POI_REVIEW.get(name, {})
         for key in sorted(eng.keys() & chn.keys()):
             original, original_attr = eng[key]
             target, attr = chn[key]
             old = target.get(attr)
             source = original.get(original_attr)
-            if key[0] in COMMENTARY_TITLES and attr in ("displayName", "textHead"):
+            if key in reviewed:
+                replace(target, old, reviewed[key], "POI titles and documents", attr)
+            elif key[0] in COMMENTARY_TITLES and attr in ("displayName", "textHead"):
                 replace(target, old, COMMENTARY_TITLES[key[0]], "Character and setting terminology",
                         attr, check_markup=False)
             else:
@@ -948,6 +969,11 @@ def main():
         rendered = keyed_rows(read_output(name)[1])
         for key, text in cues.items():
             assert rendered[key].text == text, (name, key)
+    for name, fields in POI_REVIEW.items():
+        rendered = keyed_attributes(read_output(name)[1])
+        for key, text in fields.items():
+            element, attribute = rendered[key]
+            assert element.get(attribute) == text, (name, key)
     # All non-display values in the four puzzle XML files must remain identical.
     for name in expected:
         before = read(name)[1]
