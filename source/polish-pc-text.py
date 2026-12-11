@@ -810,6 +810,8 @@ def load_dialogue_review(filename):
 load_dialogue_review("dialogue-review.json")
 for chapter in range(1, 6):
     load_dialogue_review(f"chapter-{chapter}.json")
+load_dialogue_review("cross-dialogue.json")
+UI.update(json.loads(Path(__file__).with_name("cross-ui.json").read_text(encoding="utf-8")))
 for asset, cues in REVIEWED_CUES.items():
     DIALOGUE.update({(asset, key): text for key, text in cues.items()})
 
@@ -828,6 +830,7 @@ def load_poi_review(filename, reviews):
 POI_REVIEW = {}
 load_poi_review("poi-1-2.json", POI_REVIEW)
 load_poi_review("poi-3-5.json", POI_REVIEW)
+load_poi_review("cross-poi.json", POI_REVIEW)
 
 
 def glossary(english, chinese):
