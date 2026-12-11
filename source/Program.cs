@@ -312,7 +312,7 @@ if (args.Length == 3)
         Instruction.Create(OpCodes.Ldc_I4_1),
         Instruction.Create(OpCodes.Ldelem_Any, vectorRef),
         Instruction.Create(OpCodes.Call, subtract),
-        Instruction.Create(OpCodes.Ldc_R4, 0.015f),
+        Instruction.Create(OpCodes.Ldc_R4, 0.01f),
         Instruction.Create(OpCodes.Call, multiply),
         Instruction.Create(OpCodes.Call, add),
         Instruction.Create(OpCodes.Stloc, target),
