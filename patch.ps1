@@ -38,12 +38,13 @@ $work = Join-Path $backup (Split-Path $work -Leaf)
 try {
     if ($Action -in 'ImportVR','RestoreText') {
         $original = 'D181780ABE80D05B24138634B66C7378DC2077B872193CCA6CC8A7FFF15860D8'
-        $patched = 'CF90619FB4E4152181B3860A157B20ED1471A3694FACCD3B0A62794A66A4F9D6'
+        $previousText = 'CF90619FB4E4152181B3860A157B20ED1471A3694FACCD3B0A62794A66A4F9D6'
+        $patched = 'CFF3FA6039D2BC8EE0240A9EC7CAB5AEC4FABF0FD189A2CCB94973346B776D9C'
         $live = Join-Path $data 'data.unity3d'
         $saved = Join-Path $backup 'data.unity3d'
         $target = Join-Path $work 'output.unity3d'
         $current = (Get-FileHash -LiteralPath $live).Hash
-        if ($current -notin $original,$patched) { throw "Unsupported PC archive: $live" }
+        if ($current -notin $original,$previousText,$patched) { throw "Unsupported PC archive: $live" }
         if ($Action -eq 'ImportVR') {
             if ($current -eq $patched) { Assert-Hash $saved $original; return }
             if (!$VRPath) { throw 'ImportVR requires -VRPath.' }
