@@ -808,27 +808,26 @@ def load_dialogue_review(filename):
 
 
 load_dialogue_review("dialogue-review.json")
-load_dialogue_review("chapter-1.json")
-load_dialogue_review("chapter-2.json")
+for chapter in range(1, 6):
+    load_dialogue_review(f"chapter-{chapter}.json")
 for asset, cues in REVIEWED_CUES.items():
     DIALOGUE.update({(asset, key): text for key, text in cues.items()})
 
 
-def load_poi_review():
-    path = Path(__file__).with_name("poi-1-2.json")
-    reviews = {}
+def load_poi_review(filename, reviews):
+    path = Path(__file__).with_name(filename)
     for asset, entries in json.loads(path.read_text(encoding="utf-8")).items():
-        fields = {}
+        fields = reviews.setdefault(asset, {})
         for item_id, attribute, text in entries:
             key = (item_id, attribute)
             if key in fields or not text.strip():
                 raise ValueError(f"Duplicate or empty POI field: {asset} {key}")
             fields[key] = text
-        reviews[asset] = fields
-    return reviews
 
 
-POI_REVIEW = load_poi_review()
+POI_REVIEW = {}
+load_poi_review("poi-1-2.json", POI_REVIEW)
+load_poi_review("poi-3-5.json", POI_REVIEW)
 
 
 def glossary(english, chinese):
