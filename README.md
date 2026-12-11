@@ -1,0 +1,63 @@
+# République 简体中文补丁
+
+适用于 Windows Steam 普通版（App 317100，Build 20421263）。非官方项目，仓库只提供补丁源码和校对规则。安装时读取玩家本机的游戏文件，不附带游戏 DLL、字体、整包译文或存档。
+
+- **只有普通版**也能启用内置简中、中文字体和自适应对白字幕。
+- **同时安装了 VR 版**（App 915200，Build 20275522）还可导入 VR 简中，并应用键鼠提示、谜题、人名及部分对白校对。只读取 VR 版，不修改 VR 安装。
+
+## 安装
+
+1. 下载 [源码 ZIP](https://github.com/TiercelX/Republique-Steam-ZH/archive/refs/heads/main.zip) 并解压。退出普通版游戏。
+2. 安装 [PowerShell 7](https://github.com/PowerShell/PowerShell/releases) 和 [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0)。首次生成需要联网从 NuGet 获取 Mono.Cecil。
+3. 在含有 patch.ps1 的目录打开 PowerShell 7。通过 Steam 的“浏览本地文件”找到游戏根目录，按实际路径修改下方变量。
+
+~~~powershell
+$pc = 'D:\SteamLibrary\steamapps\common\Republique'
+.\patch.ps1 -Action Install -GamePath $pc
+~~~
+
+若 Windows 提示脚本来自网络，请先阅读脚本，确认后运行 `Unblock-File -LiteralPath .\patch.ps1` 再重试。
+
+在 Steam 中保持游戏语言为英语。进入游戏后，在音频设置中打开“字幕”（普通版内置翻译可能显示为“副标题”）。
+
+### 可选：导入 VR 版简中和校对
+
+先完成上面的安装。另需 Python 3（测试使用 3.14）及普通版所在磁盘至少 13 GB 可用空间。安装时会生成备份和两个临时资源包，处理期间请勿启动游戏或验证 Steam 文件。
+
+~~~powershell
+$vr = 'D:\SteamLibrary\steamapps\common\RepubliqueVR'
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\patch.ps1 -Action ImportVR -GamePath $pc -VRPath $vr -Python .\.venv\Scripts\python.exe
+~~~
+
+脚本按条目标识和英文原文匹配，检查格式标记，导入 131 个资源中的 8,506 处对白和 827 处其他文本。保留普通版的配音、时间轴和谜题逻辑。校对包括将人名 Hope 统一为“霍普”、修正键鼠提示及部分线索，并润色部分对白。尚未逐句校对全游戏。
+
+## 切换与还原
+
+以下命令可单独使用。请先退出游戏，在同一 PowerShell 窗口中运行，或重新设置上面的 $pc 变量。
+
+~~~powershell
+# 保留简中，切回原字号。重新运行 Install 可恢复自适应字幕。
+.\patch.ps1 -Action Standard -GamePath $pc
+
+# 若导入过 VR 译文，恢复普通版原始文本
+.\patch.ps1 -Action RestoreText -GamePath $pc
+
+# 恢复原始 DLL 和语言选择行为
+.\patch.ps1 -Action Restore -GamePath $pc
+~~~
+
+原始文件保存在普通版根目录下的 Republique-ZH-backup-20421263。还原前请保留此目录。脚本校验输入、备份和生成文件的 SHA-256，遇到未知版本或其他修改会停止。Steam 更新或验证文件完整性可能覆盖补丁。若备份缺失，可通过 Steam 验证文件完整性恢复原版，这也可能覆盖其他模组。
+
+## 字幕与测试范围
+
+以 2560 × 1440 为基准，按画面高度调整原生字号、行距和字幕框，并补偿游戏界面缩放。字幕在安全区顶部居中，留白约 1.5%。
+
+| 画面高度 | 等效字号 | 额外行距 |
+| --- | ---: | ---: |
+| 1080p | 24 | 3.75 |
+| 1440p | 32 | 5 |
+| 2160p | 48 | 7.5 |
+
+字号为换算目标，实际渲染有取整差异。多分辨率计算经过离线验证，尚未在所有分辨率和章节逐一实测。

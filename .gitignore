@@ -1,0 +1,9 @@
+*.dll
+*.exe
+*.unity3d
+*.pdb
+bin/
+obj/
+__pycache__/
+.venv/
+Republique-ZH-backup-*/
