@@ -795,8 +795,8 @@ REVIEWED_CUES = {
 
 # Each row stores audio cue, subtitle index, original subtitle ID and Chinese text.
 # The later pass supersedes individual readings from the first pass.
-def load_dialogue_review():
-    path = Path(__file__).with_name("dialogue-review.json")
+def load_dialogue_review(filename):
+    path = Path(__file__).with_name(filename)
     for asset, entries in json.loads(path.read_text(encoding="utf-8")).items():
         cues = {}
         for cue, index, subtitle_id, text in entries:
@@ -807,7 +807,8 @@ def load_dialogue_review():
         REVIEWED_CUES.setdefault(asset, {}).update(cues)
 
 
-load_dialogue_review()
+load_dialogue_review("dialogue-review.json")
+load_dialogue_review("chapter-1.json")
 for asset, cues in REVIEWED_CUES.items():
     DIALOGUE.update({(asset, key): text for key, text in cues.items()})
 
