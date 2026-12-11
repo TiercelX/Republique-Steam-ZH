@@ -1,0 +1,237 @@
+{
+  "librarian": {
+    "medicalhistory": "白内障 \\n 帕金森病 \\n     （早发型）"
+  },
+  "cooper": {
+    "medicalhistory": "选择性缄默症 \\n 重度社交焦虑"
+  },
+  "lone_prizrak": {
+    "medicalhistory": "选择性缄默症 \\n 重度社交焦虑"
+  },
+  "mireille": {
+    "medicalhistory": "临界型 \\n     分离性身份障碍",
+    "charges": "网络盗窃 \\n 违抗命令"
+  },
+  "guard_ch1_10": {
+    "medicalhistory": "临界型 \\n      分离性身份障碍"
+  },
+  "guard_ch1_16": {
+    "medicalhistory": "临界型 \\n      分离性身份障碍 \\n 香蕉过敏"
+  },
+  "guard_ch1_17": {
+    "medicalhistory": "临界型 \\n      分离性身份障碍",
+    "charges": "网络盗窃 \\n 违抗命令"
+  },
+  "guard_ep3_haske": {
+    "medicalhistory": "心脏肥大 \\n 临界型 \\n      分离性身份障碍",
+    "charges": "参与有组织犯罪 \\n 重罪袭击（8 项）"
+  },
+  "guard_ch1_18": {
+    "charges": "盗窃汽车 \\n 违抗命令"
+  },
+  "guard_ch1_3": {
+    "charges": "诽谤（多项） \\n 公共场所醉酒",
+    "medicalhistory": "兽恋癖 \\n 一肚子坏水"
+  },
+  "guard_ep2_ellison": {
+    "charges": "企业不法行为 \\n 公共场所醉酒",
+    "aliases": "“鲁克” \\n 约翰逊·保利",
+    "medicalhistory": "IV 型遗传性感觉与自主神经病 \\n 克雅病"
+  },
+  "guard_ep5_morales": {
+    "charges": "公共场所醉酒 \\n 行贿受贿"
+  },
+  "guard_ch1_4": {
+    "aliases": "C-Shell \\n 大壳事件",
+    "medicalhistory": "创伤后应激障碍 \\n I 型躁郁症"
+  },
+  "guard_ch1_6": {
+    "aliases": "格里·西蒙 \\n 吓人的格里"
+  },
+  "guard_ch1_7": {
+    "aliases": "纵火者 \\n 火花马克",
+    "medicalhistory": "创伤后应激障碍 \\n II 型躁郁症"
+  },
+  "guard_ch1_8": {
+    "charges": "违反假释规定（多项） \\n 小额盗窃",
+    "medicalhistory": "创伤后应激障碍 \\n 多重人格 \\n     障碍"
+  },
+  "guard_ch1_9": {
+    "aliases": "奥兹巫师"
+  },
+  "guard_ch1_12": {
+    "charges": "公然有伤风化（多项） \\n 信用卡诈骗",
+    "medicalhistory": "创伤后应激障碍 \\n 多重人格 \\n     障碍"
+  },
+  "guard_ch1_14": {
+    "charges": "刑事共谋 \\n 滥用紧急 \\n     救援服务"
+  },
+  "guard_ep2_roux": {
+    "charges": "侵占 \\n 涉嫌谋杀 \\n 分发违禁品"
+  },
+  "guard_ep2_osenkov": {
+    "charges": "[无犯罪记录]"
+  },
+  "guard_ep2_papazian": {
+    "charges": "非谋杀类非法杀人 \\n 持械抢劫"
+  },
+  "guard_ep2_murray": {
+    "medicalhistory": "腕管综合征 \\n 确诊盗窃癖 \\n 食管狭窄 \\n      （已治愈）"
+  },
+  "guard_ep2_glaser": {
+    "charges": "绑架 \\n 刑事藐视法庭"
+  },
+  "guard_ep3_berghammer": {
+    "charges": "潜入住宅盗窃 \\n 非法入侵计算机"
+  },
+  "guard_ep3_beaman": {
+    "charges": "电子通信诈骗 \\n 侵占 \\n 洗钱"
+  },
+  "guard_ep5_alexander": {
+    "charges": "电子通信诈骗 \\n 勒索",
+    "medicalhistory": "非 24 小时睡眠–觉醒障碍"
+  },
+  "guard_ep3_ricciardi": {
+    "eye": "棕色",
+    "medicalhistory": "毛唇综合征 \\n 急性马苏里拉症",
+    "charges": "参与有组织犯罪 \\n 积分卡勒索"
+  },
+  "guard_ep3_epperson": {
+    "charges": "在玩具货架间袭击他人 \\n 企图流浪"
+  },
+  "guard_ep3_langley": {
+    "medicalhistory": "社交焦虑 \\n 乳糖不耐受",
+    "charges": "盗窃汽车 \\n 网络犯罪（多项）"
+  },
+  "guard_ep3_dbrown": {
+    "medicalhistory": "双相障碍 \\n 间歇性爆发 \\n      障碍（IED）",
+    "charges": "身份盗用 \\n 袭击／殴打"
+  },
+  "guard_ep3_howell": {
+    "aliases": "贾姆斯 \\n 阿迪莱吉安",
+    "medicalhistory": "受诅咒（−4） \\n 纸箱炎",
+    "charges": "离经叛道的学者 \\n 被吊销诗歌创作特许"
+  },
+  "guard_ep3_fournier": {
+    "aliases": "调试员约翰尼 \\n 失业的书呆子",
+    "medicalhistory": "强迫症 \\n 地图恐惧症"
+  },
+  "guard_ep3_franck": {
+    "charges": "游荡 \\n 网络欺凌"
+  },
+  "guard_ep3_pearsall": {
+    "charges": "游荡 \\n 侵占",
+    "aliases": "里普 \\n 铁锤"
+  },
+  "guard_ep5_call": {
+    "charges": "私自执法 \\n 游荡",
+    "eye": "浅棕绿色"
+  },
+  "guard_ep5_zari": {
+    "charges": "游荡 \\n 偷马",
+    "medicalhistory": "注意缺陷多动障碍 \\n 睡眠中自慰"
+  },
+  "guard_ep3_lam": {
+    "medicalhistory": "重度痤疮 \\n 急性帕金森综合征"
+  },
+  "guard_ep3_dbowen": {
+    "charges": "重罪袭击 \\n 持有海洛因"
+  },
+  "guard_ep3_mccarthy": {
+    "aliases": "老兄 \\n 米奇",
+    "medicalhistory": "注意缺陷多动障碍 \\n 腕管综合征",
+    "charges": "盗版 \\n 非法占用房产 \\n 破坏工业设施"
+  },
+  "guard_ep3_etiong": {
+    "charges": "袭击 \\n 侵占"
+  },
+  "guard_ep5_walker": {
+    "aliases": "澳洲"
+  },
+  "guard_ep5_plesko": {
+    "aliases": "廖沙"
+  },
+  "guard_ep5_costa": {
+    "charges": "大额盗窃 \\n 加重袭击"
+  },
+  "guard_ep5_rathore": {
+    "charges": "持械抢劫 \\n 加重袭击",
+    "aliases": "乔卡拉 \\n 小丑",
+    "eye": "混合色"
+  },
+  "guard_ep5_bergen": {
+    "medicalhistory": "棉口蝮蛇 \\n 蛇毒中毒 \\n 以太病"
+  },
+  "guard_ep5_fedje": {
+    "medicalhistory": "鼠疫 \\n 脊柱后凸",
+    "charges": "侵占 \\n 鲁莽引爆"
+  },
+  "guard_ep5_fiedler": {
+    "charges": "持有毒品 \\n 盗窃 \\n 纵火",
+    "eye": "浅棕绿色"
+  },
+  "guard_ep5_hauer": {
+    "medicalhistory": "疣状表皮发育不良早期"
+  },
+  "guard_ep5_liu": {
+    "aliases": "两顿午饭 \\n 野牛",
+    "charges": "持有违禁物并意图散布 \\n 拒捕 \\n 为实施诈骗访问计算机"
+  },
+  "guard_ep5_messenger": {
+    "charges": "诈骗 \\n 盗窃 \\n 轻度叛国"
+  },
+  "guard_ep5_scott": {
+    "medicalhistory": "广场恐惧症 \\n 不宁腿综合征",
+    "charges": "贪污腐败 \\n 参与有组织犯罪"
+  },
+  "guard_ep5_spangler": {
+    "charges": "小额盗窃 \\n 纵火"
+  },
+  "guard_ep5_warnock": {
+    "aliases": "暖石 \\n 火环",
+    "eye": "浅棕绿色"
+  },
+  "guard_ep3_bbrown": {
+    "charges": "网络犯罪（身份盗用） \\n 多项诈骗",
+    "eye": "浅棕绿色",
+    "medicalhistory": "创伤后应激障碍 \\n 边缘型人格障碍"
+  },
+  "guard_ep3_neschansky": {
+    "aliases": "无名氏 \\n 网络同志",
+    "charges": "多项网络犯罪 \\n 持有违禁品",
+    "eye": "浅棕绿色",
+    "medicalhistory": "创伤后应激障碍 \\n I 型躁郁症"
+  },
+  "guard_ep3_whiting": {
+    "aliases": "实习生 \\n 兰多姆·塔斯克",
+    "medicalhistory": "鸡胸 \\n 短期记忆丧失",
+    "charges": "公然裸露 \\n 海上劫掠"
+  },
+  "guard_ch1_1": {
+    "medicalhistory": "创伤后应激障碍 \\n 边缘型人格 \\n     障碍",
+    "charges": "参与有组织犯罪 \\n 冒充公职 \\n     人员"
+  },
+  "guard_ch1_5": {
+    "medicalhistory": "创伤后应激障碍 \\n OCD",
+    "charges": "参与有组织犯罪 \\n 持有违禁品"
+  },
+  "guard_ch1_11": {
+    "medicalhistory": "创伤后应激障碍 \\n II 型躁郁症"
+  },
+  "guard_ch1_13": {
+    "medicalhistory": "创伤后应激障碍 \\n OCD"
+  },
+  "guard_ch1_15": {
+    "medicalhistory": "创伤后应激障碍 \\n ADHD",
+    "charges": "参与有组织犯罪 \\n 持械抢劫"
+  },
+  "guard_ep2_ikewada": {
+    "medicalhistory": "创伤后应激障碍 \\n 多重人格 \\n      障碍"
+  },
+  "guard_ep3_clarke": {
+    "medicalhistory": "创伤后应激障碍 \\n 痛风"
+  },
+  "guard_ep3_macdonald": {
+    "eye": "浅棕绿色"
+  }
+}

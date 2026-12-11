@@ -47,12 +47,13 @@ try {
         $cross = '60BECD5B4C633123DB9872701A31EE5BBCAF594FB75C885D1691690980703451'
         $context = '604F61999CCECEA01820D560A48B9CBA24B0C3EB7C86192F23EA373F3148611A'
         $register = '1696AD83DE085AD5191F5FBEA5D3DF7F9CEAA2B506475CBEDAD827AC670F75AA'
-        $patched = '82CA44F9A56B1E3F85E0BB3BD674A57BC087B2384F81256B9AC1976BBC31F3CF'
+        $charges = '82CA44F9A56B1E3F85E0BB3BD674A57BC087B2384F81256B9AC1976BBC31F3CF'
+        $patched = 'EF5A7352AB50C98696D645FCB9EA2E6E587B201F6BC7D3A9EAFE04B6B4E21686'
         $live = Join-Path $data 'data.unity3d'
         $saved = Join-Path $backup 'data.unity3d'
         $target = Join-Path $work 'output.unity3d'
         $current = (Get-FileHash -LiteralPath $live).Hash
-        if ($current -notin $original,$previousText,$firstReview,$secondReview,$chapter1,$chapter2,$chapter5,$cross,$context,$register,$patched) { throw "Unsupported PC archive: $live" }
+        if ($current -notin $original,$previousText,$firstReview,$secondReview,$chapter1,$chapter2,$chapter5,$cross,$context,$register,$charges,$patched) { throw "Unsupported PC archive: $live" }
         if ($Action -eq 'ImportVR') {
             if ($current -eq $patched) { Assert-Hash $saved $original; return }
             if (!$VRPath) { throw 'ImportVR requires -VRPath.' }

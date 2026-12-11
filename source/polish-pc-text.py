@@ -836,6 +836,7 @@ load_poi_review("cross-poi.json", POI_REVIEW)
 load_poi_review("context-poi.json", POI_REVIEW)
 
 CAMERA_LABELS = json.loads(Path(__file__).with_name("camera-labels.json").read_text(encoding="utf-8"))
+PASSPORT_REVIEW = json.loads(Path(__file__).with_name("passport-review.json").read_text(encoding="utf-8"))
 MAP_LABELS = {"Archives": "档案室", "Investigation": "调查室", "Cafeteria": "食堂",
               "Staff Dining": "员工餐厅", "Printing": "文印室", "Morning Bell": "《晨钟》报社",
               "Atlantic Server": "大西洋机房", "Pacific Server": "太平洋机房"}
@@ -899,12 +900,19 @@ def edit(english, localized, name, vr_english, vr_chinese):
             replace(label, label.text, title, "Ability labels")
     elif mode == "characters":
         original_fields = tree_leaves(english)
-        for key, elem in tree_leaves(localized).items():
+        localized_fields = tree_leaves(localized)
+        for key, elem in localized_fields.items():
             if key[-1:] == ("domain",) and elem.text:
                 replace(elem, elem.text, elem.text.replace("普利扎科", "幽灵秘警"), "Character domains")
             elif key[-1:] == ("charges",) and elem.text and key in original_fields:
                 if "Grand Theft Auto" in (original_fields[key].text or "").splitlines():
                     replace(elem, elem.text, elem.text.replace("侠盗猎车手", "盗窃汽车"), "Passport charges")
+        for character, fields in PASSPORT_REVIEW.items():
+            for field, translation in fields.items():
+                elem = localized_fields[character, field]
+                # The clean-record label uses literal square brackets.
+                replace(elem, elem.text, translation, "Passport review",
+                        check_markup=elem.text != "[清除记录]")
     elif mode in ("BaseItemCollection", "EnvDataStringsCollection"):
         eng, chn = keyed_attributes(english), keyed_attributes(localized)
         reviewed = POI_REVIEW.get(name, {})
