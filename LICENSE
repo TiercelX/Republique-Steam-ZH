@@ -1,21 +1,25 @@
-MIT License
+République 简体中文补丁免费分发许可
 
 Copyright (c) 2026 TiercelX
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+1. 适用范围
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+本许可适用于本项目中 TiercelX 有权授权的原创补丁代码和配套技术文档，包括安装脚本、资源处理程序、字幕适配及界面适配代码，以下统称“补丁”。
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+游戏原文、译文（含脚本内嵌的游戏文本及译文）、美术、字体、音频、商标及其他第三方内容的权利归各自权利人所有。本许可不授予这些内容的权利。第三方依赖继续适用各自的上游许可。
+
+2. 免费使用及分享
+
+任何人均可免费使用、复制和修改补丁，并可免费分享原版或修改版。分享包含补丁全部或实质性部分的副本时，须随附以上版权声明和本许可全文。分享修改版时，须标明经过修改。
+
+3. 收费分发
+
+未经版权所有者另行许可，不得出售、转卖补丁或其修改版，不得将付款、付费会员资格或购买其他商品或服务作为取得副本的条件，也不得将补丁或其修改版捆绑进付费整合包、商品或服务中。即使补丁未单独标价，也适用本条。
+
+4. 旧版授权
+
+本许可自引入本文件现行条款的提交起适用于依据本许可分发的版本。此前已按 MIT 许可发布的内容仍可按当时的 MIT 许可使用和分发。旧版许可证见 licensing/previous-mit.txt。
+
+5. 担保及责任
+
+在适用法律允许的范围内，补丁按现状提供，版权所有者不作任何明示或默示担保，也不对因使用或分发补丁引起的损失承担责任。
