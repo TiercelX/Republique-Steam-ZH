@@ -813,6 +813,7 @@ for chapter in range(1, 6):
 load_dialogue_review("cross-dialogue.json")
 load_dialogue_review("context-dialogue.json")
 load_dialogue_review("voice-review.json")
+load_dialogue_review("chapter-1-scene-review.json")
 UI.update(json.loads(Path(__file__).with_name("cross-ui.json").read_text(encoding="utf-8")))
 for asset, cues in REVIEWED_CUES.items():
     DIALOGUE.update({(asset, key): text for key, text in cues.items()})

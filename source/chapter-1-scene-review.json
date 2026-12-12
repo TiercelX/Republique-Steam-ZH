@@ -1,0 +1,163 @@
+{
+  "cmn_CH1_ATRIUM_POI": [
+    ["VO_POI_CH2_Librarian_Atrium2ndFlr", 19, "18", "我偏不！这话你必须听进去。"]
+  ],
+  "cmn_CH1_BRIG_POI": [
+    ["VO_POI_CH1_Mireille_Voicemail_Full", 3, "3", "可我担心德令加一心要挑战我的决定。"],
+    ["VO_POI_CH1_Derringer_Voicemail1_Full", 4, "4", "把孩子们的指纹复制一份，传到我的安全服务器上。"],
+    ["VO_POI_CH1_Derringer_Voicemail4_Full", 9, "9", "你最好自己\\n纠正这个错误……"],
+    ["VO_POI_CH1_Mireille_Surveillance_Full", 0, "0", "我们注意到你最近常去图书馆。"],
+    ["VO_POI_Newspaper01", 4, "1", "好给这一连串新安保措施\\n找个理由。"],
+    ["VO_POI_CH1_OverseerAdmiral_EarlyEncounter", 31, "32", "就这一句。滚出我的办公室！"]
+  ],
+  "cmn_CH1_COOPER_POI": [
+    ["VO_COOPER_CH1POI_PosterPZero", 1, "1", "例行检查时，那人喷得一名忠诚派幽灵秘警\\n睁不开眼。"],
+    ["VO_COOPER_CH1POI_PosterSaveData", 0, "0", "德令加有台服务器，\\n专门存放那些倒霉蛋的裸照……"],
+    ["VO_COOPER_CH1POI_PosterSaveData", 1, "1", "凡是进过那台人体扫描仪的，都在里面。"],
+    ["VO_COOPER_CH1POI_PosterSaveImages", 0, "0", "「扫描图像不会保存。」"],
+    ["VO_COOPER_CH1POI_PosterWatchStep", 0, "0", "「当心你的***」……啊，「谨慎行事」。"],
+    ["VO_COOPER_CH1POI_FingerprintScan", 0, "0", "是一份指纹扫描记录。"],
+    ["VO_COOPER_CH1POI_FingerprintScan", 2, "2", "到时候，只要动动「手指」，\\n就能打开不少地方了。"],
+    ["VO_COOPER_CH1POI_PrizrakVoicemailTaser", 0, "0", "用这个密码，她就能打开储物箱，\\n拿到里面的电击枪。"],
+    ["VO_COOPER_CH1POI_DoorFingerprint", 0, "0", "你得先拿到指纹扫描数据，\\n才能打开这扇门。"],
+    ["VO_COOPER_CH1POI_DoorPIN", 0, "0", "你得找到正确的密码，\\n才能打开这扇门。"],
+    ["VO_COOPER_CH1POI_EmailDerringerLibrarian", 1, "1", "但我们都知道，是图书馆员把那些「有毒」的《宣言》偷偷分给了孩子们。"],
+    ["VO_COOPER_CH1POI_HopeRoomPanel", 1, "1", "当然，她可不这么\\n叫自己。"],
+    ["VO_COOPER_CH1POI_EmailPrizrak2Prizrak", 1, "1", "昨天还流行用数字密码。"],
+    ["VO_COOPER_CH1POI_PostItNote", 0, "0", "看来有位同事把密码写在了谁都看得见的地方。"]
+  ],
+  "cmn_CH1_DORMS_POI": [
+    ["VO_POI_CH1_Mireille_BrokenVase_Full", 5, "5", "既然你执意走这条路，我就让你早点尝到后果。"],
+    ["VO_POI_CH1_Prizrak_Tasers_Full", 0, "0", "这里是指挥中心。"]
+  ],
+  "cmn_CH1_Escort_Convos": [
+    ["VO_CH1_Escort_Convos01_01", 7, "7", "你不过是个什么也不懂的未矫正者，\\n这话倒说得有道理。"],
+    ["VO_CH1_Escort_Convos04_01", 10, "10", "什么「抵岸」？\\n关你 **** 什么事！"],
+    ["VO_CH1_Escort_Convos05_01", 2, "2", "还挺会说。"],
+    ["VO_CH1_Escort_Convos07", 4, "4", "不过是块我们随意作践的擦脚垫。"],
+    ["VO_CH1_Escort_Convos10_01", 1, "1", "我没喝萨格的毒。"],
+    ["VO_CH1_Escort_Convos11_01", 0, "0", "米雷耶见到你，一定会很高兴的。"]
+  ],
+  "cmn_Cooper_CH1_Call": [
+    ["VO_Cooper_CH1_Brig01_07", 0, "0", "我想你未必跟我一样\\n懂这些技术。"],
+    ["VO_Cooper_CH1_Brig01_08", 0, "0", "行话就省了，\\n我直接说重点。"],
+    ["VO_Cooper_CH1_Brig01_09", 0, "0", "她看不到拐角另一边。"],
+    ["VO_Cooper_CH1_Brig01_10", 0, "0", "你可以。"],
+    ["VO_Cooper_CH1_Brig02_04", 0, "0", "我相信你能破这局。门锁也能破。"],
+    ["VO_Cooper_CH1_Brig02_04a", 0, "0", "祝你好运。我相信你能破这局。门锁也能破。"],
+    ["VO_Cooper_CH1_Brig03_02", 0, "0", "有时候，合成语音一念，\\n笑话就听不出来了。"],
+    ["VO_Cooper_CH1_BrigPC_08", 0, "0", "我想你未必跟我一样懂这些技术。"],
+    ["VO_Cooper_CH1_BrigPC_09", 0, "0", "行话就省了，我直接说重点。"],
+    ["VO_Cooper_CH1_BrigPC_15", 0, "0", "祝你好运。我相信你能破这局。门锁也能破。"],
+    ["VO_Cooper_CH1_BrigPC_17", 0, "0", "有时候，合成语音一念，笑话就听不出来了。"],
+    ["VO_Cooper_CH1_Tut_Scouting01", 0, "0", "她看不到拐角另一边。"],
+    ["VO_Cooper_CH1_Tut_Beast04", 0, "0", "都能交给数据掮客，\\n换取新的欧姆尼能力。"],
+    ["VO_Cooper_CH1_Tut_PowSta_Fingerprint04", 0, "0", "也许扫一枚墙上的指纹，\\n就能解锁发电站了。"],
+    ["VO_Cooper_CH1_Tut_PowSta_Plan11", 0, "0", "现在切断电网！"],
+    ["VO_Cooper_CH1_Tut_PowSta_React04", 0, "0", "看来我的计划起了反效果。"],
+    ["VO_Cooper_CH1_Tut_PowSta_React08", 0, "0", "计划没有按我预想的那样进行。"],
+    ["VO_Cooper_CH1_Tut_PZero02", 0, "0", "你可以在屏幕左下角\\n给她装备喷雾器。"],
+    ["VO_Cooper_CH1_Tut_PZero04", 0, "0", "警卫会暂时不能行动，\\n但要小心。"],
+    ["VO_Cooper_CH1_Tut_Taser04", 0, "0", "挨一下的人，\\n今晚就别想再起来了。"],
+    ["VO_Cooper_CH1_Tut_Taser05", 0, "0", "像装备她物品栏里的其他道具一样，\\n给她装备电击枪。"],
+    ["VO_Cooper_CH1_PowerStation03_04", 0, "0", "现在切断电网！"],
+    ["VO_Cooper_CH1_GetFingerprint02", 0, "0", "你已经扫到了\\n解锁发电站所需的指纹。"],
+    ["VO_Cooper_CH1_Tut_PZCombat03", 0, "0", "平时我可不会建议她\\n去攻击没挡路的幽灵秘警。"],
+    ["VO_Cooper_CH1_Tut_PZCombat05", 0, "0", "不过这回，也许可以给他来点辣的。"],
+    ["VO_Cooper_CH1_Tut_PZCombat07", 0, "0", "看他那双眼睛肿得睁不开，\\n还能不能摸出去。"],
+    ["VO_Cooper_CH1_Brig01Alt_07", 0, "0", "我想你未必跟我一样\\n懂这些技术……"],
+    ["VO_Cooper_CH1_Brig01Alt_11", 0, "0", "让她贴着墙和掩体走，别被发现。"],
+    ["VO_Cooper_CH1_Brig01Alt_17", 0, "0", "我相信你能破这局。门锁也能破。"],
+    ["VO_Cooper_CH1_Brig01Alt_19", 0, "0", "有时候，合成语音一念，笑话就听不出来了。"],
+    ["VO_Cooper_CH1_BrigVR_07", 0, "0", "祝你好运。我相信你能破这局。门锁也能破。"],
+    ["VO_Cooper_CH1_BrigVR_09", 0, "0", "有时候，合成语音一念，笑话就听不出来了。"],
+    ["VO_Cooper_CH1_Tut_PZeroVR02", 0, "0", "在手机界面上装备喷雾器，再选一名警卫，让她出手。"],
+    ["VO_Cooper_CH1_Tut_PZeroVR03", 0, "0", "不过以她的性子，就算没装备喷雾器，她也会自卫。"],
+    ["VO_Cooper_CH1_Tut_PZeroVR05", 0, "0", "警卫缓过来就会继续巡逻，而且会比先前更恼火。"]
+  ],
+  "cmn_Cooper_CH1_Inventory": [
+    ["VO_Cooper_CH1_Contraband_PINCode", 0, "0", "这是附近一间储藏室的\\n密码。"]
+  ],
+  "cmn_Cooper_CH1_Item": [
+    ["VO_Cooper_CH1_Tut_PZeroFull", 1, "1", "可以用手柄，\\n也可以在手机界面左下角给她装备喷雾器。"],
+    ["VO_Cooper_CH3_Tut_SleepMine", 0, "0", "像装备她物品栏里的其他武器一样，\\n给她装备催眠地雷。"],
+    ["VO_Cooper_CH3_Tut_SleepMine", 1, "1", "按下放置键，\\n把地雷放在她脚下。"],
+    ["VO_Cooper_CH3_Tut_SleepMine", 2, "2", "幽灵秘警只要踩上去，\\n就会昏睡一整晚！"]
+  ],
+  "cmn_Derringer_CH1_Cin": [
+    ["VO_CIN_Derringer_HopeRoom026", 0, "0", "什么东西在哪儿？"],
+    ["VO_CIN_Derringer_HopeRoom028", 0, "0", "系统从记录里筛出了「毒」这个词，我得来查清楚。"],
+    ["VO_CIN_Derringer_HopeRoom031", 0, "0", "我得弄清楚，有没有人往这里的食物和饮用水里下毒。"],
+    ["VO_CIN_Derringer_HopeRoom041", 0, "0", "她被抓到在读违禁读物，这是第三次违规。"]
+  ],
+  "cmn_Derringer_CH1_Vin": [
+    ["VO_VIN_Derringer_BodyScan280", 0, "0", "我不进那台机器。这话早就说过了。"]
+  ],
+  "cmn_Headmaster_CH1_Cin": [
+    ["VO_CIN_Head_CooperTour065", 0, "0", "就在今晚，又有个叛徒妄图毒害我们最年轻、最聪慧的头脑，"],
+    ["VO_CIN_Head_CooperTour065", 1, "1", "把谎话伪装成\\n神圣的经文。"],
+    ["VO_CIN_Head_CooperTour066", 0, "0", "这个靠油印本散布邪说的叛徒，会和启发他的人落得同样的下场。"],
+    ["VO_CIN_Head_CooperTour067", 0, "0", "请替我们的共和国保持警惕……"],
+    ["VO_CIN_Head_CooperTour067", 3, "3", "她也会照看各位。"]
+  ],
+  "cmn_Hope_CH1_Cin": [
+    ["VO_CIN_Hope_HopeCell091", 0, "0", "你隔着摄像头，根本帮不了我……"],
+    ["VO_CIN_Hope_HopeCell108", 0, "0", "但你总归是找到办法连进了这里。"],
+    ["VO_Hope_CH1_Interrogation007", 0, "0", "保护我不受什么伤害？"],
+    ["VO_Hope_CH1_HopeRoomFT06", 0, "0", "他们要抹掉原来的我。"],
+    ["VO_CIN_Hope_HopeCell094", 0, "0", "你看着他们监视我。"],
+    ["VO_CIN_Hope_HopeCellIdle102", 0, "0", "谁都出不去。"],
+    ["VO_CIN_Hope_HopeCellFace079", 0, "0", "他们会伤害我。"],
+    ["VO_CIN_Hope_HopeCellFace080", 0, "0", "会给我做矫正。"],
+    ["VO_CIN_Hope_BodyScanFT303", 0, "0", "虽然这条命本来就没多少是属于我自己的。"]
+  ],
+  "cmn_Hope_CH1_Mayday": [
+    ["VO_Hope_Mayday_CH1_Call0404", 0, "0", "还有茫茫黑海上空，万里无云的夜。"]
+  ],
+  "cmn_Hope_CH1_Vin": [
+    ["VO_VIN_Hope_DormReception142", 0, "0", "如果你觉得这样能到图书馆，我就信你。"],
+    ["VO_VIN_Hope_PowerStation01_269", 0, "0", "还记得在哪儿见过一片指纹吗？"]
+  ],
+  "cmn_Mireille_CH1_Cin": [
+    ["VO_Mireille_CH1_Interrogation002", 0, "0", "坦诚的人不会躲开别人的目光。"],
+    ["VO_Mireille_CH1_Interrogation009", 1, "1", "太善于辩解了。"],
+    ["VO_Mireille_CH1_Interrogation024", 0, "0", "不让你伤害自己。"],
+    ["VO_Mireille_CH1_Interrogation028", 0, "0", "孩子，但愿你没有给我们所有人招来灭顶之灾。"],
+    ["VO_Mireille_CH1_Interrogation033", 1, "1", "这个，我想她会安静地跟你走。"],
+    ["VO_CIN_Mireille_HopeRoom10", 0, "0", "是谁把这本《宣言》的书页弄成这样的？"],
+    ["VO_CIN_Mireille_HopeRoom11a", 0, "0", "事态很严重。"],
+    ["VO_CIN_Mireille_HopeRoom11b", 0, "0", "这是毒。"],
+    ["VO_CIN_Mireille_HopeRoom12", 0, "0", "是谁给你灌的毒？"],
+    ["VO_CIN_Mireille_HopeRoom14", 0, "0", "那个阴险的家伙……"],
+    ["VO_CIN_Mireille_HopeRoom15", 0, "0", "这些东西到处散发，怎么会没人发现？"],
+    ["VO_CIN_Mireille_HopeRoom20", 0, "0", "我问的不是这本涂改过的《宣言》。"],
+    ["VO_CIN_Mireille_HopeRoom22", 0, "0", "告诉我它在哪儿，不然我就告诉他们。"],
+    ["VO_CIN_Mireille_HopeRoom25", 0, "0", "孩子，到底在哪儿？"],
+    ["VO_CIN_Mireille_HopeRoom27", 0, "0", "我没有叫幽灵秘警来。"],
+    ["VO_CIN_Mireille_HopeRoom30", 0, "0", "这名未矫正者，我自己能处理。"],
+    ["VO_CIN_Mireille_HopeRoom32", 1, "1", "毒的是脑子。"],
+    ["VO_CIN_Mireille_HopeRoom34b", 0, "0", "它被污染了。上面写的是萨格的话。"],
+    ["VO_CIN_Mireille_HopeRoom46", 0, "0", "未经我批准，谁也不准给她做矫正。"],
+    ["VO_CIN_Mireille_HopeRoom55", 0, "0", "给她拿条毯子。我可不想她还没到明早就冻死了。"],
+    ["VO_VIN_Mireille_Escort309", 0, "0", "到我前面去，慢慢走。"]
+  ],
+  "cmn_Mireille_CH1_Vin": [
+    ["VO_Mireille_DiningRoomPA163", 0, "0", "那点火已经灭了。等我下去，我发誓，你也活不成了。"],
+    ["VO_VIN_Mireille_Escort309", 0, "0", "到我前面去，慢慢走。"],
+    ["VO_Mireille_DiningRoomPA165", 0, "0", "受了污染，还像只脏老鼠一样到处乱窜，"],
+    ["VO_Mireille_DiningRoomPA167", 0, "0", "算你走运，我还没告诉他\\n你藏了什么。"],
+    ["VO_Mireille_DiningRoomPA169", 0, "0", "没有校长，没有德令加。\\n只有我和两个听差的幽灵秘警。"]
+  ],
+  "cmn_Zager_CH1_Tapes": [
+    ["VO_Zager_01Drifter", 26, "26", "这个藏身处得放弃了。\\n我得另找地方。"],
+    ["VO_Zager_02ContractNegotiator", 5, "5", "整座蜕变城就是一张棋盘，每个人都是小卒。"],
+    ["VO_Zager_02ContractNegotiator", 13, "13", "在阴间过得开心点，蠢货们。"],
+    ["VO_Zager_04Distracted", 23, "23", "她是最先熔掉的那块塑料，还能把油锅点着……"],
+    ["VO_Zager_04Distracted", 24, "24", "只等革命的火烧起来。"],
+    ["VO_Zager_04Distracted", 27, "27", "就连满口空话的米雷耶，跟玛蒂比起来也差远了。"],
+    ["VO_Zager_06Editor", 5, "5", "特雷格拉左夫可能把自己的话当成福音……"],
+    ["VO_Zager_06Editor", 8, "8", "你们只要读懂字里行间的意思，\\n就明白了。"],
+    ["VO_Zager_06Editor", 11, "11", "原料多的是。"],
+    ["VO_Zager_06Editor", 23, "23", "这特洛伊木马里的破玩意儿，\\n出来了就塞不回去。"]
+  ]
+}
