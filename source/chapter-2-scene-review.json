@@ -1,0 +1,174 @@
+{
+  "cmn_CH2_AfterOpeningCIN": [
+    ["VO_CH2_AfterOpeningCIN_Hope01", 2, "2", "还好我们没留在那里等着看。"]
+  ],
+  "cmn_CH2_BlueprintComment": [
+    ["VO_Hope_Wild_BlueprintComment01", 0, "0", "奥克塔沃先生为了寻找出路，丢了性命。"]
+  ],
+  "cmn_CH2_COOPER_POI": [
+    ["VO_COOPER_CH2POI_3DPrintTempConversion", 0, "0", "烘烤打印件之前，记得把摄氏温度换算成华氏温度。"],
+    ["VO_COOPER_CH2POI_BlownUpManifestoPages", 0, "0", "萨格一直忙着编自己的《宣言》版本。"],
+    ["VO_COOPER_CH2POI_CardboardHeadmaster", 1, "1", "监督者有一回在书店办签售会，\\n这是那场签售会的纪念品。"],
+    ["VO_COOPER_CH2POI_LibrarianPainting", 1, "1", "但愿这只是做给人看的。"],
+    ["VO_COOPER_CH2POI_LibraryTutPoster", 0, "0", "提醒她放慢脚步。"],
+    ["VO_COOPER_CH2POI_PatrolRouteTutPoster", 2, "2", "谁也说不准他们会从哪儿出现。"],
+    ["VO_COOPER_CH2POI_PlantsBushesTutPoster", 0, "0", "这话原是提醒幽灵秘警留心藏起来的未矫正者……"],
+    ["VO_COOPER_CH2POI_PlantsBushesTutPoster", 1, "1", "她倒也可以反过来利用这条提醒。"],
+    ["VO_COOPER_CH2POI_Typewriter", 0, "0", "这是监督者被关在囚车上时留下的另一件纪念品。"],
+    ["VO_COOPER_CH2POI_WhiskyGlassFingerprint", 1, "1", "换作平时，监督者可不会大意到\\n留下能用的指纹。"],
+    ["VO_COOPER_CH2POI_Zager1stEd", 0, "0", "萨格也不肯输给监督者……"],
+    ["VO_COOPER_CH2POI_Zager1stEd", 1, "1", "在死于非命之前，萨格已经把自己的版本印了出来。"],
+    ["VO_COOPER_CH2TUT_QuizPuzzle", 0, "0", "要进楼上的校长办公室，得拿到他的 PIN 码。"]
+  ],
+  "cmn_CH2_DeadLibrarianComment": [
+    ["VO_Hope_Wild_DeadLibrarianComment01", 0, "0", "我没法看着他就这样躺在那里。"],
+    ["VO_Hope_Wild_DeadLibrarianComment01", 1, "1", "求你了，我们拿上要用的东西就走吧。"]
+  ],
+  "cmn_CH2_FindLibrarian": [
+    ["VO_CH2_EnterLibrarian_Librarian_01", 0, "0", "喂？是哪位？"]
+  ],
+  "cmn_CH2_HeadmasterPA": [
+    ["VO_CH2_Overseer_PA_Announcement01", 11, "11", "他说是要跟他谈谈一项令人期待的新任命，\\n请他担任文化参赞。"],
+    ["VO_CH2_Overseer_PA_Announcement01", 13, "13", "却发现他俯卧在办公室的地板上，\\n心脏已经快撑不住了。"],
+    ["VO_CH2_Overseer_PA_Announcement01", 28, "30", "想必各位也有所耳闻……"],
+    ["VO_CH2_Overseer_PA_Announcement01", 31, "32", "他对我们共和国的评价中肯、坦率，\\n我一向用心听取。"],
+    ["VO_CH2_Overseer_PA_Announcement01", 36, "37", "此刻，我理应缄口不言……"],
+    ["VO_CH2_Overseer_PA_Announcement01", 41, "41", "监控摄像头是我们优越生活方式的一大保障。"],
+    ["VO_CH2_Overseer_PA_Announcement01", 42, "42", "可光有摄像头，"],
+    ["VO_CH2_Overseer_PA_Announcement01", 43, "43", "没有人盯着监控画面，又有什么用？"],
+    ["VO_CH2_Overseer_PA_Announcement01", 47, "48", "「抵岸」将使我们的安保体系"],
+    ["VO_CH2_Overseer_PA_Announcement01", 48, "49", "在今后更加完善。"],
+    ["VO_CH2_Overseer_PA_Announcement01", 54, "55", "我们也同样由衷地"],
+    ["VO_CH2_Overseer_PA_Announcement01", 55, "56", "缅怀他的一生。"]
+  ],
+  "cmn_CH2_Hope_Mayday": [
+    ["VO_Hope_Mayday_CH2_Call0102", 0, "0", "他说「这事牵扯到的远不止你一个人」，是什么意思？"],
+    ["VO_Hope_Mayday_CH2_Call0103", 1, "1", "我看这里的事，哪一件都不是我能弄明白的。"],
+    ["VO_Hope_Mayday_CH2_Call0401", 0, "0", "要找回 PIN 码，得先答对校长的密保问题。"],
+    ["VO_Hope_Mayday_CH2_Call0501", 0, "0", "这个 PIN 码只能打开校长办公室的门。"],
+    ["VO_Hope_Mayday_CH2_Call0901", 0, "0", "蓝图背面有张地图。"],
+    ["VO_Hope_Mayday_CH2_Call0902", 0, "0", "上面标了制造钥匙的机器在哪儿。"],
+    ["VO_Hope_Mayday_CH2_Call1005", 1, "1", "跟我梦见的相比，又会是什么样？"]
+  ],
+  "cmn_CH2_LIBRARY_POI": [
+    ["VO_POI_CH2_Weep_Tobacco", 6, "5", "别一口吸得那么久。"],
+    ["VO_POI_CH2_Weep_Phonograph", 5, "5", "我这把年纪，已经不想再学堂吉诃德去斗风车了。"],
+    ["VO_POI_CH2_Weep_Phonograph", 9, "9", "他们会杀了您。会给您做矫正。"],
+    ["VO_POI_CH2_Weep_Phonograph", 11, "11", "我会沿着萨格划出的那条线走下去。"],
+    ["VO_POI_CH2_Weep_Phonograph", 13, "13", "如今，我恐怕连那条线都看不清。"],
+    ["VO_POI_CH2_Weep_Phonograph", 15, "15", "933-W，你这份体恤实在难得。"],
+    ["VO_POI_CH2_Librarian_ResignationLetter", 8, "7", "你只是太念旧了。"],
+    ["VO_POI_CH2_Librarian_ResignationLetter", 11, "10", "不，这事我不能参与。"],
+    ["VO_POI_CH2_Librarian_ResignationLetter", 19, "20", "你得继续履行你对\\n未矫正者的职责，"],
+    ["VO_POI_CH2_Librarian_Bookstore", 8, "7", "就是那位我开多少价、他都肯付双倍的神秘人？"],
+    ["VO_POI_CH2_Librarian_Bookstore", 14, "13", "你的护照手续都齐吗？"],
+    ["VO_POI_CH2_Librarian_Bookstore", 25, "24", "可他知道，你心里有个价。"],
+    ["VO_POI_CH2_Librarian_ManifestoEasel", 3, "2", "当着未矫正者的面，\\n请务必称我为校长。"],
+    ["VO_POI_Newspaper08", 1, "1", "图书馆员成为《宣言》研究首席学者"],
+    ["VO_POI_Newspaper08", 3, "3", "他人挺好，心里有什么都藏不住，\\n全挂在他那可爱的小翻领上了。"],
+    ["VO_POI_Newspaper08", 7, "7", "在这里，顺着自己的热爱走，\\n最快走到的地方就是矫正室。"],
+    ["VO_POI_Newspaper09", 3, "2", "您还真想让我把这篇报道吞下去？"],
+    ["VO_POI_Newspaper09", 7, "6", "我没有同意禁书。"],
+    ["VO_POI_Newspaper09", 8, "7", "光是暗示我同意了，\\n就叫我打心底里难受。"],
+    ["VO_POI_Newspaper09", 9, "8", "真抱歉，弄得您心底不舒服。"],
+    ["VO_POI_Newspaper09", 11, "10", "看这里，说到《华氏 451 度》，您的原话是……"],
+    ["VO_POI_Newspaper09", 14, "13", "你问我怎么看焚书。我说的根本不是这本书！"],
+    ["VO_POI_Newspaper12", 14, "14", "我在这里待得够久，\\n他们准我有些自由。"],
+    ["VO_POI_Newspaper12", 16, "16", "我知道关我的笼子有多大。"]
+  ],
+  "cmn_CH2_LibrarianFT": [
+    ["VO_CIN_CH2_LibrarianFT_Derringer01", 0, "0", "奥克塔沃先生，我正要找你。"],
+    ["VO_CIN_CH2_LibrarianFT_Derringer03", 0, "0", "经典归经典，我是说，这书确实好看。"],
+    ["VO_CIN_CH2_LibrarianFT_Derringer05", 1, "1", "他为什么要告诉马克西米利安，\\n说他心爱的女孩死了？"],
+    ["VO_CIN_CH2_LibrarianFT_Derringer06", 0, "0", "不对，马克西米利安是他的朋友。"],
+    ["VO_CIN_CH2_LibrarianFT_Librarian07", 0, "0", "当然读过。是……不，我是说……\\n那是很久以前的事了。"],
+    ["VO_CIN_CH2_LibrarianFT_Derringer09", 1, "1", "没经历过绝望，就不懂希望。"],
+    ["VO_CIN_CH2_LibrarianFT_Derringer10", 2, "2", "他们对外面的世界一无所知，\\n自然缺个参照。"],
+    ["VO_CIN_CH2_LibrarianFT_Derringer11", 0, "0", "你为什么把那些「有毒」的《宣言》分给孩子们？"],
+    ["VO_CIN_CH2_LibrarianFT_Librarian13", 0, "0", "我只是……只是在读书，还有……"],
+    ["VO_CIN_CH2_LibrarianFT_Derringer14", 0, "0", "读萨格写的垃圾！"],
+    ["VO_CIN_CH2_LibrarianFT_Librarian14", 1, "1", "可我绝不会照他说的去做……"],
+    ["VO_CIN_CH2_LibrarianFT_Librarian15", 0, "0", "没有！"],
+    ["VO_CIN_CH2_LibrarianFT_Librarian17a", 0, "0", "没有！没有！德令加，我……"]
+  ],
+  "cmn_CH2_MidpointCIN": [
+    ["VO_CIN_CH2_MidpointCIN_Hope_03", 0, "0", "至少，我好像记得是这样。"],
+    ["VO_CIN_CH2_MidpointCIN_Overseer_02a", 0, "0", "还让人把动过手脚的《宣言》\\n传到了孩子们手里。"],
+    ["VO_CIN_CH2_MidpointCIN_Overseer_06", 0, "0", "这会让你陷入危险。"],
+    ["VO_CIN_CH2_MidpointCIN_Overseer_09", 0, "0", "你为孩子们所做的工作，\\n我们都很感激。"],
+    ["VO_CIN_CH2_MidpointCIN_Overseer_10", 0, "0", "米雷耶，你懂得用外交辞令。"],
+    ["VO_CIN_CH2_MidpointCIN_Overseer_10a", 0, "0", "德令加说的是实话。"],
+    ["VO_CIN_CH2_MidpointCIN_Overseer_11", 0, "0", "这并非撤你的职。"],
+    ["VO_CIN_CH2_MidpointCIN_Overseer_11a", 0, "0", "等我们在新地方安顿下来，\\n德令加还是需要你帮忙。"],
+    ["VO_CIN_CH2_MidpointCIN_Overseer_12", 0, "0", "但愿也就只是软弱。"],
+    ["VO_CIN_CH2_MidpointCIN_Overseer_17a", 0, "0", "走吧，年轻人。我们到地表去。"]
+  ],
+  "cmn_CH2_MuseumComment": [
+    ["VO_Hope_Wild_MuseumComment03", 0, "0", "这一整座博物馆，展的都是他写《宣言》的经过。"]
+  ],
+  "cmn_CH2_MuseumPuzzle": [
+    ["VO_CH2_MuseumPuzzle_Overseer01", 1, "1", "巴黎，也就是法国首都的\\n一家小出版社。"],
+    ["VO_CH2_MuseumPuzzle_Overseer02", 3, "3", "但我知道，终有一天我会退休，\\n住进一个由我亲手设计的国家。"],
+    ["VO_CH2_MuseumPuzzle_Overseer03", 4, "4", "响亮又威风的名字，\\n叫「西伯利亚特快」。"],
+    ["VO_CH2_MuseumPuzzle_Overseer04", 4, "4", "我这辈子从没觉得如此困顿。"],
+    ["VO_CH2_MuseumPuzzle_Overseer06", 4, "4", "要不是我身体强健，\\n恐怕早在几年前就得了痴呆。"],
+    ["VO_CH2_MuseumPuzzle_Overseer06", 5, "5", "那毒水里尽是铅\\n和其他重金属。"],
+    ["VO_CH2_MuseumPuzzle_Overseer07", 3, "3", "我抵达的时机，\\n再合适不过了。"]
+  ],
+  "cmn_CH2_OpeningFT": [
+    ["VO_CH2_OpeningCINLoop_Hope_04", 0, "0", "去哪儿找这扇门的 PIN 码？"],
+    ["VO_CH2_OpeningCINLoop_Hope_05", 0, "0", "也许那台摄像机拍到了什么线索。"]
+  ],
+  "cmn_CH2_PUZ_3DPrinter": [
+    ["VO_CH2_3DPrintPuzzleHint_Hope09", 0, "0", "好，接下来应该要\\n设置蓝图里的参数。"],
+    ["VO_CH2_3DPrintPuzzleHint_Hope10", 0, "0", "我看得先设置蓝图里的参数。"],
+    ["VO_CH2_3DPrintPuzzleHint_Hope11", 0, "0", "现在该设置蓝图里的参数了。"],
+    ["VO_CH2_3DPrintPuzzleHint_Hope12", 0, "0", "好，把蓝图插进去。"],
+    ["VO_CH2_3DPrintPuzzleHint_Hope23", 0, "0", "啊！我想得把摄氏度换算成华氏度。"]
+  ],
+  "cmn_CH2_StatuePuzzle": [
+    ["VO_CH2_Statue_Overseer_Plato", 1, "1", "他是最早公开倡导古典共和制的人，也一直是其中呼声最高的。"],
+    ["VO_CH2_Statue_Overseer_Charlemagne", 3, "3", "这一融合后来被称为文艺复兴。"],
+    ["VO_CH2_Statue_Overseer_Peron", 0, "0", "她死于 1952 年。奉她为偶像的阿根廷「无衫者」视之为悲剧……"]
+  ],
+  "cmn_CH2_SteakhouseDoor": [
+    ["VO_Hope_Wild_StreakhouseDoor03", 1, "1", "有 PIN 码就能打开。"],
+    ["VO_Hope_Wild_StreakhouseDoor04", 0, "0", "我们需要 PIN 码。"],
+    ["VO_Hope_Wild_StreakhouseDoor05", 0, "0", "看来得先找到 PIN 码。"],
+    ["VO_Hope_Wild_StreakhouseDoor05", 1, "1", "我记得楼下有台电脑，说不定能查到 PIN 码。"]
+  ],
+  "cmn_Cooper_CH2_Call": [
+    ["VO_CH2_Cooper13_01", 0, "0", "要进监督者办公室，得先取得 PIN 码。"],
+    ["VO_CH2_Cooper13_03", 0, "0", "回答密保问题时，这些资料可能用得上。"],
+    ["VO_CH2_Cooper14_01", 0, "0", "好了，进入监督者办公室的 PIN 码到手了。"],
+    ["VO_CH2_Cooper20_02", 0, "0", "这是刚刚录下来的录像。"],
+    ["VO_CH2_Cooper20_05", 0, "0", "切到欧姆尼之眼，你就能自己看。"],
+    ["VO_CH2_Cooper20_06", 0, "0", "也可以让她去查看这段录像，她也会看到。"],
+    ["VO_CH2_Cooper20_08", 0, "0", "不过，她很少亲眼见到这样的暴力场面。"],
+    ["VO_CH2_Cooper21A_02", 0, "0", "可是瞒着她，\\n多少也有点像审查。"],
+    ["VO_CH2_Cooper23_02", 0, "0", "说不定就是德令加用来打\\n图书馆员的那本书。"],
+    ["VO_CH2_Cooper27_03", 0, "0", "我建议去他办公室采集一枚指纹。"],
+    ["VO_CH2_Cooper29_02", 0, "0", "你得引导她穿过去，\\n别碰到任何一道激光。"],
+    ["VO_CH2_Cooper29_03", 0, "0", "一旦碰到激光，\\n附近的门就会全部自动锁上，"],
+    ["VO_CH2_Cooper29_05", 0, "0", "要是触发了，她得按入口旁的重启按钮，\\n把系统复位。"],
+    ["VO_CH2_Cooper30_02", 0, "0", "让她一道一道地过，\\n每次先处理拦在前面的那道激光。"],
+    ["VO_CH2_Cooper30_03", 0, "0", "如果这个开关关不掉前面那道激光，\\n就试试其他开关。"],
+    ["VO_CH2_Cooper30_04", 0, "0", "再提醒一次，一旦她碰到激光，\\n这片警戒区的门都会锁死。"],
+    ["VO_CH2_Cooper30_05", 0, "0", "真触发了，就带她回入口，\\n按下重启按钮。"],
+    ["VO_CH2_Cooper41_01", 0, "0", "想进监督者办公室，\\n先找回他的 PIN 码。"]
+  ],
+  "cmn_Headmaster_CH2_BannedBooks": [
+    ["VO_POI_Head_BannedBook_100Years", 1, "1", "说他有常人所没有的洞察力，"],
+    ["VO_POI_Head_BannedBook_Sputnik", 6, "6", "可让公民明白得太多，\\n对他们没有好处。"],
+    ["VO_POI_Head_BannedBook_TropicCancer", 5, "5", "违禁品流传开来，就像失掉的纯真，\\n再也无法悉数收回……"],
+    ["VO_POI_Head_BannedBook_CatcherRye", 6, "6", "他们的渴求，永远都该由共和国来满足。"]
+  ],
+  "cmn_Zager_CH2_Tapes": [
+    ["VO_Zager_03AutographHound", 7, "6", "哈，国王陛下还给这群本地英雄"],
+    ["VO_Zager_03AutographHound", 8, "7", "亲自念了几段《宣言》里的选文。"],
+    ["VO_Zager_03AutographHound", 15, "14", "是我自己的。"],
+    ["VO_Zager_03AutographHound", 16, "15", "我亲手改过的那一版。"],
+    ["VO_Zager_03AutographHound", 21, "20", "好吧，至少还得等我多印几份，\\n它才算数。"],
+    ["VO_Zager_03AutographHound", 34, "33", "在「谨致祝愿」下面\\n签了他的大名。"]
+  ]
+}
