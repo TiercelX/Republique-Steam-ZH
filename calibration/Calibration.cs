@@ -31,6 +31,7 @@ namespace RepubliqueSDR
 
         public static void Attach(Component controller)
         {
+            RenderProbe.Start();
             try
             {
                 if (controller.GetComponent<Calibration>() != null) return;

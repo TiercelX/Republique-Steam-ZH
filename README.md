@@ -52,6 +52,10 @@ $pc = 'D:\SteamLibrary\steamapps\common\Republique'
 .\calibration\calibrate.ps1 -Action Restore -GamePath $pc
 ~~~
 
+### 可选：FSR 和 DLSS 渲染诊断
+
+渲染诊断共用校准组件的安装路径，当前用于检查接入超分辨率所需的输入。详见[双机测试说明](calibration/render-probe.md)。
+
 ### 可选：导入 VR 版简中和校对
 
 先完成上面的安装。另需 Python 3（测试使用 3.14）及普通版所在磁盘至少 13 GB 可用空间。安装时会生成备份和两个临时资源包，处理期间请勿启动游戏或验证 Steam 文件。
