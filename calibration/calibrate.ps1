@@ -67,7 +67,7 @@ try {
     $refs = @('mscorlib','System','UnityEngine','UnityEngine.CoreModule','UnityEngine.IMGUIModule',
               'UnityEngine.TextRenderingModule','UnityEngine.InputModule','UnityEngine.SharedInternalsModule') |
         ForEach-Object { "/reference:$managed/$_.dll" }
-    dotnet $compiler /nologo /nostdlib /noconfig /target:library /deterministic /optimize+ /langversion:7.3 "/out:$helper" @refs "$PSScriptRoot/Calibration.cs" "$PSScriptRoot/RenderProbe.cs"
+    dotnet $compiler /nologo /nostdlib /noconfig /target:library /deterministic /optimize+ /langversion:7.3 "/out:$helper" @refs "$PSScriptRoot/Calibration.cs" "$PSScriptRoot/RenderProbe.cs" "$PSScriptRoot/RenderInputCapture.cs"
     if ($LASTEXITCODE -ne 0) { throw 'Calibration compilation failed.' }
 
     $resolver = [Mono.Cecil.DefaultAssemblyResolver]::new()

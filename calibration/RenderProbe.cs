@@ -8,21 +8,28 @@ namespace RepubliqueSDR
     {
         const string Prefix = "[RepubliqueRenderProbe] ";
         const string ProbeFlag = "-republique-render-probe";
+        const string CaptureFlag = "-republique-capture-inputs";
         static readonly DepthTextureMode Inputs = DepthTextureMode.Depth | DepthTextureMode.MotionVectors;
         static readonly int DepthId = Shader.PropertyToID("_CameraDepthTexture");
         static readonly int MotionId = Shader.PropertyToID("_CameraMotionVectorsTexture");
         static readonly Dictionary<int, string> LastSnapshot = new Dictionary<int, string>();
         static bool started;
+        static bool captureInputs;
+        static int captureUntil = -1;
         static int snapshotFrame = -1;
 
         internal static void Start()
         {
-            if (started || Array.IndexOf(Environment.GetCommandLineArgs(), ProbeFlag) < 0) return;
+            if (started) return;
+            string[] args = Environment.GetCommandLineArgs();
+            if (Array.IndexOf(args, ProbeFlag) < 0) return;
+            captureInputs = Array.IndexOf(args, CaptureFlag) >= 0;
             started = true;
             Debug.Log(Prefix + "engine=" + Application.unityVersion +
                 " api=" + SystemInfo.graphicsDeviceType + " device=" + SystemInfo.graphicsDeviceName +
                 " vendor=" + SystemInfo.graphicsDeviceVendorID + " driverApi=" + SystemInfo.graphicsDeviceVersion +
-                " supportsMotionVectors=" + SystemInfo.supportsMotionVectors);
+                " supportsMotionVectors=" + SystemInfo.supportsMotionVectors +
+                " reversedZ=" + SystemInfo.usesReversedZBuffer + " captureInputs=" + captureInputs);
             Camera.onPreCull += Prepare;
             Camera.onPostRender += Report;
         }
@@ -37,8 +44,23 @@ namespace RepubliqueSDR
         {
             if (!IsSceneCamera(camera)) return;
             if (SystemInfo.supportsMotionVectors) camera.depthTextureMode |= Inputs;
-            if (Input.GetKeyDown(KeyCode.F10)) snapshotFrame = Time.frameCount;
+            if (Input.GetKeyDown(KeyCode.F10))
+            {
+                snapshotFrame = Time.frameCount;
+                captureUntil = snapshotFrame + 7;
+            }
+            if (captureInputs && (camera.name == "MainCamera" || camera.name == "VectorCam") &&
+                !camera.GetComponent<RenderInputCapture>())
+                camera.gameObject.AddComponent<RenderInputCapture>();
         }
+
+        internal static bool CaptureRequested
+        {
+            get { return Time.frameCount >= snapshotFrame && Time.frameCount <= captureUntil; }
+        }
+
+        internal static Texture DepthTexture { get { return Shader.GetGlobalTexture(DepthId); } }
+        internal static Texture MotionTexture { get { return Shader.GetGlobalTexture(MotionId); } }
 
         static void Report(Camera camera)
         {
