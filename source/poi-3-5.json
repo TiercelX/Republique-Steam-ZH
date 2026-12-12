@@ -1,5 +1,6 @@
 {
   "cmn_BaseItems": [
+    ["CH4_ClonelabsPinCode", "displayName", "克隆实验室 PIN 码：1869"],
     ["AudioTape11", "displayName", "“蹩脚主持人”"],
     ["AudioTape14", "displayName", "“妈宝男”"],
     ["AudioTape15", "displayName", "“反技术派”"],
@@ -111,7 +112,7 @@
     ["DEV_POI_EP4_DEV_mobile_issues", "displayName", "墓地 - “移动版遇到的问题”"],
     ["DEV_POI_EP4_DEV_no_more_hacking", "displayName", "迷宫 - “告别入侵玩法”"],
     ["DEV_POI_EP4_DEV_original_garden_encounter", "displayName", "花园 - “最初的遭遇战设计”"],
-    ["TN_POI_EP4_SCAN_Garden_CloneLab_WaterSystem", "displayName", "供水系统图（识别码 1869）"],
+    ["TN_POI_EP4_SCAN_Garden_CloneLab_WaterSystem", "displayName", "水路图（PIN 码 1869）"],
     ["TN_POI_EP4_SCAN_Garden_Encounter_Bonsai", "displayName", "盆景"],
     ["TN_POI_EP4_SCAN_Graveyard_Tombstone_101A", "displayName", "101A 的墓碑"],
     ["TN_POI_EP4_SCAN_Graveyard_Tombstone_Dardaning", "displayName", "达丹宁的墓碑"],
