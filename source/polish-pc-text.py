@@ -820,6 +820,7 @@ load_dialogue_review("chapter-3-scene-review.json")
 load_dialogue_review("chapter-4-scene-review.json")
 load_dialogue_review("chapter-5-scene-review.json")
 load_dialogue_review("all-chapters-scene-review.json")
+load_dialogue_review("side-stories-dialogue.json")
 UI.update(json.loads(Path(__file__).with_name("cross-ui.json").read_text(encoding="utf-8")))
 UI.update({
     "MireillePathUILocalizedStrings21183184": "阿扎里",
@@ -849,6 +850,7 @@ load_poi_review("poi-1-2.json", POI_REVIEW)
 load_poi_review("poi-3-5.json", POI_REVIEW)
 load_poi_review("cross-poi.json", POI_REVIEW)
 load_poi_review("context-poi.json", POI_REVIEW)
+load_poi_review("side-stories-poi.json", POI_REVIEW)
 
 CAMERA_LABELS = json.loads(Path(__file__).with_name("camera-labels.json").read_text(encoding="utf-8"))
 PASSPORT_REVIEW = json.loads(Path(__file__).with_name("passport-review.json").read_text(encoding="utf-8"))

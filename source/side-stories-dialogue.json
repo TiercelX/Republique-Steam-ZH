@@ -1,0 +1,135 @@
+{
+  "cmn_CH1_BRIG_POI": [
+    ["VO_POI_CH1_Mireille_Surveillance_Full", 2, "2", "那本“有毒”的《宣言》，是他给你的吗？"]
+  ],
+  "cmn_CH1_COOPER_POI": [
+    ["VO_COOPER_CH1POI_PosterPZero", 0, "0", "上个月，有个未矫正者\\n弄到了一罐辣椒喷雾。"],
+    ["VO_COOPER_CH1POI_PassportLibrarian", 1, "1", "有人怀疑他在散发\\n那些“有毒”的《宣言》。"],
+    ["VO_COOPER_CH1POI_ManifestoStack", 0, "0", "萨格改过的那几本《宣言》。\\n这下可火上浇油了。"],
+    ["VO_COOPER_CH1POI_ZagerBoomBox", 0, "0", "霍普找到的录音带，都能用这台老式手提录音机播放。"]
+  ],
+  "cmn_CH2_LIBRARY_POI": [
+    ["VO_POI_CH2_HopeLetterLibrarian", 2, "2", "每篇故事都很吸引人。"],
+    ["VO_POI_CH2_HopeLetterLibrarian", 5, "5", "那些书里有无穷无尽的念头，\\n几乎把您淹没……"],
+    ["VO_POI_CH2_HopeLetterLibrarian", 6, "6", "根本分不清哪本说的是真话，\\n哪本撒了谎。"],
+    ["VO_POI_CH2_HopeLetterLibrarian", 9, "9", "再次谢谢您。这本书让我想了很多！"]
+  ],
+  "cmn_CH3_COOPER_POI": [
+    ["VO_COOPER_CH3POI_ArmorTutPoster", 0, "0", "ARC 防护服能挡住\\n电击枪的攻击。"],
+    ["VO_COOPER_CH3POI_ArmorTutPoster", 1, "1", "不过它有个致命弱点，\\n护不住脸……"],
+    ["VO_COOPER_CH3POI_ArmorTutPoster", 2, "2", "所以辣椒喷雾照样管用。"],
+    ["VO_COOPER_CH3POI_NewsClipping", 1, "1", "他在自己改写的那版《宣言》里\\n就谈过这个问题。"],
+    ["VO_COOPER_CH3POI_SleepyheadTutPoster", 0, "0", "这些棘手的小地雷，\\n我们管它叫“瞌睡虫”。"],
+    ["VO_COOPER_CH3POI_SleepyheadTutPoster", 1, "1", "一脚踩上去，幽灵秘警这趟巡逻就得停下来了。"],
+    ["VO_COOPER_CH3POI_SleepyheadTutPoster", 2, "2", "叫她留个心眼，\\n也留个地雷。"]
+  ],
+  "cmn_CH3_POI": [
+    ["VO_POI_CH3_Hope_CaseHope_Speaker", 2, "2", "没过几分钟，萨格改过的《宣言》\\n就开始出现在我们各自的门口。"]
+  ],
+  "cmn_CH4_POI": [
+    ["VO_POI_CH4_Mattie_DardaningHeadstone", 5, "5", "可这次写得我胃里直打结。"],
+    ["VO_POI_CH4_Mattie_DardaningHeadstone", 13, "13", "“编辑方针有分歧。”"],
+    ["VO_POI_CH4_101AHeadstone", 14, "13", "德令加连护城河的水位都盯着。"],
+    ["VO_POI_CH4_101AHeadstone", 26, "25", "阿巴尔，我总提醒自己，别正眼看他们。"],
+    ["VO_POI_CH4_101AHeadstone", 32, "31", "再一点一点练习，直到自己变成那种人。"],
+    ["VO_POI_CH4_JarOfHoney", 14, "33", "我养蜂是出于爱好，可没兴趣拿别人的痛苦取乐。"],
+    ["VO_POI_CH4_JarOfHoney", 16, "35", "你的蜜蜂乐得替你动手，它们干的就是这行。"],
+    ["VO_POI_CH4_ManillaEnvelope", 18, "17", "得是桩惊天动地的事才行。"],
+    ["VO_POI_CH4_TowelWithDesertRosePedals", 7, "22", "你怎么把这些全摆出来了？"],
+    ["VO_POI_CH4_VialOfPoison", 3, "2", "可你得沉住气，别让摄像头拍到你有什么反应。"],
+    ["VO_POI_CH4_VialOfPoison", 12, "11", "你不是说，你受不了再有一个镜像人被“打碎”吗？"],
+    ["VO_POI_CH4_ZagerManifestoPages", 9, "9", "能从这里穿过去……"],
+    ["VO_POI_CH4_ZagerManifestoPages", 10, "10", "还能出去……"],
+    ["VO_POI_CH4_ZagerManifestoPages", 12, "12", "凡是像样的革命，都是从地下开始的。"],
+    ["VO_POI_CH4_WeepCollar", 18, "18", "听着，上到船面以后，就照我说的办。"],
+    ["VO_POI_CH4_WeepCollar", 24, "24", "相信我，孩子。我比你以为的更懂。"]
+  ],
+  "cmn_CH5_POI": [
+    ["VO_POI_CH5_Derringer_EduardosFootlocker", 1, "0", "嘿，刀子。"],
+    ["VO_POI_CH5_Derringer_EduardosFootlocker", 2, "1", "是涅韦斯，长官。"],
+    ["VO_POI_CH5_Derringer_EduardosFootlocker", 11, "10", "跟萨格谈谈……今晚之前。"],
+    ["VO_POI_CH5_Derringer_EduardosFootlocker", 13, "12", "忙你的吧。"],
+    ["VO_POI_CH5_Derringer_EduardosFootlocker", 20, "20", "可能是我没译好。"],
+    ["VO_POI_CH5_Derringer_EduardosFootlocker", 25, "25", "是啊。年纪倒是有，聪明可没见长。"],
+    ["VO_POI_CH5_Derringer_EduardosFootlocker", 30, "31", "至于我拦不拦得及时，你用不着操心得睡不着觉。"],
+    ["VO_POI_CH5_Derringer_EduardosFootlocker", 31, "32", "我没操心。"],
+    ["VO_POI_CH5_Derringer_EduardosFootlocker", 32, "33", "谢了，老兄。"],
+    ["VO_POI_CH5_Derringer_GoransBody", 8, "9", "收到。我知道是谁把雪景球故意摆在那儿了。"],
+    ["VO_POI_CH5_Derringer_PleskoFootlocker", 6, "5", "抱歉，长官。Afternoon Toilet Drinking，下午躲厕所喝酒。"],
+    ["VO_POI_CH5_Derringer_PleskoFootlocker", 31, "31", "Always Tell Derringer。有事都报给德令加。"],
+    ["VO_POI_CH5_Goran_SnowGlobe", 7, "6", "按我们那儿的说法，这像是个雪景球。"],
+    ["VO_POI_CH5_Goran_SnowGlobe", 26, "25", "上面写着“看来咱俩一起被雪困住了”，还给“被雪困住”打了引号。"],
+    ["VO_POI_CH5_Goran_SnowGlobe", 27, "26", "可那几个字写的不是 snowed in，是 Snowden。斯诺登，一个人名。"],
+    ["VO_POI_CH5_Goran_SnowGlobe", 28, "27", "这便条确实古怪。"],
+    ["VO_POI_CH5_Mireille_MireilleSuitcase", 28, "28", "她连那些“有毒”的《宣言》都还没看过。"],
+    ["VO_POI_CH5_Mireille_MireilleSuitcase", 29, "29", "什么“有毒”的《宣言》？"],
+    ["VO_POI_CH5_Prizrak2_RohitEntranceExam", 5, "4", "我哪儿填错了……"],
+    ["VO_POI_CH5_Prizrak3_RohitMail", 6, "5", "这是我俩一直在开的玩笑。"],
+    ["VO_POI_CH5_Prizrak3_RohitMail", 13, "12", "从今往后，你不能再跟外界通信。"]
+  ],
+  "cmn_Cooper_CH1_Call": [
+    ["VO_Cooper_CH1_Tut_ZagerTape05", 0, "0", "我们搜查萨格一处藏身地时，\\n我记得见过一台老式手提录音机。"]
+  ],
+  "cmn_Cooper_CH1_Inventory": [
+    ["VO_Cooper_CH1_Contraband_Fingerprint", 0, "0", "用这份指纹扫描数据，\\n就能打开附近的一扇门。"],
+    ["VO_Cooper_CH1_Contraband_ZagerTape", 1, "1", "我们搜查萨格一处藏身地时，\\n我记得见过一台老式手提录音机。"],
+    ["VO_COOPER_EP3_PortableCassettePlayer", 1, "1", "这下你和霍普走到哪儿，\\n都能听萨格念叨了！"],
+    ["VO_COOPER_EP3_PortableCassettePlayerBlueprint", 2, "2", "这台便携式磁带播放器就派得上用场了，"],
+    ["VO_COOPER_EP3_PortableCassettePlayerBlueprint", 3, "3", "只要你手头有\\n想听的录音带。"]
+  ],
+  "cmn_Cooper_CH1_Item": [
+    ["VO_Cooper_CH1_Tut_PZeroFull", 0, "0", "这是 P-Zero 牌辣椒喷雾。"],
+    ["VO_Cooper_CH1_Tut_PZeroFull", 4, "4", "警卫只会暂时失去行动能力，\\n这点你得记住。"],
+    ["VO_Cooper_CH1_Tut_PZeroFull", 5, "5", "过不了多久，他们就会接着巡逻，\\n而且火气比刚才还大。"],
+    ["VO_Cooper_CH1_Tut_TaserFull", 3, "4", "跟物品栏里的其他道具一样，\\n选中电击枪就能给她装备。"],
+    ["VO_Cooper_CH1_Tut_ZagerTapeFull", 3, "3", "搜查萨格一处藏身地时，\\n我记得见过一台老式手提录音机。"],
+    ["VO_Cooper_CH1_Tut_VideoTape", 0, "0", "你找到一盒录像带。那可是个没这么多弯弯绕绕的年代留下来的东西。"]
+  ],
+  "cmn_Cooper_CH2_Inventory": [
+    ["VO_COOPER_GC_Rymdkapsel", 0, "0", "这款太空策略游戏玩起来像在冥想。\\n至于能不能活下来，祝你好运……"],
+    ["VO_COOPER_GC_Android_SmashHit", 4, "4", "不过，别费劲上谷歌搜“Smash Hit”了。"],
+    ["VO_COOPER_GC_PapersPlease", 9, "9", "我可没法跟他比。"]
+  ],
+  "cmn_Cooper_CH3_Inventory": [
+    ["VO_COOPER_GC_Gunpoint", 2, "2", "我眼巴巴等了三年，"],
+    ["VO_COOPER_GC_Gunpoint", 3, "3", "汤姆总算发了《枪口》，\\n一款真得动脑筋的潜行解谜游戏。"]
+  ],
+  "cmn_Cooper_CH5_Inventory": [
+    ["VO_COOPER_GCVR_Polybius", 0, "2", "《波利比乌斯》看着、玩着，都像九十年代本该有、却一直没问世的那款顶尖 VR 游戏。"]
+  ],
+  "cmn_Headmaster_CH1_BannedBooks": [
+    ["VO_POI_Head_BannedBookLoG", 6, "6", "不过我通的电恐怕有点猛，\\n连惠特曼也消受不起。"],
+    ["VO_POI_Head_BannedBookLolita", 3, "3", "他为那些年幼的女孩大谈所谓的审美，\\n只会把人搅得是非不分。"]
+  ],
+  "cmn_Headmaster_CH2_BannedBooks": [
+    ["VO_POI_Head_BannedBook_CatcherRye", 1, "1", "在《麦田里的守望者》中，他非让我们看着霍尔顿从一所学校辗转到另一所。"],
+    ["VO_POI_Head_BannedBook_CatcherRye", 3, "3", "一旦考尔菲尔德意识到，\\n最让他苦恼的并非学校那些规矩，"],
+    ["VO_POI_Head_BannedBook_Fahrenheit451", 0, "0", "好一曲献给纸浆和胶水迷的哀歌。"],
+    ["VO_POI_Head_BannedBook_MidnightChildren", 2, "2", "谁都想摆脱帝国的统治，直到尝到没了帝国的苦头。"],
+    ["VO_POI_Head_BannedBook_RightsMan", 5, "5", "我们就是传播本身。"]
+  ],
+  "cmn_Headmaster_CH3_BannedBooks": [
+    ["VO_POI_Head_BannedBook_Howl", 2, "2", "肆意纵欲。\\n没经国家批准就敢碰毒品。"],
+    ["VO_POI_Head_BannedBook_NativeSon", 1, "1", "同样是津津乐道于那些社会弊病，"],
+    ["VO_POI_Head_BannedBook_NativeSon", 2, "2", "这回却是从黑人自身的处境写起，\\n省掉了旁观者的眼光。"],
+    ["VO_POI_Head_BannedBook_NativeSon", 3, "3", "有一点书里倒没说错。社会出了问题，\\n人就会昧着良心行事。"],
+    ["VO_POI_Head_BannedBook_NothingToHide", 6, "5", "共和国要做历史的哨兵，把信息一一搜集起来。"],
+    ["VO_POI_Head_BannedBook_Ulysses", 7, "7", "做本职工作的心劲儿却给磨没了。"]
+  ],
+  "cmn_Headmaster_CH4_BannedBooks": [
+    ["VO_POI_Head_BannedBook_CommunistManifesto", 12, "12", "把这本次一等的宣言藏严实了。"],
+    ["VO_POI_Head_BannedBook_OriginOfTheSpeciesDarwin", 7, "7", "只有监督者能保护他们，免得他们陷进一片信息的黑暗里。"],
+    ["VO_POI_Head_BannedBook_Siddartha", 5, "5", "我们的《宣言》不就是为了让人们摆脱黑塞那套一心只管自我的做派吗？"],
+    ["VO_POI_Head_BannedBook_Torah", 5, "5", "软弱的人得靠几个象征，才能摸索着过完一辈子。"],
+    ["VO_POI_Head_BannedBook_Torah", 7, "7", "他有责任保护那些心志薄弱的人，免得他们被自己的崇拜狂热吞没。"]
+  ],
+  "cmn_Headmaster_CH5_BannedBooks": [
+    ["VO_POI_Head_BannedBook_1984", 0, "0", "光是这本书掀起的那股疯劲儿，"],
+    ["VO_POI_Head_BannedBook_1984", 1, "1", "就够我们把它处置掉了。"],
+    ["VO_POI_Head_BannedBook_1984", 4, "4", "这书自诩要替外围党咬掉那些趴在他们背上的跳蚤……"],
+    ["VO_POI_Head_BannedBook_MasterSwitch", 6, "6", "Wu，woe。一个是吴，一个是灾祸。元音差了点，意思倒差不多。"],
+    ["VO_POI_Head_BannedBook_NetDelusion", 5, "5", "到头来，我们这番事业倒像是在书斋里推敲两边怎么才算公允……"],
+    ["VO_POI_Head_BannedBook_NoPlaceToHide", 1, "1", "顺带还讲了个挺有意思的故事，作者如何从不信的多马变成虔诚的信徒。"],
+    ["VO_POI_Head_BannedBook_WayOfTheKnife", 2, "2", "下手也改用手术刀了。这番见解，我坐在评论家的宝座上听着很顺耳。"]
+  ]
+}

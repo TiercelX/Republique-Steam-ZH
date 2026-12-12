@@ -54,12 +54,13 @@ try {
         $chapter3Scenes = '18861D9A2DE2CFC42EE803234D49987FED43B682EB0AA6F4DAB687BF9DD2920A'
         $chapter4Scenes = '8E492A23D4A0354F12855C3F7E2825A7CE2E0D01411B4330F6685A57A9984588'
         $chapter5Scenes = 'FC0886547A9982DE412D48D2B6991BAB77328A9223BCB749F7CF9254DB8C147F'
-        $patched = 'A8C97E4A58F8DF25F06C2A31E7F557C686A3BB3412C76A06008724213F5A5694'
+        $crossScenes = 'A8C97E4A58F8DF25F06C2A31E7F557C686A3BB3412C76A06008724213F5A5694'
+        $patched = '4D4C0809DDA344C85177763A446E794BABD2177E429DE30A9A2725EB391C7887'
         $live = Join-Path $data 'data.unity3d'
         $saved = Join-Path $backup 'data.unity3d'
         $target = Join-Path $work 'output.unity3d'
         $current = (Get-FileHash -LiteralPath $live).Hash
-        if ($current -notin $original,$previousText,$firstReview,$secondReview,$chapter1,$chapter2,$chapter5,$cross,$context,$register,$charges,$passports,$chapter1Scenes,$chapter2Scenes,$chapter3Scenes,$chapter4Scenes,$chapter5Scenes,$patched) { throw "Unsupported PC archive: $live" }
+        if ($current -notin $original,$previousText,$firstReview,$secondReview,$chapter1,$chapter2,$chapter5,$cross,$context,$register,$charges,$passports,$chapter1Scenes,$chapter2Scenes,$chapter3Scenes,$chapter4Scenes,$chapter5Scenes,$crossScenes,$patched) { throw "Unsupported PC archive: $live" }
         if ($Action -eq 'ImportVR') {
             if ($current -eq $patched) { Assert-Hash $saved $original; return }
             if (!$VRPath) { throw 'ImportVR requires -VRPath.' }

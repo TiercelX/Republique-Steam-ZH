@@ -1,0 +1,16 @@
+{
+  "cmn_BaseItems": [
+    ["PepperSpray", "displayName", "P-Zero 辣椒喷雾"],
+    ["SaveRibbon", "displayName", "录像带"],
+    ["Book_OneHundredYears", "displayName", "《百年孤独》"],
+    ["Book_SputnikSweetheart", "displayName", "《斯普特尼克恋人》"],
+    ["Book_InvisibleMan", "displayName", "《看不见的人》"],
+    ["Book_RightsOfMan", "displayName", "《人权论》"],
+    ["Book_NoPlaceToHide", "displayName", "《无处藏身：爱德华·斯诺登、美国国家安全局与美国监控体制》"]
+  ],
+  "cmn_EnvDataStrings": [
+    ["TN_POI_EP4_SCAN_Greenhouse_Rose_Petals", "displayName", "沙漠玫瑰的花瓣"],
+    ["EM_POI_EP2_READ_Cocoon_1F_Conf_Email", "textBody", "全体注意！\\n \\n今晚巡逻，由你们率先试穿新款 ARC 防护服。研发部门保证，这批防护服能完全挡住泰瑟电击枪的攻击。\\n\\n轮到试穿的人，建议打乱巡逻路线，增加碰上“实战检验”的机会。\\n\\n谨慎行事。\\n\\n——基地服务社"],
+    ["Contraband", "textBody", "各位，\\n\\n下列违禁品一过金属探测器就会触发警报。务必留意。[00ffc8]\\n \\n- 螺丝刀\\n- 防毒面具\\n- TASER C2 CEW 电击枪\\n- 辣椒喷雾[-]\\n\\n——德令加"]
+  ]
+}
