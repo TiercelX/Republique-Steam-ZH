@@ -1,0 +1,140 @@
+{
+  "cmn_CH3_Hope_Mayday": [
+    ["VO_Hope_Mayday_CH3_Call1106", 1, "0", "他挡住了我们出去的路。"]
+  ],
+  "cmn_CH3_Hope_Wild": [
+    ["VO_EP3_Hope_Wild02", 1, "1", "今晚要想上到外面去……"],
+    ["VO_EP3_Mattie_Wild06", 0, "0", "啧，真糟糕……"],
+    ["VO_EP3_Mattie_Wild07", 0, "0", "行，你们两个走对路了。"],
+    ["VO_EP3_Hope_Wild10", 0, "0", "这话只跟你说，\\n我心里有点过不去。"],
+    ["VO_EP3_Hope_Wild10", 1, "1", "那些人真可怜。"],
+    ["VO_EP3_Mattie_Wild10", 3, "4", "我反正只看我用得上的。"]
+  ],
+  "cmn_Dope_Wild": [
+    ["cantOpenDoorHack01", 0, "0", "这扇门你能打开吗？"],
+    ["cantOpenDoorHack03", 0, "0", "门锁着。"],
+    ["cantOpenDoorHack04", 0, "0", "门锁着，你能弄开吧？"],
+    ["ValveLoop03", 0, "0", "往左拧松，往右拧紧。"],
+    ["lockedGate01", 0, "0", "门锁着，进不去。"],
+    ["tombstones03", 0, "0", "这坟好像是新挖的。"],
+    ["rainAndFog05", 0, "0", "你说雨是打哪儿来的？"],
+    ["goToMausoleum02", 0, "0", "我想去撬开那扇锁着铁链的门。"],
+    ["zagerRoom", 0, "0", "那臭家伙一定是从这儿上到外面去的。"],
+    ["valveTooEarly02", 0, "0", "怎么才能转动这些轮子呢？"],
+    ["desequencerEnroute01", 0, "0", "想听听那个黏糊糊的培养皿里录了什么吗？"],
+    ["desequencerNoPetriDishes02", 0, "0", "得放个培养皿进去，机器才会启动。"],
+    ["DNAEncoder02_02", 0, "0", "得放个叫“培养皿”的东西，机器才肯动。"],
+    ["failedPumpActivation02", 0, "0", "听这动静，不太对。"],
+    ["failedPumpActivation04", 0, "0", "没启动。"],
+    ["successfulPumpActivation", 0, "0", "水泵转起来了！"],
+    ["gardenGateSuccess01", 0, "0", "大门开了！"],
+    ["gardenGateSuccess02", 0, "0", "门开了！"]
+  ],
+  "cmn_GuardB_Wild": [
+    ["VO_Wild_GuardB_HopeInConfinement05", 0, "0", "人已关好。"],
+    ["VO_Wild_GuardB_LockedDoorHelp01", 0, "0", "我被锁在外面了，请求绕过门禁。"],
+    ["VO_Wild_GuardB_LockedDoorHelp03", 0, "0", "门锁着，请求绕过门禁。"],
+    ["VO_Wild_GuardB_LockedDoorHelp05", 0, "0", "我被锁在外面了，已请求绕过门禁。"],
+    ["VO_Wild_GuardB_RadioChatter02", 0, "0", "幽灵秘警，例行报告。"]
+  ],
+  "cmn_GuardC_Wild": [
+    ["VO_Wild_GuardC_HopeInConfinement05", 0, "0", "人已关好。"],
+    ["VO_Wild_GuardC_LockedDoorHelp01", 0, "0", "我被锁在外面了，请求绕过门禁。"],
+    ["VO_Wild_GuardC_LockedDoorHelp03", 0, "0", "门锁着，请求绕过门禁。"],
+    ["VO_Wild_GuardC_LockedDoorHelp05", 0, "0", "我被锁在外面了，已请求绕过门禁。"],
+    ["VO_Wild_GuardC_RadioChatter02", 0, "0", "幽灵秘警，例行报告。"],
+    ["VO_Wild_GuardC_EP5Immune06", 0, "0", "就你那点电压，穿不透这身防护服。"]
+  ],
+  "cmn_GuardD_Wild": [
+    ["VO_Wild_GuardD_LockedDoorHelp01", 0, "0", "我被锁在外面了，请求绕过门禁。"],
+    ["VO_Wild_GuardD_LockedDoorHelp03", 0, "0", "门锁着，请求绕过门禁。"],
+    ["VO_Wild_GuardD_LockedDoorHelp05", 0, "0", "我被锁在外面了，已请求绕过门禁。"],
+    ["VO_Wild_GuardD_EP5Immune06", 0, "0", "就你那点电压，穿不透这身防护服。"]
+  ],
+  "cmn_GuardE_Wild": [
+    ["VO_Wild_GuardE_LockedDoorHelp01", 0, "0", "我被锁在外面了，请求绕过门禁。"],
+    ["VO_Wild_GuardE_LockedDoorHelp03", 0, "0", "门锁着，请求绕过门禁。"],
+    ["VO_Wild_GuardE_LockedDoorHelp05", 0, "0", "我被锁在外面了，已请求绕过门禁。"],
+    ["VO_Wild_GuardE_EP5Immune06", 0, "0", "就你那点电压，穿不透这身防护服。"]
+  ],
+  "cmn_GuardF_Wild": [
+    ["VO_Wild_GuardF_HopeInConfinement05", 0, "0", "人已关好。"],
+    ["VO_Wild_GuardF_LockedDoorHelp01", 0, "0", "我被锁在外面了，请求绕过门禁。"],
+    ["VO_Wild_GuardF_LockedDoorHelp03", 0, "0", "门锁着，请求绕过门禁。"],
+    ["VO_Wild_GuardF_LockedDoorHelp05", 0, "0", "我被锁在外面了，已请求绕过门禁。"],
+    ["VO_Wild_GuardF_RadioChatter02", 0, "0", "幽灵秘警，例行报告。"],
+    ["VO_Wild_GuardF_EP5_Immune06", 0, "0", "就你那点电压，穿不透这身防护服。"]
+  ],
+  "cmn_GuardG_Wild": [
+    ["VO_Wild_GuardG_HopeInConfinement05", 0, "0", "人已关好。"],
+    ["VO_Wild_GuardG_LockedDoorHelp01", 1, "0", "我被锁在外面了，请求绕过门禁。"],
+    ["VO_Wild_GuardG_LockedDoorHelp03", 1, "0", "门锁着，请求绕过门禁。"],
+    ["VO_Wild_GuardG_RadioChatter02", 0, "0", "幽灵秘警，例行报告。"],
+    ["VO_Wild_GuardG_EP5Immune06", 0, "0", "就你那点电压，穿不透这身防护服。"]
+  ],
+  "cmn_Guard_Wild": [
+    ["VO_Wild_Guard_DetectAlcove222", 0, "0", "那个墙凹里……？"],
+    ["VO_Wild_Guard_EngagePOI230", 0, "0", "也说不上为什么，眼睛就是挪不开……"],
+    ["VO_Wild_Guard_EvilCamera252", 0, "0", "盯住监控。"],
+    ["VO_Wild_Guard_HopeConfinement010", 0, "0", "人已关好。"],
+    ["VO_Wild_Guard_HopePursueOutsideJurisdiction102", 0, "0", "我脱队去追……"],
+    ["VO_Wild_Guard_HopePursueOutsideJurisdiction105", 0, "0", "你们别追了，我来。"],
+    ["VO_Wild_Guard_HopePursueOutsideJurisdiction106", 0, "0", "都停，我来追。"],
+    ["VO_Wild_Guard_LockedDoorFixing056", 0, "0", "门禁马上就能恢复正常。"],
+    ["VO_Wild_Guard_LockedDoorHelp021", 0, "0", "我被锁在外面了，请求绕过门禁。"],
+    ["VO_Wild_Guard_LockedDoorHelp023", 0, "0", "门锁着，请求绕过门禁。"],
+    ["VO_Wild_Guard_LockedDoorHelp025", 0, "0", "我被锁在外面了，已请求绕过门禁。"],
+    ["VO_Wild_Guard_LockedDoorHelpCommand032", 0, "0", "收到。绕过门禁，把门打开。"],
+    ["VO_Wild_Guard_LockedDoorHelpCommand033", 0, "0", "绕过门禁，马上开门。"],
+    ["VO_Wild_Guard_LockedDoorHelping029", 0, "0", "正在绕过门禁。"],
+    ["VO_Wild_Guard_LockedDoorHelping030", 0, "0", "正在解除门锁。"],
+    ["VO_Wild_Guard_RadioChatter181", 0, "0", "幽灵秘警，例行报告。"]
+  ],
+  "cmn_Hope_Wild": [
+    ["VO_Hope_Wild_AnnoyedPushy_214a", 0, "0", "别催。"],
+    ["VO_Hope_Wild_AnnoyedPushy_214e", 0, "0", "慢点，别催。"],
+    ["VO_Hope_Wild_Attack_0312", 0, "0", "家伙备好了。"],
+    ["VO_Hope_Wild_EquipPepper_0288", 0, "0", "辣椒喷雾，拿好了。"],
+    ["VO_Hope_Wild_EquipPepper_0292", 0, "0", "我换上 P-Zero。"],
+    ["VO_Hope_Wild_EquipPepper_0292b", 0, "0", "我换上 P-Zero。"],
+    ["VO_Hope_Wild_EquipPepper_0293", 0, "0", "P-Zero 在手。"],
+    ["VO_Hope_Wild_EquipStunner_0295", 0, "0", "我把电击枪拿出来。"],
+    ["VO_Hope_Wild_EquipStunner_0297", 0, "0", "我换上电击枪。"],
+    ["VO_Hope_Wild_EquipTear_0300", 0, "0", "催泪弹在手。"],
+    ["VO_Hope_Wild_EquipTear_0301", 0, "0", "我拿着催泪弹。"],
+    ["VO_Hope_Wild_EquipTear_0302", 0, "0", "“爱哭鬼”拿好了。"],
+    ["VO_Hope_Wild_EquipTear_0303", 0, "0", "“爱哭鬼”在手。"],
+    ["VO_Hope_Wild_EquipTear_0304", 0, "0", "催眠瓦斯弹在手。"],
+    ["VO_Hope_Wild_EquipTear_0305", 0, "0", "我拿着催眠瓦斯弹。"],
+    ["VO_Hope_Wild_EquipTear_0306", 0, "0", "“瞌睡虫”备好了。"],
+    ["VO_Hope_Wild_EquipTear_0307", 0, "0", "“瞌睡虫”在手。"],
+    ["VO_Hope_Wild_HelpPINPanel_0197", 0, "0", "得找到 PIN 码。"],
+    ["VO_Hope_Wild_HelpPINPanel_0197b", 0, "0", "得找到 PIN 码。"],
+    ["VO_Hope_Wild_HelpPINPanel_0198", 0, "0", "没有 PIN 码，咱们过不去。"],
+    ["VO_Hope_Wild_HelpPINPanel_0199", 0, "0", "没有 PIN 码，门打不开。"],
+    ["VO_Hope_Wild_HelpPINPanel_0199b", 0, "0", "没有 PIN 码，门打不开。"],
+    ["VO_Hope_Wild_HelpPINPanel_0200", 0, "0", "这扇门得输 PIN 码。"],
+    ["VO_Hope_Wild_HelpPINPanel_0201", 0, "0", "输 PIN 码的面板。"],
+    ["VO_Hope_Wild_HelpVoicePanel_0210", 0, "0", "得找到能过这扇门的声纹。"],
+    ["VO_Hope_Wild_HelpVoicePanel_0212", 0, "0", "我的声音开不了这门。\\n得找别人的。"],
+    ["VO_Hope_Wild_LootBody_182c", 0, "0", "我搜搜他。"],
+    ["VO_Hope_Wild_CantPepperSpray03", 0, "0", "他已经挨过一喷了。"],
+    ["VO_Costume_HopeRunner03", 0, "0", "他们可追不上咱们。"],
+    ["VO_Costume_HopeRunner08", 0, "0", "慢吞吞地走，可赢不了。"]
+  ],
+  "cmn_Intercom_Wild": [
+    ["VO_Wild_Guard_EvilCameraSpotted_03", 0, "0", "目标正在情报区活动。立即抓捕。"]
+  ],
+  "cmn_Mammoth_Wild": [
+    ["VO_Wild_Mammoth_Capture04", 0, "0", "船长容不下偷渡客。"],
+    ["VO_Wild_Mammoth_Capture05", 0, "0", "她已经被打碎了。把尸体沉下去。"],
+    ["VO_Wild_Mammoth_RadioChatter16", 0, "0", "时不我待，潮水也不会等人。"],
+    ["VO_Wild_Mammoth_RadioChatter20", 0, "0", "今晚没发现可疑情况。"],
+    ["VO_Wild_Mammoth_RadioChatter21", 0, "0", "今晚没发现可疑情况。"],
+    ["VO_Wild_Mammoth_InterestBonsai01", 2, "2", "是，长官。我不碰。"],
+    ["VO_Wild_Mammoth_InterestGeneric03", 0, "0", "这里没什么异常。"],
+    ["VO_Wild_Mammoth_InterestLantern01", 0, "0", "灯越来越暗了，"],
+    ["VO_Wild_Mammoth_InterestLantern02", 1, "1", "这简直是发光小虫的神。"],
+    ["VO_Wild_Mammoth_InterestPond01", 0, "0", "瞧池塘里那堆渣。"]
+  ]
+}

@@ -821,6 +821,8 @@ load_dialogue_review("chapter-4-scene-review.json")
 load_dialogue_review("chapter-5-scene-review.json")
 load_dialogue_review("all-chapters-scene-review.json")
 load_dialogue_review("side-stories-dialogue.json")
+load_dialogue_review("misc-dialogue-review.json")
+COMMENTARY = json.loads(Path(__file__).with_name("developer-commentary.json").read_text(encoding="utf-8"))
 UI.update(json.loads(Path(__file__).with_name("cross-ui.json").read_text(encoding="utf-8")))
 UI.update({
     "MireillePathUILocalizedStrings21183184": "阿扎里",
@@ -871,6 +873,34 @@ def glossary(english, chinese):
     return result.replace("普利扎科", "幽灵秘警")
 
 
+def add_commentary_subtitles(localized, name):
+    variants = {variant.findtext("AudioCueName"): variant
+                for variant in localized.iter("DialogVarientData")}
+    count = 0
+    for cue, lines in COMMENTARY[name].items():
+        subtitles = variants[cue].find("Subtitles")
+        if subtitles is None or len(subtitles):
+            raise ValueError(f"Expected an empty subtitle list for {name}: {cue}")
+        position = 0
+        for start, end, text in lines:
+            if not (position <= start < end) or not text.strip():
+                raise ValueError(f"Invalid commentary subtitle at {start} ms for {name}: {cue}")
+            intervals = [(end - start, text)]
+            if start > position:
+                intervals.insert(0, (start - position, ""))
+            for duration, caption in intervals:
+                subtitle = ET.SubElement(subtitles, "Subtitle")
+                ET.SubElement(subtitle, "ID").text = str(len(subtitles) - 1)
+                ET.SubElement(subtitle, "UseDefaultCharacterName").text = "false"
+                ET.SubElement(subtitle, "CharacterName")
+                ET.SubElement(subtitle, "Text").text = caption
+                ET.SubElement(subtitle, "TimeDisplayed").text = f"{duration / 1000:.3f}"
+                ET.SubElement(subtitle, "AudioLanguageInt").text = "0"
+            position = end
+            count += 1
+    return count
+
+
 def edit(english, localized, name, vr_english, vr_chinese):
     changes = Counter()
 
@@ -900,6 +930,8 @@ def edit(english, localized, name, vr_english, vr_chinese):
                 text = chn[key].text or ""
                 if "..." in text and re.search(r"[一-鿿]", text):
                     replace(chn[key], text, re.sub(r"\.{3,}", "……", text), "Dialogue ellipses")
+        if name in COMMENTARY:
+            changes["Developer commentary subtitles"] += add_commentary_subtitles(localized, name)
     elif mode == "BioCams":
         labels = {cam.get("GUID"): cam.text for cam in english.findall("BioCam")}
         for cam in localized.findall("BioCam"):
@@ -1021,6 +1053,7 @@ def main():
         expected[name] = data
 
     assert len(expected) >= 12, stats
+    assert COMMENTARY.keys() <= expected.keys(), "Missing developer commentary assets"
     struct.pack_into(">I", prefix, 4, size + len(extra))
     patch_bundle(pc, args.output, origin, size, prefix, extra)
     _, _, _, read_output = align_assets(Bundle(args.output))
