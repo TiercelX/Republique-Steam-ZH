@@ -12,6 +12,7 @@ namespace RepubliqueSDR
         const string Flag = "-republique-video-prototype";
         static VideoPrototype instance;
         VideoPlayer player;
+        AudioSource output;
         bool shown;
         bool awaitingFrame;
         bool loop;
@@ -70,15 +71,22 @@ namespace RepubliqueSDR
                 player = gameObject.AddComponent<VideoPlayer>();
                 player.playOnAwake = false;
                 player.source = VideoSource.Url;
-                player.url = new Uri(path).AbsoluteUri;
+                player.url = Path.GetFullPath(path);
                 player.renderMode = VideoRenderMode.APIOnly;
                 player.timeReference = VideoTimeReference.Freerun;
-                player.audioOutputMode = audio ? VideoAudioOutputMode.Direct : VideoAudioOutputMode.None;
+                player.audioOutputMode = audio ? VideoAudioOutputMode.AudioSource : VideoAudioOutputMode.None;
                 player.controlledAudioTrackCount = audio ? (ushort)1 : (ushort)0;
                 if (audio)
                 {
+                    if (!output)
+                    {
+                        output = gameObject.AddComponent<AudioSource>();
+                        output.playOnAwake = false;
+                        output.spatialBlend = 0f;
+                        output.volume = .7f;
+                    }
                     player.EnableAudioTrack(0, true);
-                    player.SetDirectAudioVolume(0, .7f);
+                    player.SetTargetAudioSource(0, output);
                 }
                 player.isLooping = repeat;
                 player.waitForFirstFrame = true;
@@ -90,6 +98,8 @@ namespace RepubliqueSDR
                 awaitingFrame = true;
                 deadline = Time.realtimeSinceStartup + 15f;
                 status = "Preparing " + clip + "...";
+                Debug.Log(Prefix + clip + " opening local file bytes=" + new FileInfo(path).Length +
+                    " audioOutput=" + player.audioOutputMode);
                 player.Prepare();
             }
             catch (Exception exception)
@@ -145,6 +155,7 @@ namespace RepubliqueSDR
             player.loopPointReached -= Ended;
             player.errorReceived -= PlaybackError;
             player.Stop();
+            if (output) output.Stop();
             Destroy(player);
             player = null;
         }
