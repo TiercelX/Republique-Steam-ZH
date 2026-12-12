@@ -65,9 +65,12 @@ try {
     }
     Add-Type -Path $cecil
     $refs = @('mscorlib','System','UnityEngine','UnityEngine.CoreModule','UnityEngine.IMGUIModule',
-              'UnityEngine.TextRenderingModule','UnityEngine.InputModule','UnityEngine.SharedInternalsModule') |
+              'UnityEngine.TextRenderingModule','UnityEngine.InputModule','UnityEngine.SharedInternalsModule',
+              'UnityEngine.VideoModule','UnityEngine.AudioModule') |
         ForEach-Object { "/reference:$managed/$_.dll" }
-    dotnet $compiler /nologo /nostdlib /noconfig /target:library /deterministic /optimize+ /langversion:7.3 "/out:$helper" @refs "$PSScriptRoot/Calibration.cs" "$PSScriptRoot/RenderProbe.cs" "$PSScriptRoot/RenderInputCapture.cs"
+    $sources = @('Calibration.cs','RenderProbe.cs','RenderInputCapture.cs','VideoPrototype.cs') |
+        ForEach-Object { Join-Path $PSScriptRoot $_ }
+    dotnet $compiler /nologo /nostdlib /noconfig /target:library /deterministic /optimize+ /langversion:7.3 "/out:$helper" @refs @sources
     if ($LASTEXITCODE -ne 0) { throw 'Calibration compilation failed.' }
 
     $resolver = [Mono.Cecil.DefaultAssemblyResolver]::new()

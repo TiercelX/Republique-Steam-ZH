@@ -32,6 +32,7 @@ namespace RepubliqueSDR
         public static void Attach(Component controller)
         {
             RenderProbe.Start();
+            VideoPrototype.Attach(controller);
             try
             {
                 if (controller.GetComponent<Calibration>() != null) return;

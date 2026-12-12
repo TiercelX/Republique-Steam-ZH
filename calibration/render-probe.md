@@ -60,3 +60,22 @@ Copy-Item "$sdk/signedbin/amd_fidelityfx_loader_dx12.dll","$sdk/signedbin/amd_fi
 ~~~
 
 RX 6800 上已用上述方法创建上下文。SDK 枚举出 4.1.2、3.1.6 和 2.3.4，实际选中 4.1.2。游戏内同帧输入仍待实测。
+
+## DX12 视频播放样板
+
+先验证 Unity 自带的 VideoPlayer 能否在本游戏的 DX12 后端显示和播放视频。样板在独立面板播放两支原版素材，终端画框和剧情触发仍走原来的路径。
+
+| 面板按钮 | 本机原版素材 | 检查内容 |
+| --- | --- | --- |
+| Terminal preview | `AbilitySmall_Wiretap.usm` | 160×96 的窃听预览，11 帧，无声，连续循环 |
+| Story video + audio | `Event_TV02.usm` | 1280×720 的剧情电视片段，466 帧，带音轨，正常播完 |
+
+在游戏关闭时装新版校准组件。若之前已安装，先执行 Restore，再执行 Install。使用带 libx264 和 USM 支持的 FFmpeg 和 FFprobe，从本机文件生成样板缓存。脚本检查输出帧数、分辨率、音轨和时长，原始文件留在 Steam 安装目录中。
+
+~~~powershell
+.\calibration\prepare-video-prototype.ps1 -GamePath $pc
+~~~
+
+将 Steam 启动选项设为 `-force-d3d12 -republique-video-prototype`。在主菜单按 **F11** 打开测试面板，按顺序播放两支。等小预览循环，确认剧情片段有画面、有声且正常播完。再按 F11 停止并关闭。诊断行带有 `[RepubliqueVideoPrototype]` 前缀，记录 DX12、准备完成、首帧、循环／结束和播放错误。结束测试后删除这两个启动参数。
+
+如果面板有画面和声音，下一轮再接终端材质和剧情回调。如果 DX12 界面无画面或无声，可从日志判断是资源准备、帧输出还是音轨配置环节的问题。
