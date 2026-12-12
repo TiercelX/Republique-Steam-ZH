@@ -1,0 +1,38 @@
+{
+  "Apartment": [
+    ["correctCombinations", "combination0", "completedSubtitle", "带病的幽灵秘警散播疫病，还说「谁在乎？」"],
+    ["correctCombinations", "combination0", "completedBodyText", "在蜕变城这样纯洁的社会，我们有什么可怕的？当然用不着怕传染病，那是世界上其他国家要操心的事。我国卫生研究人员的最新报告声称，美国近三分之一的人携带致命的埃博拉病毒，中国也有近 45% 的人患有非典。所幸这里既非美国，也非中国。但要防止疫病传播，我们就得严密监控外来移民。近日，一名高级幽灵秘警被发现故意违反我国严格的全面申报法规，隐瞒了曾患严重急性呼吸综合征（非典）的病史。「我才不会告诉这群怕病菌怕疯了的人，说我得过非典。谁在乎？」"],
+    ["correctCombinations", "combination1", "completedSubtitle", "忘恩负义的幽灵秘警咒骂接纳他的国家"],
+    ["correctCombinations", "combination1", "completedBodyText", "不久前的一次委员会会议上，有人听见一名高级幽灵秘警对上司放话：「等我离开这个该死的国家，就再也不回来。」如此恶意叫嚣，他毫无疑问会被驱逐。然而，难道我们可以放任这名叛徒离开蜕变城，到处散布谎言，泄露让我国傲立于世的机密吗？本报记者认为，应当将傲慢不忠的张先生收监。这既是他应得的惩罚，也是维护我国的纯洁与生活方式所必需的。警务委员会容不得如此心怀怨恨的人。"],
+    ["correctCombinations", "combination2", "completedSubtitle", "幽灵秘警将极度暴力的电子游戏偷带进蜕变城"],
+    ["correctCombinations", "combination2", "completedBodyText", "多亏有违禁品筛查软件，开明的蜕变城公民大多无须目睹电子游戏中常见的低俗暴力与血腥场面。如今，一名高级幽灵秘警竟要把这种骇人的「娱乐」介绍给最年幼、最易受影响的孩子们，人人都该为此担忧！我们截获了一段秘密通讯，此次通讯本身就属非法。录音显示，就连张先生在外界最亲近的伙伴，也为他犯下这样不计后果的罪行而震惊。「真不敢相信，你居然把这么暴力的游戏也带去蜕变城了。你也看过违禁品清单。我倒想知道，你是怎么把它偷带进去的。」请各位放心，由调查员奎恩·德令加率领的幽灵秘警同样想弄清这个问题。"],
+    ["printItems", "item0", "newspaperText", "「等我离开这个该死的国家，就再也不回来。」"],
+    ["printItems", "item1", "newspaperText", "「真不敢相信，你居然把这么暴力的游戏也带去蜕变城了。」"],
+    ["printItems", "item2", "newspaperText", "「我得抓住点什么，不然就会飘走。」"],
+    ["printItems", "item3", "newspaperText", "「我才不会告诉这群怕病菌怕疯了的人，说我得过非典。」"],
+    ["printItems", "item4", "newspaperText", "「看了一部分。挺有争议的。」"],
+    ["printItems", "item3", "displayedFileName", "《宣言》"],
+    ["imageItems", "item3", "displayedFileName", "《宣言》"]
+  ],
+  "Cooper": [
+    ["correctCombinations", "combination0", "completedSubtitle", "米雷耶·普里多遭暴力袭击"],
+    ["correctCombinations", "combination0", "completedBodyText", "如今，米雷耶·普里多遇袭的画面已烙在我们每个人的记忆里，也也深深刺痛了整个国家的自尊。所幸，这桩骇人听闻的罪行已经告破！涉嫌袭击的幽灵秘警尚未被公开姓名，但接近调查的消息人士表示，调查人员根据在嫌疑人宿舍里找到的证物锁定了他的身份。一把用过的电击枪，以及随手丢弃的弹匣，为这桩案件提供了线索。嫌疑人还曾毫不掩饰地评价普里多女士：「我真的很讨厌那个女人。」据早前报道，有人在这名嫌疑人的营房附近见过那名卑劣的袭击者。"],
+    ["printItems", "item3", "newspaperText", "「这里很舒适，长官。」"]
+  ],
+  "Farmhouse": [
+    ["correctCombinations", "combination0", "completedSubtitle", "患病的幽灵秘警不就医，传播疫病"],
+    ["correctCombinations", "combination0", "completedBodyText", "蜕变城是个异常安全的地方，传染病发病率居全球最低。然而今晚，一名高级幽灵秘警的鲁莽行径威胁到了这份安全。大卫·鲍文最近从世界上某个落后而无法无天的地方调来，明知自己有感染风险，仍将名为脓疱疮的传染病带进了城。「你说不定很容易传给别人，大人得了还更严重。」鲍文的妻子莱丝莉同样欠缺判断，只是轻描淡写地说了这么一句。截获的夫妻通讯表明，两人都清楚这可能让我国一向健康的公民染病。所幸，幽灵秘警在获准接触普通民众前，都要先经过长期隔离，再接受严格筛查，最后由医生确认他们可以上岗。"],
+    ["correctCombinations", "combination1", "completedSubtitle", "幽灵秘警称监督者是「疯子」，公然背弃信条"],
+    ["correctCombinations", "combination1", "completedBodyText", "蜕变城的危机正在蔓延。这是一种心灵的病，患病的人会随口说出最恶毒、最无可辩护的话，诋毁我们敬爱的监督者。过去，这等亵渎会立即受到惩处。近来，违反《蜕变城言语亵渎法》第 207 条的人未被严惩，倒让公民更敢说出这样的恶言。「他那套信条我一点也不在乎，你也犯不着在乎。要是特雷格拉左夫真像看起来那么疯，我就走人。」这番话出自高级幽灵秘警大卫·鲍文，刺伤了我们国家的尊严，也在侵蚀国人对领袖的敬意与忠诚。"],
+    ["correctCombinations", "combination2", "completedSubtitle", "幽灵秘警大卫·鲍文私下拍摄淫秽照片"],
+    ["correctCombinations", "combination2", "completedBodyText", "蜕变城近日颁布了《反淫秽物品法》第 169 条等法规，旨在杜绝低俗物品在我们高贵的共和国境内流传。可高级幽灵秘警大卫·鲍文似乎没收到通知。不然，他如何解释自己竟企图把妻子莱丝莉的淫秽照片带给我们洁身自好的公民？此女通奸，还毫无羞耻之心。鲍文想当然地认定，只要照片拍得够「有品位」，便能瞒过我们的淫秽内容筛查软件，还夸口说：「那我应该能把它们偷带进去。」对这起违规事件最为震怒的，是大卫的上司奎恩·德令加。德令加先生一向以谦逊有礼著称，对自己麾下幽灵秘警学院的淫靡风气深表忧虑。"],
+    ["printItems", "item0", "newspaperText", "「要是特雷格拉左夫真像看起来那么疯，我就走人。」"],
+    ["printItems", "item1", "newspaperText", "「听起来他像是在搞邪教。」"],
+    ["printItems", "item2", "newspaperText", "「我可得先提醒你，我要去的地方对违禁品管得很严。」"],
+    ["printItems", "item3", "newspaperText", "「那我应该能把它们偷带进去。」"],
+    ["printItems", "item4", "newspaperText", "「你说不定很容易传给别人，大人得了还更严重。」"],
+    ["printItems", "item4", "displayedFileName", "《宣言》"],
+    ["imageItems", "item4", "displayedFileName", "《宣言》"],
+    ["imageItems", "item4", "newspaperText", "《宣言》"]
+  ]
+}

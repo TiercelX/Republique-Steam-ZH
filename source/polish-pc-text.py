@@ -67,10 +67,11 @@ EVIDENCE_LABELS = {
 }
 
 EVIDENCE_FIXES = {
-    ("Farmhouse", "correctCombinations", "combination2", "completedSubtitle"):
-        "幽灵秘警大卫·鲍文私下经营色情生意",
-    ("Farmhouse", "printItems", "item0", "newspaperText"):
-        "“要是特雷格拉左夫真像看起来那么疯，我就走人。”",
+    (case, *key): translation
+    for case, rows in json.loads(
+        Path(__file__).with_name("chapter-3-news-review.json").read_text(encoding="utf-8")
+    ).items()
+    for *key, translation in rows
 }
 
 COMMENTARY_TITLES = {
@@ -815,6 +816,7 @@ load_dialogue_review("context-dialogue.json")
 load_dialogue_review("voice-review.json")
 load_dialogue_review("chapter-1-scene-review.json")
 load_dialogue_review("chapter-2-scene-review.json")
+load_dialogue_review("chapter-3-scene-review.json")
 UI.update(json.loads(Path(__file__).with_name("cross-ui.json").read_text(encoding="utf-8")))
 for asset, cues in REVIEWED_CUES.items():
     DIALOGUE.update({(asset, key): text for key, text in cues.items()})

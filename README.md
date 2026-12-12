@@ -116,6 +116,8 @@ python -m venv .venv
 
 后三章另有 174 个调查点、收藏标题和文档字段修订，见 source/poi-3-5.json。已回读生成包并与第二章版逐项比对。
 
+第三章场景复核见 `source/chapter-3-scene-review.json` 和 `source/chapter-3-news-review.json`。本轮连读玛蒂办公室、两座服务器的取证录音、引语和图片选项、刊登反馈及后续逮捕。七条刊登分支保留原有证据配对与触发条件。虚构报道中的指控跟随原文，取证录音保留说话人原本的限定和指代。字幕排版与分支触发待实机确认。
+
 五章合校版在上述分章版基础上修订 609 条字幕、197 条界面文本和 1 个调查点标题，分别见
 `source/cross-dialogue.json`、`source/cross-ui.json` 和 `source/cross-poi.json`。
 本轮复核了霍普和警卫的共用对白，统一了重复录音、人物称谓、识别码及测序提示。合校字幕和界面文本优先于前几轮的同键译文。
