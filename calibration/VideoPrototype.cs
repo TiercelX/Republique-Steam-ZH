@@ -18,6 +18,7 @@ namespace RepubliqueSDR
         bool loop;
         bool loopReported;
         string clip;
+        VideoSubtitles.Cue[] subtitles;
         string status = "Select a clip.";
         float deadline;
 
@@ -70,6 +71,7 @@ namespace RepubliqueSDR
             {
                 loop = repeat;
                 loopReported = false;
+                subtitles = VideoSubtitles.Load(clip);
                 player = gameObject.AddComponent<VideoPlayer>();
                 player.playOnAwake = false;
                 player.source = VideoSource.Url;
@@ -187,8 +189,13 @@ namespace RepubliqueSDR
             }
             GUI.Label(new Rect(x + 12f, y + 62f, width - 24f, 44f), status);
             if (player && player.texture)
-                GUI.DrawTexture(new Rect(x + 12f, y + 108f, width - 24f, height - 120f),
-                    player.texture, ScaleMode.ScaleToFit, false);
+            {
+                var picture = new Rect(x + 12f, y + 108f, width - 24f, height - 120f);
+                GUI.DrawTexture(picture, player.texture, ScaleMode.ScaleToFit, false);
+                if (player.isPlaying)
+                    VideoSubtitles.Draw(subtitles, player.time, new Rect(picture.x, picture.y + 12f, picture.width, 64f),
+                        Mathf.Max(15, Mathf.RoundToInt(23f * Screen.height / 1440f)));
+            }
         }
     }
 }

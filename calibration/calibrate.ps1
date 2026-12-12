@@ -66,11 +66,13 @@ try {
     Add-Type -Path $cecil
     $refs = @('mscorlib','System','UnityEngine','UnityEngine.CoreModule','UnityEngine.IMGUIModule',
               'UnityEngine.TextRenderingModule','UnityEngine.InputModule','UnityEngine.SharedInternalsModule',
-              'UnityEngine.VideoModule','UnityEngine.AudioModule') |
+              'UnityEngine.VideoModule','UnityEngine.AudioModule','Assembly-CSharp-firstpass') |
         ForEach-Object { "/reference:$managed/$_.dll" }
-    $sources = @('Calibration.cs','RenderProbe.cs','RenderInputCapture.cs','VideoPrototype.cs') |
+    $sources = @('Calibration.cs','RenderProbe.cs','RenderInputCapture.cs','VideoPrototype.cs','VideoSubtitles.cs') |
         ForEach-Object { Join-Path $PSScriptRoot $_ }
-    dotnet $compiler /nologo /nostdlib /noconfig /target:library /deterministic /optimize+ /langversion:7.3 "/out:$helper" @refs @sources
+    $tracks = Get-ChildItem -LiteralPath "$PSScriptRoot/subtitles" -File -Filter '*.srt' |
+        Sort-Object Name | ForEach-Object { "/resource:$($_.FullName),$($_.Name)" }
+    dotnet $compiler /nologo /nostdlib /noconfig /target:library /deterministic /optimize+ /langversion:7.3 "/out:$helper" @refs @sources @tracks
     if ($LASTEXITCODE -ne 0) { throw 'Calibration compilation failed.' }
 
     $resolver = [Mono.Cecil.DefaultAssemblyResolver]::new()
@@ -87,6 +89,26 @@ try {
         $first = $start.Body.Instructions[0]
         $il.InsertBefore($first,$il.Create([Mono.Cecil.Cil.OpCodes]::Ldarg_0))
         $il.InsertBefore($first,$il.Create([Mono.Cecil.Cil.OpCodes]::Call,$game.ImportReference($hook)))
+        $subtitleHook = $mod.GetType('RepubliqueSDR.VideoSubtitles').Methods | Where-Object Name -eq Select
+        $subtitleRef = $game.ImportReference($subtitleHook)
+        foreach ($entry in @(
+            @{ Type = 'GuppySpace.FmvMenu'; Field = 'm_VideoPlayer'; Parameters = 3 }
+            @{ Type = 'UINetworkBar'; Field = '_criPlayer'; Parameters = 2 }
+        )) {
+            $type = $game.GetType($entry.Type)
+            $movie = $type.Methods | Where-Object { $_.Name -eq 'PlayFmv' -and $_.Parameters.Count -eq $entry.Parameters }
+            $field = $type.Fields | Where-Object Name -eq $entry.Field
+            if (!$movie -or !$field -or $movie.Parameters[0].ParameterType.FullName -ne 'System.String') {
+                throw "Unexpected FMV entry point: $($entry.Type)"
+            }
+            $il = $movie.Body.GetILProcessor()
+            $first = $movie.Body.Instructions[0]
+            $il.InsertBefore($first,$il.Create([Mono.Cecil.Cil.OpCodes]::Ldarg_0))
+            $il.InsertBefore($first,$il.Create([Mono.Cecil.Cil.OpCodes]::Ldarg_0))
+            $il.InsertBefore($first,$il.Create([Mono.Cecil.Cil.OpCodes]::Ldfld,$field))
+            $il.InsertBefore($first,$il.Create([Mono.Cecil.Cil.OpCodes]::Ldarg_1))
+            $il.InsertBefore($first,$il.Create([Mono.Cecil.Cil.OpCodes]::Call,$subtitleRef))
+        }
         $game.Write($target)
     } finally {
         $mod.Dispose()
@@ -99,6 +121,13 @@ try {
         $call = $start.Body.Instructions[1]
         if ($call.OpCode.Name -ne 'call' -or $call.Operand.FullName -ne 'System.Void RepubliqueSDR.Calibration::Attach(UnityEngine.Component)' -or
             $call.Operand.DeclaringType.Scope.Name -ne 'RepubliqueCalibration') { throw 'Hook verification failed.' }
+        foreach ($type in @('GuppySpace.FmvMenu','UINetworkBar')) {
+            $movie = $verify.GetType($type).Methods | Where-Object Name -eq PlayFmv | Select-Object -First 1
+            if ($movie.Body.Instructions[4].Operand.FullName -ne
+                'System.Void RepubliqueSDR.VideoSubtitles::Select(UnityEngine.Component,UnityEngine.Component,System.String)') {
+                throw "Subtitle hook verification failed: $type"
+            }
+        }
     } finally { $verify.Dispose() }
     if ($Action -eq 'Check') { Write-Output 'Compilation and hook verified.'; return }
 

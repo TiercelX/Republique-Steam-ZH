@@ -4,10 +4,12 @@
 #include <wrl/client.h>
 #include <cstdint>
 #include <iostream>
+#include <stdexcept>
 #include <vector>
 
 #include "api/include/dx12/ffx_api_dx12.h"
 #include "upscalers/include/ffx_upscale.h"
+#include "fsr-smoke-d3d12.h"
 
 using Microsoft::WRL::ComPtr;
 
@@ -44,7 +46,8 @@ int main()
     const auto query = reinterpret_cast<PfnFfxQuery>(GetProcAddress(loader, "ffxQuery"));
     const auto create = reinterpret_cast<PfnFfxCreateContext>(GetProcAddress(loader, "ffxCreateContext"));
     const auto destroy = reinterpret_cast<PfnFfxDestroyContext>(GetProcAddress(loader, "ffxDestroyContext"));
-    if (!query || !create || !destroy) return Fail("Resolve AMD FSR API", GetLastError());
+    const auto dispatch = reinterpret_cast<PfnFfxDispatch>(GetProcAddress(loader, "ffxDispatch"));
+    if (!query || !create || !destroy || !dispatch) return Fail("Resolve AMD FSR API", GetLastError());
 
     uint64_t count = 0;
     ffxQueryDescGetVersions versions = {};
@@ -82,10 +85,23 @@ int main()
     ffxQueryGetProviderVersion selected = {};
     selected.header.type = FFX_API_QUERY_DESC_TYPE_GET_PROVIDER_VERSION;
     status = query(&context, &selected.header);
-    if (!status && selected.versionName)
+    const bool knownProvider = !status && selected.versionName;
+    bool dispatched = false;
+    if (knownProvider)
+    {
         std::cout << "Selected upscaler: " << selected.versionName << '\n';
+        try
+        {
+            fsr_smoke::Dispatch(device.Get(), dispatch, &context, { 1706, 960 }, { 2560, 1440 });
+            dispatched = true;
+        }
+        catch (const std::exception& error)
+        {
+            std::cerr << "GPU smoke check: " << error.what() << '\n';
+        }
+    }
     const auto destroyStatus = destroy(&context, nullptr);
-    if (status || !selected.versionName) return Fail("Read selected context provider", status);
+    if (!knownProvider) return Fail("Read selected context provider", status);
     if (destroyStatus) return Fail("Destroy upscaling context", destroyStatus);
-    return 0;
+    return dispatched ? 0 : 1;
 }

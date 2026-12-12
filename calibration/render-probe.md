@@ -47,7 +47,7 @@ Select-String -LiteralPath $log -Pattern '\[RepubliqueRender(?:Probe|Capture)\]'
 
 ## 在游戏外检查 AMD SDK
 
-`fsr-device-check.cpp` 在本机 AMD 显卡上创建独立的 D3D12 设备和 FSR 上下文，报告 SDK 枚举及实际选中的超分提供程序。此检查不会启动游戏，也不向 GPU 提交超分帧。
+`fsr-device-check.cpp` 在本机 AMD 显卡上创建独立的 D3D12 设备和 FSR 上下文，报告实际选中的超分提供程序。它用程序生成的颜色、深度和运动矢量处理一帧，再读回 GPU 输出，检查两个灰阶区域。此检查不会启动游戏。
 
 使用 [AMD FSR SDK 2.4.0](https://github.com/GPUOpen-LibrariesAndSDKs/FidelityFX-SDK/releases/tag/v2.4.0) 和 Visual Studio 的 x64 Native Tools 命令环境。把两个 AMD 原版签名 DLL 放在测试程序旁边。构建和运行示例在仓库外的测试目录执行。
 
@@ -59,7 +59,7 @@ Copy-Item "$sdk/signedbin/amd_fidelityfx_loader_dx12.dll","$sdk/signedbin/amd_fi
 .\fsr-device-check.exe
 ~~~
 
-RX 6800 上已用上述方法创建上下文。SDK 枚举出 4.1.2、3.1.6 和 2.3.4，实际选中 4.1.2。游戏内同帧输入仍待实测。
+RX 6800 上实际选中 4.1.2，且通过 1706×960 → 2560×1440 的单帧重建和回读。游戏的 DX12 帧还未接入。游戏原始播放器包含 Unity D3D12 v5 接口标识，可继续验证渲染线程的命令列表提交和纹理状态交接。
 
 ## DX12 视频播放样板
 
@@ -79,6 +79,12 @@ RX 6800 上已用上述方法创建上下文。SDK 枚举出 4.1.2、3.1.6 和 2
 将 Steam 启动选项设为 `-force-d3d12 -republique-video-prototype`。在主菜单按 **F11** 打开测试面板，按顺序播放两支。等小预览循环，确认剧情片段有画面、有声且正常播完。再按 F11 停止并关闭。诊断行带有 `[RepubliqueVideoPrototype]` 前缀，记录 DX12、准备完成、首帧、循环／结束和播放错误。结束测试后删除这两个启动参数。
 
 如果面板有画面和声音，下一轮再接终端材质和剧情回调。如果 DX12 界面无画面或无声，可从日志判断是资源准备、帧输出还是音轨配置环节的问题。
+
+### 剧情电视字幕
+
+七支 `Event_TV` 的简中字幕单独保存在 [subtitles](subtitles) 中。普通版原有全屏剧情播放器在播放这些片段时按视频帧显示字幕，并读取游戏的字幕开关。F11 的 `Event_TV02` 视频样板也会显示同一份字幕，方便对照视频时间。字幕未烧录进画面。
+
+使用本机原版 ADX 音轨，经 Whisper large-v3 和语音活动检测制作。TV04 的数字与单位另外对照了 [2012 年对采访原话的报道](https://www.computerworld.com/article/1430137/harvard-stores-70-billion-books-using-dna.html)。
 
 ### Topaz 本地素材
 
