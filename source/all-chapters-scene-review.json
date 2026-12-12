@@ -1,0 +1,175 @@
+{
+  "cmn_Broker_CH4_Garden": [
+    ["VO_CH3_EndCIN_Cooper_02", 0, "0", "有人把实验室的PIN 码记下来了。走旁边那扇门应该能回到墓地，再从那儿去迷宫。"]
+  ],
+  "cmn_CH1_COOPER_POI": [
+    ["VO_COOPER_CH1POI_PrizrakVoicemailTaser", 0, "0", "用这个 PIN 码，她就能打开储物箱，\\n拿到里面的电击枪。"],
+    ["VO_COOPER_CH1POI_DoorPIN", 0, "0", "你得找到正确的 PIN 码，\\n才能打开这扇门。"],
+    ["VO_COOPER_CH1POI_EmailPrizrak2Prizrak", 1, "1", "昨天还流行用 PIN 码。"],
+    ["VO_COOPER_CH1POI_PostItNote", 0, "0", "看来有位同事把 PIN 码写在了谁都看得见的地方。"]
+  ],
+  "cmn_CH1_DORMS_POI": [
+    ["VO_POI_CH1_Prizrak_Tasers_Full", 4, "4", "PIN 码是 4118。"]
+  ],
+  "cmn_CH3_COOPER_POI": [
+    ["VO_COOPER_CH3POI_ArmorTutPoster", 2, "2", "所以辣椒喷雾对他们很有效。"]
+  ],
+  "cmn_CH3_Hope_Wild": [
+    ["VO_EP3_Mattie_Wild20", 3, "3", "就把电击米雷耶的事栽到这名幽灵秘警头上。"]
+  ],
+  "cmn_CH3_POI": [
+    ["VO_POI_CH3_Derringer_CaseWeep01", 1, "1", "我要你重查 933-W 的案子。"]
+  ],
+  "cmn_CH3_PUZ_GuardCaseCooper_Mattie": [
+    ["VO_PUZ_GuardCase_Mattie_NotFinished02", 0, "0", "还得多挖点这个幽灵秘警的黑料。"],
+    ["VO_PUZ_GuardCase_Mattie_WrongQuote03", 0, "0", "不太有说服力。"]
+  ],
+  "cmn_CH4_POI": [
+    ["VO_POI_CH4_LibrarianHeadstone", 26, "24", "你们俩都冷静点！"]
+  ],
+  "cmn_CH4_Wild": [
+    ["VO_CH4_Wild_EndPA_Derringer", 15, "15", "也就是背叛监督者，按律可判死刑。"]
+  ],
+  "cmn_CH5_CIN_DeepBlue": [
+    ["VO_CH5_DeepBlue_Prizrak46", 0, "0", "全员都接受了矫正。"],
+    ["VO_CH5_DeepBlue_Overseer57", 0, "0", "3、9、0、H！"],
+    ["VO_CH5_DeepBlue_Admiral72", 1, "1", "美国政府可以为你提供庇护。"]
+  ],
+  "cmn_CH5_CIN_Opening": [
+    ["VO_CH5_OpeningCIN_30Overseer", 0, "0", "那人拿你本不该有的经历来毒害你，"]
+  ],
+  "cmn_CH5_CIN_Rendezvous": [
+    ["VO_CH5_RendezvousCIN_Hope12", 1, "1", "那人领我走错了路。"]
+  ],
+  "cmn_CH5_MireillePath": [
+    ["VO_EP4_Mireille_Wild_Benedito_Login", 1, "1", "第一个要洗清罪名的忠诚者是贝内迪托·科斯塔。"]
+  ],
+  "cmn_CH5_VIN_ZagerPath": [
+    ["VO_EP5_ZagerPath_Vignette0503", 0, "0", "你同情萨格的主张，是他的朋友。"]
+  ],
+  "cmn_Cooper_Abilities": [
+    ["VO_COOPER_CH1Ability_Snoop", 0, "0", "有了这项能力，就能解除邮件里的遮挡，\\n看见被审查的内容……"],
+    ["VO_COOPER_CH1Ability_Snoop", 1, "1", "弄清蜕变城里\\n到底出了什么事。"]
+  ],
+  "cmn_Cooper_CH1_Inventory": [
+    ["VO_Cooper_CH1_Contraband_PINCode", 0, "0", "这是附近一间储藏室的\\nPIN 码。"]
+  ],
+  "cmn_Cooper_CH2_Call": [
+    ["VO_CH2_Cooper42_01", 0, "0", "你拿到PIN 码了。"]
+  ],
+  "cmn_GuardB_Wild": [
+    ["VO_Wild_GuardB_HopeInConfinement01", 0, "0", "被捕人员已关进禁闭室。"],
+    ["VO_Wild_GuardB_HopeInConfinement05", 0, "0", "被捕人员已受控制。"],
+    ["VO_Wild_GuardB_HopeLost09", 0, "0", "看不见那个女孩了。"],
+    ["VO_Wild_GuardB_HopeLost10", 0, "0", "目标脱离视线。"],
+    ["VO_Wild_GuardB_RadioChatter02", 0, "0", "幽灵秘警报告。"],
+    ["VO_Wild_GuardB_RadioChatter19", 0, "0", "我这边岗位安全。"]
+  ],
+  "cmn_GuardC_Wild": [
+    ["VO_Wild_GuardC_HopeInConfinement01", 0, "0", "被捕人员已关进禁闭室。"],
+    ["VO_Wild_GuardC_HopeInConfinement05", 0, "0", "被捕人员已受控制。"],
+    ["VO_Wild_GuardC_HopeLost09", 0, "0", "看不见那个女孩了。"],
+    ["VO_Wild_GuardC_HopeLost10", 0, "0", "目标脱离视线。"],
+    ["VO_Wild_GuardC_RadioChatter02", 0, "0", "幽灵秘警报告。"],
+    ["VO_Wild_GuardC_RadioChatter19", 0, "0", "我这边岗位安全。"],
+    ["VO_Wild_GuardC_EP5HopePursuit05", 0, "0", "正在上前拦截那名失踪的未矫正者。"],
+    ["VO_Wild_GuardC_EP5HopeCaptured02", 0, "0", "发现一名尚未做矫正的未矫正者。"],
+    ["VO_Wild_GuardC_EP5HopeLost01", 0, "0", "跟丢了那名萨格的支持者。"],
+    ["VO_Wild_GuardC_EP5HopeLost04", 0, "0", "叛徒从我这儿逃了。"],
+    ["VO_Wild_GuardC_EP5HopeInConfinement05", 0, "0", "那名萨格的支持者已关进禁闭室。"]
+  ],
+  "cmn_GuardD_Wild": [
+    ["VO_Wild_GuardD_EP5HopePursuit05", 0, "0", "正在上前拦截那名失踪的未矫正者。"],
+    ["VO_Wild_GuardD_EP5HopeCaptured02", 0, "0", "发现一名尚未做矫正的未矫正者。"],
+    ["VO_Wild_GuardD_EP5HopeLost01", 0, "0", "跟丢了那名萨格的支持者。"]
+  ],
+  "cmn_GuardE_Wild": [
+    ["VO_Wild_GuardE_EP5HopePursuit05", 0, "0", "正在上前拦截那名失踪的未矫正者。"],
+    ["VO_Wild_GuardE_EP5HopeCaptured02", 0, "0", "发现一名尚未做矫正的未矫正者。"],
+    ["VO_Wild_GuardE_EP5HopeLost01", 0, "0", "跟丢了那名萨格的支持者。"],
+    ["VO_Wild_GuardE_EP5HopeLost04", 0, "0", "叛徒从我这儿逃了。"]
+  ],
+  "cmn_GuardF_Wild": [
+    ["VO_Wild_GuardF_HopeInConfinement01", 0, "0", "被捕人员已关进禁闭室。"],
+    ["VO_Wild_GuardF_HopeInConfinement05", 0, "0", "被捕人员已受控制。"],
+    ["VO_Wild_GuardF_HopeLost09", 0, "0", "看不见那个女孩了。"],
+    ["VO_Wild_GuardF_HopeLost10", 0, "0", "目标脱离视线。"],
+    ["VO_Wild_GuardF_RadioChatter02", 0, "0", "幽灵秘警报告。"],
+    ["VO_Wild_GuardF_RadioChatter19", 0, "0", "我这边岗位安全。"],
+    ["VO_Wild_GuardF_EP5_HopePursuit05", 0, "0", "正在上前拦截那名失踪的未矫正者。"],
+    ["VO_Wild_GuardF_EP5_HopeCaptured02", 0, "0", "发现一名尚未做矫正的未矫正者。"],
+    ["VO_Wild_GuardF_EP5_HopeLost01", 0, "0", "跟丢了那名萨格的支持者。"],
+    ["VO_Wild_GuardF_EP5_HopeLost04", 0, "0", "叛徒从我这儿逃了。"],
+    ["VO_Wild_GuardF_EP5_HopeInConfinement05", 0, "0", "那名萨格的支持者已关进禁闭室。"]
+  ],
+  "cmn_GuardG_Wild": [
+    ["VO_Wild_GuardG_HopeInConfinement01", 0, "0", "被捕人员已关进禁闭室。"],
+    ["VO_Wild_GuardG_HopeInConfinement05", 0, "0", "被捕人员已受控制。"],
+    ["VO_Wild_GuardG_HopeLost09", 0, "0", "看不见那个女孩了。"],
+    ["VO_Wild_GuardG_RadioChatter02", 0, "0", "幽灵秘警报告。"],
+    ["VO_Wild_GuardG_RadioChatter19", 0, "0", "我这边岗位安全。"],
+    ["VO_Wild_GuardG_EP5HopePursuit05", 0, "0", "正在上前拦截那名失踪的未矫正者。"],
+    ["VO_Wild_GuardG_EP5HopeLost01", 0, "0", "跟丢了那名萨格的支持者。"],
+    ["VO_Wild_GuardG_EP5HopeInConfinement05", 0, "0", "那名萨格的支持者已关进禁闭室。"]
+  ],
+  "cmn_Guard_Wild": [
+    ["VO_Wild_Guard_ConfiscatePepper170", 0, "0", "搜到一罐 P-Zero。"],
+    ["VO_Wild_Guard_LockedDoorFixing056", 0, "0", "门禁很快就能恢复。"],
+    ["VO_Wild_Guard_HopeSpottedHiding161", 0, "0", "我瞄准她了。"],
+    ["VO_Wild_Guard_HopeSpottedHiding164", 0, "0", "她躲到掩体后面去了……"],
+    ["VO_Wild_Guard_HopeCapturedKO118", 0, "0", "被捕人员已被制服。"],
+    ["VO_Wild_Guard_HopeCapturedKO120", 0, "0", "被捕人员已受控制。"],
+    ["VO_Wild_Guard_HopeConfinement006", 0, "0", "被捕人员已关进禁闭室。"],
+    ["VO_Wild_Guard_HopeConfinement010", 0, "0", "被捕人员已受控制。"],
+    ["VO_Wild_Guard_HopeLost100", 0, "0", "看不见那个女孩了。"],
+    ["VO_Wild_Guard_HopeLost101", 0, "0", "目标脱离视线。"],
+    ["VO_Wild_Guard_RadioChatter181", 0, "0", "幽灵秘警报告。"],
+    ["VO_Wild_Guard_RadioChatter233", 0, "0", "我这边岗位安全。"]
+  ],
+  "cmn_Hope_Wild": [
+    ["VO_Hope_Wild_AttackAfter_0370", 0, "0", "我差点没命。"],
+    ["VO_Hope_Wild_Confident_226a", 0, "0", "你知道怎么帮我出去。"],
+    ["VO_Hope_Wild_Distract_0048", 0, "0", "引得好！"],
+    ["VO_Hope_Wild_EscapeSuccess_0057", 0, "0", "谢谢你帮我甩开他。"],
+    ["VO_Hope_Wild_HelpFacePanel_0218", 0, "0", "这扇门得通过人脸识别才能开。"],
+    ["VO_Hope_Wild_HelpFacePanel_0220", 0, "0", "找到匹配的人脸扫描数据，就能开门。"],
+    ["VO_Hope_Wild_HelpVoicePanel_0210", 0, "0", "得拿到能开门的声纹数据。"],
+    ["VO_Hope_Wild_HelpVoicePanel_0212", 0, "0", "我的声音开不了这扇门，\\n得找别人的。"],
+    ["VO_Hope_Wild_LootBody_0246", 0, "0", "我搜一下他的口袋。"],
+    ["VO_Hope_Wild_LootTear_0283", 0, "0", "他身上有「爱哭鬼」。"],
+    ["VO_Hope_Wild_DaemonRevisit_0329", 0, "0", "又一台守护进程服务器……"],
+    ["VO_Hope_Wild_PickPock_0240", 0, "0", "我去翻翻他的口袋。"],
+    ["VO_Hope_Wild_PickPock_0241", 0, "0", "我们去摸点东西吧。"],
+    ["VO_Hope_Wild_POIPhoto_0321", 0, "0", "把萨格的旧胶卷洗出来看看吧。"],
+    ["VO_Hope_Wild_POIProjector_0318", 0, "0", "放这卷胶片看看吧。"],
+    ["VO_Hope_Wild_RecoverItem_0071b", 0, "0", "他偷了我的东西。要不要偷回来？"],
+    ["VO_Hope_Wild_SeeFoeLoyal_0343", 0, "0", "是忠诚者。\\n他们可没普通警卫那么容易倒下。"],
+    ["VO_Hope_Wild_SeeFoeLoyal_0343b", 0, "0", "是忠诚者。\\n他们可没普通警卫那么容易倒下。"],
+    ["VO_Hope_Wild_ConfinementComment02", 1, "1", "这里已经没以前那么吓人了。"],
+    ["VO_Hope_Wild_UseSleepMine_04", 0, "0", "我把催眠地雷放这里。"],
+    ["VO_Hope_Wild_UseSleepMine_05", 0, "0", "我现在就放催眠地雷。"],
+    ["VO_Hope_Wild_UseSleepMine_07", 0, "0", "我把催眠地雷放在这里。"],
+    ["VO_Hope_Wild_WeaSleepMine_02", 0, "0", "一枚催眠地雷。"],
+    ["VO_Hope_Wild_WeaSleepMine_04", 0, "0", "几枚催眠地雷。"],
+    ["VO_Hope_Wild_WeaSleepMine_08", 0, "0", "找到几枚催眠地雷。"],
+    ["VO_Costume_HopeRunner02", 0, "0", "马上就到！"],
+    ["VO_Hope_Wild_HelpPINPanel_0197", 0, "0", "我们需要PIN 码。"],
+    ["VO_Hope_Wild_HelpPINPanel_0197b", 0, "0", "我们需要PIN 码。"],
+    ["VO_Hope_Wild_HelpPINPanel_0198", 0, "0", "没有PIN 码，我们无法通过。"],
+    ["VO_Hope_Wild_HelpPINPanel_0199", 0, "0", "没有PIN 码，我们无法打开这扇门。"],
+    ["VO_Hope_Wild_HelpPINPanel_0199b", 0, "0", "没有PIN 码，我们无法打开这扇门。"],
+    ["VO_Hope_Wild_HelpPINPanel_0200", 0, "0", "这扇门需要PIN 码才能打开。"],
+    ["VO_Hope_Wild_HelpPINPanel_0201", 0, "0", "PIN 码面板。"]
+  ],
+  "cmn_Intercom_Wild": [
+    ["VO_Wild_Guard_EvilCameraSpotted_02", 0, "0", "本区发现未矫正者。请各单位支援。"],
+    ["VO_Wild_Guard_EvilCameraSpotted_05", 0, "0", "发现目标。请幽灵秘警各单位支援。"]
+  ],
+  "cmn_Zager_CH3_Tapes": [
+    ["VO_Zager_11TheBadHost", 12, "15", "女士们、先生们，请用《萨格广播时间》的热烈掌声，"],
+    ["VO_Zager_11TheBadHost", 13, "11", "欢迎这位来自终点站二层的\\nARC 幽灵秘警！"]
+  ],
+  "cmn_Zager_CH4_Tapes": [
+    ["VO_Zager_19TheSchemer", 6, "6", "就在这会儿，德令加正带着那帮拍马屁的忠诚者搜我们的营房。"]
+  ]
+}

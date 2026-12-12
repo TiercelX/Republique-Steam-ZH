@@ -819,10 +819,15 @@ load_dialogue_review("chapter-2-scene-review.json")
 load_dialogue_review("chapter-3-scene-review.json")
 load_dialogue_review("chapter-4-scene-review.json")
 load_dialogue_review("chapter-5-scene-review.json")
+load_dialogue_review("all-chapters-scene-review.json")
 UI.update(json.loads(Path(__file__).with_name("cross-ui.json").read_text(encoding="utf-8")))
 UI.update({
     "MireillePathUILocalizedStrings21183184": "阿扎里",
     "MireillePathUILocalizedStrings42363708": "乔卡拉",
+    "UIHackWidget8717955": "PIN 码",
+    "UIHackWidgetHackIcon95243968": "PIN 码",
+    "UIPincodePanel36093168": "输入 PIN 码：",
+    "UIMainMenuPCControlsLocalization12708236": "选择辣椒喷雾",
 })
 for asset, cues in REVIEWED_CUES.items():
     DIALOGUE.update({(asset, key): text for key, text in cues.items()})
