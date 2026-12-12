@@ -128,6 +128,8 @@ python -m venv .venv
 
 零散对白复核修订了 112 条巡逻、装备、门禁和调查提示，见 `source/misc-dialogue-review.json`。五章开发者评论的 102 个音轨均有简体中文字幕，共 1,756 条，含不同开场版本。字幕对照原录音按章校对，见 `source/developer-commentary.json`。在主菜单的选项中开启开发者评论和对白字幕后，扫描场景中的评论标记播放。已离线核对资源与时间轴，显示效果待实机确认。
 
+参照五章开发者评论，对照成品对白和分支复校了 46 条正文字幕，涉及库珀的配音语气、图书馆录像、《晨钟》刊登流程、录音谜题和终点站提示。修订见 `source/commentary-scene-review.json`。
+
 五章合校版在上述分章版基础上修订 609 条字幕、197 条界面文本和 1 个调查点标题，分别见
 `source/cross-dialogue.json`、`source/cross-ui.json` 和 `source/cross-poi.json`。
 本轮复核了霍普和警卫的共用对白，统一了重复录音、人物称谓、识别码及测序提示。合校字幕和界面文本优先于前几轮的同键译文。

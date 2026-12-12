@@ -822,6 +822,7 @@ load_dialogue_review("chapter-5-scene-review.json")
 load_dialogue_review("all-chapters-scene-review.json")
 load_dialogue_review("side-stories-dialogue.json")
 load_dialogue_review("misc-dialogue-review.json")
+load_dialogue_review("commentary-scene-review.json")
 COMMENTARY = json.loads(Path(__file__).with_name("developer-commentary.json").read_text(encoding="utf-8"))
 UI.update(json.loads(Path(__file__).with_name("cross-ui.json").read_text(encoding="utf-8")))
 UI.update({

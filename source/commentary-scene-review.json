@@ -1,0 +1,74 @@
+{
+  "cmn_CH1_COOPER_POI": [
+    ["VO_COOPER_CH1POI_MireilleVoiceRecorder", 0, "0", "蜕变城有些门，\\n得有对应的声纹才能开……"],
+    ["VO_COOPER_CH1POI_DoorVoice", 0, "0", "得用匹配的声纹\\n才能打开这扇门。"]
+  ],
+  "cmn_CH2_COOPER_POI": [
+    ["VO_COOPER_CH2POI_Zager1stEd", 0, "0", "监督者有自己的版本，萨格也不甘落后……"],
+    ["VO_COOPER_CH2POI_Zager1stEd", 1, "1", "萨格不幸身亡前，已经印出了自己那版《宣言》的首印本。"]
+  ],
+  "cmn_CH2_LIBRARY_POI": [
+    ["VO_CH2_Librarian_KeyBlueprint", 2, "2", "这是一张万能钥匙的蓝图，"]
+  ],
+  "cmn_CH3_PUZ_GuardCaseCooper_Mattie": [
+    ["VO_PUZ_GuardCase_Mattie_ConfirmPublish02", 2, "2", "不过，俗话说，做了好事也未必有好报。"],
+    ["VO_PUZ_GuardCase_Mattie_ConfirmPublish02", 3, "3", "可有我们在，这件事准能见报。"]
+  ],
+  "cmn_CH3_PUZ_GuardCaseOK_Mattie": [
+    ["VO_PUZ_GuardCase_Mattie_ConfirmPublish01", 2, "2", "要刊登这篇报道吗？"],
+    ["VO_PUZ_GuardCase_Mattie_ConfirmPublish02", 1, "1", "好，把这篇报道送去刊登吧。"],
+    ["VO_PUZ_GuardCase_Mattie_MattieCredit", 0, "0", "没关系，我会用自己的名字刊登。"],
+    ["VO_PUZ_GuardCase_Mattie_OKFinish01", 0, "0", "报道发上新闻专线\\n还得等一会儿。"]
+  ],
+  "cmn_CH3_PUZ_GuardCaseSZ_Mattie": [
+    ["VO_PUZ_GuardCase_Mattie_MattieCredit", 0, "0", "没关系，我会用自己的名字刊登。"]
+  ],
+  "cmn_CH4_Wild": [
+    ["VO_EP4_DataBroker_HelpDesk9", 0, "0", "把录音片段"],
+    ["VO_EP4_DataBroker_HelpDesk9", 1, "1", "按正确的顺序放出来，"],
+    ["VO_EP4_DataBroker_Wild12_02", 0, "0", "这个挖得歪歪扭扭的洞，原本是先来的人逃生用的，"],
+    ["VO_EP4_DataBroker_Wild13_01", 1, "1", "门禁得扫对眼睛，我们的可不行。"]
+  ],
+  "cmn_CH5_CIN_Opening": [
+    ["VO_CH5_OpeningCIN_29Overseer", 0, "0", "今晚，外头那位朋友让你看到了真实世界的一角。"],
+    ["VO_CH5_OpeningCIN_37Overseer", 0, "0", "德令加，立刻停掉这段录像！"],
+    ["VO_CH5_OpeningCIN_38Derringer", 0, "0", "这是直播！他现在就在跟我们说话！"]
+  ],
+  "cmn_CH5_CIN_Rendezvous": [
+    ["VO_CH5_RendezvousCIN_Hope12", 1, "1", "那头的人把我引错了路。"]
+  ],
+  "cmn_CH5_MireillePath": [
+    ["VO_EP4_Mireille_Wild_Miranda_Profile", 2, "2", "这是……是你。那是……"],
+    ["VO_EP4_Mireille_Wild_Miranda_Profile", 3, "3", "把她的案底调出来吧。"],
+    ["VO_EP4_Mireille_Wild_Miranda_Record", 12, "12", "爱啊，就是悔意一路倒回从前，"],
+    ["VO_EP4_Mireille_Wild_Miranda_Record", 13, "13", "趁你还不懂事，一把抓住你。"],
+    ["VO_EP4_Mireille_Wild_Miranda_Record", 14, "14", "事情总会糟糕收场。还没变糟，就说明还没完。"],
+    ["VO_EP4_Mireille_Wild_Miranda_Profile_Idle01", 0, "0", "我知道你在想什么。把我的案底调出来吧。"],
+    ["VO_EP5_Mireille_Wild_Terminus03", 4, "4", "稍微动一下冷却设置，就能让终点站过热。"],
+    ["VO_EP5_Mireille_Wild_Terminus03", 5, "5", "现在就去调冷却系统。"]
+  ],
+  "cmn_CH5_ZagerPath": [
+    ["VO_EP5_ZagerPath_Terminus03", 4, "4", "稍微动一下冷却设置，就能让终点站过热。"],
+    ["VO_EP5_ZagerPath_Terminus03", 5, "5", "现在就去调冷却系统。"]
+  ],
+  "cmn_Cooper_CH1_Call": [
+    ["VO_Cooper_CH1_PowerStation02_02", 0, "0", "让她切断电网供电。"],
+    ["VO_Cooper_CH1_PowerStation03_04", 0, "0", "现在切断电网供电！"],
+    ["VO_Cooper_CH1_PowerStation04", 0, "0", "漂亮！哈哈！"],
+    ["VO_Cooper_CH1_PowerStation05", 0, "0", "呃……糟了。"],
+    ["VO_Cooper_CH1_PowerStation06_01", 0, "0", "好吧。这下不妙了。"],
+    ["VO_Cooper_CH1_PowerStation06_02", 0, "0", "看来这招适得其反了。"],
+    ["VO_Cooper_CH1_PowerStation06_03", 0, "0", "我该多想一步的。"],
+    ["VO_Cooper_CH1_PowerStation07_01", 0, "0", "刚才那事，对不住！"],
+    ["VO_Cooper_CH1_PowerStation07_02", 0, "0", "这跟我预想的不太一样。"]
+  ],
+  "cmn_Cooper_CH2_Call": [
+    ["VO_CH2_Cooper04_01", 0, "0", "她打开了一段录像，\\n看样子是刚录的。"],
+    ["VO_CH2_Cooper04_04", 0, "0", "用欧姆尼之眼扫一下显示器，你就能自己看这段录像。"],
+    ["VO_CH2_Cooper04_05", 0, "0", "也可以让她过去播放，你们一起看。"],
+    ["VO_CH2_Cooper04_06", 0, "0", "不过，她还不习惯\\n亲眼看见这种暴力。"],
+    ["VO_CH2_Cooper20_06", 0, "0", "也可以让她过去播放，她就会跟你一起看。"],
+    ["VO_CH2_Cooper20_09", 0, "0", "她看完肯定会很不好受。"],
+    ["VO_CH2_Cooper23_02", 0, "0", "说不定正是德令加拿来打\\n可怜的图书馆员的那本。"]
+  ]
+}
