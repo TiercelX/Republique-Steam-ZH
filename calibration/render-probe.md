@@ -79,3 +79,20 @@ RX 6800 上已用上述方法创建上下文。SDK 枚举出 4.1.2、3.1.6 和 2
 将 Steam 启动选项设为 `-force-d3d12 -republique-video-prototype`。在主菜单按 **F11** 打开测试面板，按顺序播放两支。等小预览循环，确认剧情片段有画面、有声且正常播完。再按 F11 停止并关闭。诊断行带有 `[RepubliqueVideoPrototype]` 前缀，记录 DX12、准备完成、首帧、循环／结束和播放错误。结束测试后删除这两个启动参数。
 
 如果面板有画面和声音，下一轮再接终端材质和剧情回调。如果 DX12 界面无画面或无声，可从日志判断是资源准备、帧输出还是音轨配置环节的问题。
+
+### Topaz 本地素材
+
+`topaz-video.py export` 从普通版 Steam 目录读出 33 支 USM。视频保存为 FFV1 无损 MKV，含音频的片段将原音轨解码为 PCM。保留原始尺寸、帧数和帧率。七支直接解封装会报错的长预览使用其已验证的 MPEG 视频流。原始 Steam 文件留在游戏里。
+
+~~~powershell
+$topaz = 'E:\Studio\Republique-Topaz'
+python .\calibration\topaz-video.py export $pc $topaz
+~~~
+
+用 Topaz 打开 `To Topaz` 中的素材，处理结果同名保存到 `From Topaz`。可导入 MKV、MOV 或 MP4。请保留帧数、帧率和画面比例。导入脚本会重新接回原片音轨，并生成游戏播放器用的 H.264/AAC 缓存。
+
+~~~powershell
+python .\calibration\topaz-video.py import $pc $topaz
+~~~
+
+缓存位于游戏根目录的 `Republique-ZH-backup-20421263/VideoPrototype/Enhanced`。F11 面板会优先使用这两支样板对应的高清缓存。其余片段的缓存可先生成，待接入游戏内终端和剧情入口后使用。

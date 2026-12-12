@@ -57,7 +57,9 @@ namespace RepubliqueSDR
             clip = name;
             string directory = Path.GetDirectoryName(Application.dataPath);
             string path = Path.Combine(Path.Combine(directory, "Republique-ZH-backup-20421263"), "VideoPrototype");
-            path = Path.Combine(path, name + ".mp4");
+            string fileName = name + ".mp4";
+            string enhanced = Path.Combine(Path.Combine(path, "Enhanced"), fileName);
+            path = File.Exists(enhanced) ? enhanced : Path.Combine(path, fileName);
             if (!File.Exists(path))
             {
                 Fail("Local video cache is missing. Run prepare-video-prototype.ps1.");
@@ -99,7 +101,7 @@ namespace RepubliqueSDR
                 deadline = Time.realtimeSinceStartup + 15f;
                 status = "Preparing " + clip + "...";
                 Debug.Log(Prefix + clip + " opening local file bytes=" + new FileInfo(path).Length +
-                    " audioOutput=" + player.audioOutputMode);
+                    " audioOutput=" + player.audioOutputMode + " enhanced=" + (path == enhanced));
                 player.Prepare();
             }
             catch (Exception exception)
